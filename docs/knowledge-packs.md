@@ -85,7 +85,7 @@ For RAG pipelines, attach metadata before chunking where possible:
   "pack_type": "source_report | compiled_pack | omnibus",
   "report_code": "A-L where applicable",
   "repository_path": "knowledge-packs/...",
-  "license": "CC BY-NC-SA 4.0"
+  "license": "CC BY 4.0"
 }
 ```
 

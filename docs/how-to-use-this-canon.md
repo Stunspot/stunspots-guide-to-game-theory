@@ -64,7 +64,7 @@ Useful metadata fields include:
 - `repository_path`
 - `pack_type`: `source_report`, `compiled_pack`, or `omnibus`
 - `release_date`: `2026-06-28`
-- `license`: `CC BY-NC-SA 4.0`
+- `license`: `CC BY 4.0`
 
 ### Model instruction pattern
 

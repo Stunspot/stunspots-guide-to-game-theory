@@ -10,7 +10,7 @@
 ![Status](https://img.shields.io/badge/status-first_release-darkgreen)
 ![Reports](https://img.shields.io/badge/source_reports-12-blue)
 ![Compiled Packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
-![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-darkgrey)
+![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-darkgrey)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21039265.svg)](https://doi.org/10.5281/zenodo.21039265)
 
 
@@ -198,7 +198,7 @@ The README, docs landing page, and HTML metadata reserve image paths for future 
 
 - Version: **1.0**
 - Released: **2026-06-28**
-- License: **CC BY-NC-SA 4.0**
+- License: **CC BY 4.0**
 - Citation metadata: [`CITATION.cff`](./CITATION.cff)
 - Zenodo metadata: not included in this release package
 

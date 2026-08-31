@@ -62,6 +62,6 @@ The point is practical augmentation: help models reason about strategic systems 
 - Source reports: **12**
 - Compiled packs: **4**
 - Omnibus files: **1**
-- License: **CC BY-NC-SA 4.0**
+- License: **CC BY 4.0**
 
 Citation metadata is maintained in `CITATION.cff`. No `zenodo.json` file is included in this release package.
