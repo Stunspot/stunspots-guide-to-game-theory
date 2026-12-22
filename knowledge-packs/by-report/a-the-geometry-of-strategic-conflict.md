@@ -1,239 +1,259 @@
 # A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium
 
-The foundational challenge of any analytical framework attempting to map human or systemic interaction is the transition from individual optimization to strategic interdependence. Traditional decision theory, often conceptualized as a "game against nature," treats the environment as a set of parametric variables—static or stochastic, but ultimately indifferent to the observer's choices. 1 In such a world, a rational agent solves a maximization problem in isolation, where the complexity lies in the environment's noise rather than its intent. 3 However, the deepest reality of social, economic, and political systems is not parametric but relational. Strategic interaction begins exactly where the "Robinson Crusoe" model of optimization fails: at the moment when an agent realizes that their best possible outcome depends on the choices of others who are simultaneously attempting to optimize their own outcomes, and who, in turn, are anticipating the agent's own reactions. 4
+## 1. Abstract
 
-Non-cooperative game theory emerged as the canonical formal language for this problem, not as a mere collection of mathematical puzzles, but as a rigorous ontology of interdependence. 6 It establishes that in a strategic field, incentives are never isolated; they are best responses to the anticipated actions of others. 8 This report constructs the base layer for a larger canon of strategic analysis, defining the primitives, the causal grammar, and the equilibrium states that constitute the geometry of conflict. By establishing these load-bearing distinctions—between actions and strategies, between material payoffs and utility, and between information and common knowledge—this document provides the infrastructure necessary for all subsequent inquiries into bargaining, deterrence, mechanism design, and institutional evolution.
-
-## **The Ontological Shift: From Choice to Interaction**
-
-The movement from ordinary decision theory to strategic analysis represents a fundamental shift in how outcomes are understood. In a parametric context, the likelihood of an event is treated as an exogenous variable—a "move of nature" that the agent can estimate but cannot influence through reasoning about the nature itself. 2 When a farmer decides when to plant based on weather forecasts, the weather does not "decide" to rain because it anticipates the farmer’s planting schedule. This is the realm of classical decision theory. Strategic interaction, conversely, occurs when outcomes are "endogenous"—determined by the intersection of multiple deliberating agents whose actions are conditioned by their mutual expectations. 2
-
-In this strategic field, the agent's "best move" is no longer a simple calculation of expected value against a fixed distribution. Instead, it is a choice made inside a field of other choosers whose expectations, capabilities, and incentives recursively condition one another. 5 This recursion is the defining feature of strategic reality. It implies that to be successful, a player must recognize that their opponents are also trying to foresee their moves, and that those opponents know that the player is trying to foresee *their* moves. 5 This "infinite regress" of anticipation is what non-cooperative game theory seeks to stabilize through the concept of equilibrium. 7
-
-### **Strategic Interdependence vs. Parametric Decision Theory**
-
-The distinction between these two modes of reasoning is best understood by comparing the sources of uncertainty they address. In decision theory, uncertainty is a product of ignorance or environmental noise. In game theory, uncertainty is strategic: it arises from the fact that no single player has total control over the outcome. 3 The result is a relational system where one party's profits or benefits depend crucially on the decisions of others, and vice-versa. 4
-
-| Feature | Parametric Decision Theory | Strategic Game Theory (Non-Cooperative) |
-| :---- | :---- | :---- |
-| **Agent Focus** | Isolated individual optimizing against an indifferent environment. 1 | Interacting agents whose choices mutually determine outcomes. 11 |
-| **Likelihood of Events** | Exogenous "moves of nature" or fixed probabilities. 2 | Endogenous results of agents' reasoning and reactions. 2 |
-| **Recursive Reasoning** | Absent; the environment does not react to the agent's thoughts. 2 | Central; agents take into account that others are taking them into account. 5 |
-| **Core Problem** | Choice under uncertainty or risk. 3 | Choice under strategic interdependence. 2 |
-| **Example Situation** | A firm choosing a production level based on a weather-driven crop forecast. | A firm choosing a price level based on the anticipated price of a competitor. 4 |
-
-This shift transforms incentives from isolated rewards into relational best responses. An agent does not merely have an incentive to "cooperate"; they have an incentive to cooperate *only if* the cost of defection, mediated by others' reactions, makes cooperation the utility-maximizing path. 13 The primary burden of the field, therefore, is to understand how agents navigate situations in which the value of their options is constantly shifting based on what they believe others believe. 3
-
-## **Primitives of the Strategic Ontology**
-
-To build an infrastructure for strategic analysis, we must identify the load-bearing primitives of the game. These are the "atomic" elements that remain constant across all domains of conflict, whether in nuclear deterrence, market competition, or institutional bargaining. Non-cooperative theory takes these elements as primitive, meaning it does not attempt to explain *how* they formed but rather how they interact to produce outcomes. 2
-
-### **Players and Agency**
-
-The "player" is the unit of agency in the strategic field. In the non-cooperative tradition, a player is assumed to be an autonomous, self-interested decision-maker. 6 This does not necessarily mean players are biologically human; they can be firms, states, or autonomous algorithms. 7 The critical ontological requirement is that the player has a set of preferences and the capacity to choose actions that serve those preferences. 2
-
-Unlike cooperative game theory, which allows for the formation of binding coalitions as a primitive, non-cooperative theory insists that any group behavior must be explained as a result of individual incentives. 6 If two players "agree" to cooperate, the theory asks whether each player has an individual incentive to keep that agreement when the time comes to act. 6 This methodological individualism is what makes the theory "non-cooperative": it is not about the absence of cooperation, but about the absence of *external enforcement* of that cooperation. 2
-
-### **Action Sets and Strategy**
-
-A fundamental distinction must be maintained between an "action" and a "strategy." An action is a specific choice made at a specific decision point—moving a piece in chess or setting a price in a market. 6 A strategy, however, is a "complete plan of action" for every possible contingency that might arise in the game. 7
-
-For an analyst, the strategy is the global "program" the agent runs. It specifies what the agent will do if the opponent moves left, what it will do if the opponent moves right, and what it will do if the opponent does nothing at all. 2 This completeness is essential for mathematical stability: it allows us to represent a complex, multi-stage interaction as a single choice of strategy profile. 3
-
-### **Payoffs and Utility: The Value Landscape**
-
-The "payoff" is the raw material outcome of the game—the money earned, the territory gained, or the years spent in prison. 6 However, non-cooperative theory operates primarily on "utility," which is a numerical representation of a player's preference ordering over those payoffs. 2
-
-This distinction is conceptually vital. "Utility" allows the strategic frame to broaden beyond crude material return. It can account for:
-
-* **Altruism or Spite**: Where a player's utility increases or decreases based on others' payoffs. 2  
-* **Risk Aversion**: Where a certain but smaller payoff is preferred over a risky but larger one. 17  
-* **Normative Constraints**: Where the "feeling of guilt" or "reputation" is subtracted from a material gain. 2
-
-By translating payoffs into utility, institutions and norms can alter the effective payoff landscape without changing the visible "rules" of the physical situation. 19 A legal system that imposes a fine for breach of contract is effectively rewriting the utility of "Defect" to be lower than "Cooperate," even if the material gain from defection remains unchanged on the surface. 19
-
-### **Information and Strategic Uncertainty**
-
-The "information structure" of the game determines what players know about the game's history and its current state. 6
-
-* **Perfect Information**: Players know all previous moves and the current state of the game (e.g., chess). 8  
-* **Imperfect Information**: Players do not know some of the previous moves (e.g., poker, simultaneous-move games). 7  
-* **Incomplete Information**: Players do not know the "types" of their opponents—their true payoffs, capabilities, or motives. 3
-
-Strategic uncertainty is the product of this informational "fog." It forces players to move based on "beliefs" about their opponents' likely types and strategies. 3 This leads to the concept of "epistemic game theory," which studies the belief hierarchies—what I think you think I think—that underpin strategic choice. 3
-
-## **The Causal Architecture of Strategic Interaction**
-
-The ontology of strategic conflict is not static; it is a causal system. The movement from incentives to stable outcomes follows a rigorous grammar.
-
-### **Incentives and the Best Response**
-
-In a strategically interdependent environment, an incentive is a "best response" correspondence. 9 A strategy is a best response if no other strategy available to the player would result in higher expected utility, given the strategies adopted by everyone else. 9
-
-This generates a dynamic system of mutual fit. If player A shifts their strategy to maximize their payoff, player B's current strategy may no longer be a best response. 10 Player B must then shift, which in turn might destabilize player A's new strategy. The causal architecture of the field is the study of how these shifts converge toward, or oscillate around, a state of mutual strategic fit. 5
-
-### **Recursive Anticipation and Common Knowledge**
-
-The reasoning process that leads to a best response is "recursive." It relies on the assumption of "Common Knowledge": a fact is common knowledge if everyone knows it, everyone knows that everyone else knows it, and so on. 5
-
-In high-resolution strategic analysis, common knowledge is the "social glue" that allows for equilibrium. If players cannot assume their opponents are rational, or that their opponents know that they are rational, they cannot reliably predict best responses. 3 This is why signaling—the act of providing information to influence others' beliefs—is such a central part of strategic behavior. 10
-
-### **Equilibrium: The Candidate Rest-State**
-
-The Nash equilibrium is the most famous attempt to capture the point where this recursive reasoning finds a resting place. 10 A set of strategies is a Nash equilibrium if every player's choice is a best response to the choices of others. 7 At this point, expectations are "mutually consistent": no player has a unilateral incentive to change their strategy. 7
-
-It is important to treat equilibrium as a *candidate* for reality rather than a guaranteed outcome. The field recognizes equilibrium in at least four different senses:
-
-1. **Mathematical Solution**: The fixed point where all best-response functions intersect. 7  
-2. **Behavioral Prediction**: The claim that if players are rational and have enough time to learn, they will settle here. 2  
-3. **Interpretive Resting Point**: A tool to explain why a suboptimal situation—like a market failure or an arms race—persists. 24  
-4. **Modeling Convenience**: A simplifying assumption used to ignore the complexities of the learning process. 2
-
-## **The Four Registers of the Field**
-
-Non-cooperative game theory operates in four overlapping but distinct registers. Confusion among these is the source of many critiques of the field's realism.
-
-### **1. The Predictive Register**
-
-The goal here is to anticipate how agents will actually behave in a given setting. 2 This register is increasingly informed by "behavioral game theory," which adjusts the standard rationality assumptions to account for observed human biases, such as loss aversion or limited cognitive depth. 2 Predictive success often depends on whether the "payoff landscape" has been correctly specified, including the hidden costs of social reputation or internal norms. 2
-
-### **2. The Interpretive or Diagnostic Register**
-
-In this mode, the theory is used to "read" the hidden incentive structure of a situation. 2 When we observe a "Prisoner's Dilemma" in the real world—where two banks or nations act in ways that hurt them both—the theory functions as a diagnostic tool. 12 It identifies the "Nash Trap": a situation where individual rationality leads to collective misery because the "rules of the game" do not permit cooperation to be a best response. 6
-
-### **3. The Normative Rationality Register**
-
-Here, the theory serves as a guide for disciplined strategic reasoning. 2 It advises a player on what they *should* do, given that they are facing other rational deliberators. 2 This register is particularly used in high-stakes environments like military deterrence, auction bidding, or corporate negotiations, where the "cost of irrationality" is high. 10
-
-### **4. The Design or Governance Register**
-
-The culmination of the field is "mechanism design"—the engineering of rules to produce specific social or economic outcomes. 2 In this register, the analyst is the "game designer." By calibrating the "payoff landscape"—through taxes, subsidies, laws, or technical protocols—the designer ensures that the desired outcome (e.g., truthful reporting in an auction or cooperation in a team) emerges as the dominant strategy or the unique Nash equilibrium. 19
-
-## **Historical Spine: From Zero-Sum to Strategic Interdependence**
-
-The ontology of strategic interaction did not emerge all at once; it evolved as the limits of simpler models were reached.
-
-### **The von Neumann-Morgenstern Foundation (1920s–1940s)**
-
-Modern game theory began with John von Neumann's proof of the Minimax Theorem for two-person zero-sum games. 7 This work, later expanded in *Theory of Games and Economic Behavior* (1944), focused on "strictly competitive" situations where one player's gain is exactly another's loss. 7 Von Neumann's inspiration was poker—a game not of pure probability, but of "bluffing" and "deception". 20 His goal was to find a "best" strategy that guaranteed a minimum payoff regardless of the opponent's skill. 8
-
-### **The Nash Revolution (1950s)**
-
-John Nash fundamentally broadened the field by moving beyond the two-person zero-sum constraint. 7 He introduced a notion of equilibrium that applied to any finite game with any number of players and any combination of mutual and conflicting interests. 5 Nash's "Nash equilibrium" proved that a state of mutual consistency exists even in games where players can all gain or all lose together. 7 This allowed the theory to be applied to the entire range of social and economic life—from price wars and voting to marriage and evolution. 5
-
-### **The Epistemic and Institutional Turns (1970s–Present)**
-
-Later theorists like Selten, Harsanyi, and Aumann refined the ontology by addressing the role of time and information. 5 They introduced "subgame perfection" to eliminate incredible threats and modeled "incomplete information" as a game of "types" where players update their beliefs as the game progresses. 3 More recently, the field has turned toward "Institutional AI" and "Mechanism Design," where the focus is on building environments that externalize constraints so that even "boundedly rational" agents can reach safe equilibria. 19
-
-## **Boundary Conditions and Scope Conditions**
-
-The power of this ontology is balanced by its scope conditions. It is at its most illuminative in "structured" environments where players, options, and payoffs are relatively stable. 30
-
-### **Where the Ontology Illuminates Powerfully**
-
-* **Negotiated Dependence**: Situations where parties must coordinate to create value but disagree on how to divide it (e.g., labor negotiations, trade treaties). 10  
-* **Deterrence and Signaling**: Environments where agents use "costly actions" to influence others' beliefs and prevent aggression (e.g., nuclear standoffs, market entry deterrence). 10  
-* **Institutional Incentive Analysis**: Reading how rules (like tenure, grading, or tax codes) drive patterned behavior. 14
-
-### **Where the Ontology Becomes Thin or Distorted**
-
-* **Radically Bounded Cognition**: In "pathologically noisy" environments or cases of extreme computational intractability, agents cannot solve for best responses. 30  
-* **Unstable Preferences**: If players' values shift mid-game due to trauma, identity changes, or social contagion, the payoff matrix becomes a "hallucination". 12  
-* **Deeply Institutional Rule-Making**: In cases where the "rules of the game" are endogenous and under constant revision by the players themselves, a static equilibrium analysis may mischaracterize the "fluid political reality". 30
-
-## **Anchor Cases: Grounding the Geometry**
-
-The following four cases provide the conceptual "anchors" for the strategic ontology.
-
-| Case | Strategic Burden | Core Lesson |
-| :---- | :---- | :---- |
-| **Prisoner's Dilemma** | Incentive Conflict. 6 | Individual rationality can lead to collective ruin in the absence of trust or binding rules. 6 |
-| **Matching Pennies** | Pure Opposition. 6 | In zero-sum conflict, the optimal strategy is unpredictability (mixed strategy). 3 |
-| **Battle of the Sexes** | Divergent Coordination. 6 | Interdependence requires shared conventions or "focal points" to resolve multiple equilibria. 6 |
-| **Entry Deterrence** | Credibility & Expectation. 7 | A threat is only a "best response" if the player would actually choose to carry it out. 7 |
-
-## **Synthesis: The Practical Payoff of the Strategic Ontology**
-
-Adopting this way of seeing remains foundational because it identifies the "minimal necessary reality" for coordinated action. It reveals that strategic reality is not defined merely by choice or competition, but by structured interdependence among agents whose incentives, beliefs, and reactions recursively condition one another.
-
-By adopting this ontology, a strategist becomes capable of:
-
-1. **Preventing the Atomistic Error**: Recognizing that you cannot change a system by changing one person's behavior without accounting for how others will "best respond" to that change. 4  
-2. **Diagnosing "Nash Traps"**: Understanding that suboptimal outcomes (like systemic corruption or price wars) are often stable because they are in equilibrium, not because the actors are "evil" or "stupid". 25  
-3. **Engineering for Compliance**: Shifting the focus from "training" agents to align their values to "architecting" environments where compliant behavior is the dominant strategy. 19
-
-This report establishes the grammar that later reports will inherit. It defines the "geometry" that subsequent deep dives into bargaining, information systems, and evolutionary dynamics will inhabit. Without this foundational layer, strategic reasoning remains a collection of disconnected anecdotes; with it, it becomes a unified science of systems.
-
-## **Downstream Dependencies**
-
-This foundational ontology provides the infrastructure for the following modules in the larger canon:
-
-* **Equilibrium and Information Architecture**: Building on the primitives of belief and type spaces to explore signaling and asymmetric info.  
-* **Formal Representation Systems**: Expanding the "Trees and Matrices" section into advanced extensive-form modeling.  
-* **Sequential Commitment**: Deepening the logic of credibility, threats, and backward induction.  
-* **Bargaining and Repeated Interaction**: Exploring how the "Prisoner's Dilemma" geometry changes when the "shadow of the future" is introduced.  
-* **Evolutionary Dynamics and Networks**: Relaxing the "Rationality" assumption to see how populations "discover" equilibria through trial, error, and topological constraint.  
-* **Strategic Failure Analysis**: An inverse-diagnostic manual for troubleshooting systemic inefficiency and "Nash traps."
-
-## **Glossary of Canonical Terms**
-
-* **Action**: A single physical or logical move available to a player at a decision node. 2  
-* **Best Response**: The strategy that maximizes a player's utility given the strategies chosen by all other players. 9  
-* **Common Knowledge**: A fact X is common knowledge if everyone knows X, everyone knows that everyone else knows X, and so on. 5  
-* **Dominant Strategy**: A strategy that is a best response regardless of what opponents do. 7  
-* **Equilibrium**: A state of mutual strategic fit where no player has a unilateral incentive to deviate. 7  
-* **Information Set**: A set of decision nodes where the player cannot distinguish which node they are currently at. 7  
-* **Nash Equilibrium**: The standard solution concept for non-cooperative games. 7  
-* **Payoff**: The material or symbolic reward associated with a game outcome. 6  
-* **Player**: An autonomous agent with preferences and the capacity for choice. 2  
-* **Strategy**: A complete plan specifying an action for every possible information set in the game. 7  
-* **Utility**: A numerical measure of a player's preferences over outcomes. 2  
-* **Zero-Sum**: A game where players' interests are strictly opposed; one's gain is another's loss. 6
-
-## **What This Report Does Not Yet Cover**
-
-To preserve modular boundaries, this document intentionally reserves the following for downstream reports:
-
-1. The mathematical proofs of Nash's existence using fixed-point theorems.  
-2. The detailed mechanics of "Bayesian updating" in games of incomplete information.  
-3. The specific algorithms for "Computational Game Theory" and Large Language Model agent interaction.  
-4. The "Cooperative" branch of the field (Coalitional Bargaining, Shapley Value, Core Analysis).  
-5. The exhaustive "Refinement" catalog (Trembling Hand Perfection, Sequential Equilibrium).  
-6. Detailed historical biographies of game theorists beyond their conceptual impact.
-
-#### **Works cited**
-
-1. Game Theory and Ethics - Stanford Encyclopedia of Philosophy, accessed April 18, 2026, [https://plato.stanford.edu/archives/fall2016/entries/game-ethics/](https://plato.stanford.edu/archives/fall2016/entries/game-ethics/)  
-2. Game Theory | Internet Encyclopedia of Philosophy, accessed April 18, 2026, [https://iep.utm.edu/game-th/](https://iep.utm.edu/game-th/)  
-3. Epistemic Foundations of Game Theory (Stanford Encyclopedia of ..., accessed April 18, 2026, [https://plato.stanford.edu/entries/epistemic-game/](https://plato.stanford.edu/entries/epistemic-game/)  
-4. Segment 5: Strategic Thinking, accessed April 18, 2026, [http://kwanghui.com/mecon/value/Segment%205_1.htm](http://kwanghui.com/mecon/value/Segment%205_1.htm)  
-5. Game Theory Explained | American Experience | Official Site - PBS, accessed April 18, 2026, [https://www.pbs.org/wgbh/americanexperience/features/nash-game/](https://www.pbs.org/wgbh/americanexperience/features/nash-game/)  
-6. Non-cooperative game theory - Wikipedia, accessed April 18, 2026, [https://en.wikipedia.org/wiki/Non-cooperative_game_theory](https://en.wikipedia.org/wiki/Non-cooperative_game_theory)  
-7. Game theory - Wikipedia, accessed April 18, 2026, [https://en.wikipedia.org/wiki/Game_theory](https://en.wikipedia.org/wiki/Game_theory)  
-8. FOUNDATIONS OF NON-COOPERATIVE GAMES - Ron Holzman, accessed April 18, 2026, [https://holzman.technion.ac.il/files/2012/09/mine.pdf](https://holzman.technion.ac.il/files/2012/09/mine.pdf)  
-9. 2. Strategic Interactions - Open Book Publishers, accessed April 18, 2026, [https://books.openbookpublishers.com/10.11647/obp.0466.02.pdf](https://books.openbookpublishers.com/10.11647/obp.0466.02.pdf)  
-10. How John Nash's Work Influenced Economics and Game Theory - A Beautiful Mind, accessed April 18, 2026, [https://www.abeautifulmind.com/how-john-nashs-work-influenced-economics-and-game-theory/](https://www.abeautifulmind.com/how-john-nashs-work-influenced-economics-and-game-theory/)  
-11. Epistemic Foundations of Game Theory - Stanford Encyclopedia of Philosophy, accessed April 18, 2026, [https://plato.stanford.edu/archives/spr2016/entries/epistemic-game/](https://plato.stanford.edu/archives/spr2016/entries/epistemic-game/)  
-12. Foundations of Non-Cooperative Game Theory - ResearchGate, accessed April 18, 2026, [https://www.researchgate.net/publication/227467805_Foundations_of_Non-Cooperative_Game_Theory](https://www.researchgate.net/publication/227467805_Foundations_of_Non-Cooperative_Game_Theory)  
-13. One-Time Games and the Prisoner's Dilemma: Videos & Practice Problems - Pearson, accessed April 18, 2026, [https://www.pearson.com/channels/microeconomics/learn/brian/ch-14-oligopoly/one-time-games-and-the-prisoner-s-dilemma](https://www.pearson.com/channels/microeconomics/learn/brian/ch-14-oligopoly/one-time-games-and-the-prisoner-s-dilemma)  
-14. (PDF) Professor-Student Interaction: A Game Theoretic Perspective - ResearchGate, accessed April 18, 2026, [https://www.researchgate.net/publication/394479968_Professor-Student_Interaction_A_Game_Theoretic_Perspective](https://www.researchgate.net/publication/394479968_Professor-Student_Interaction_A_Game_Theoretic_Perspective)  
-15. AI Systems Have No Hunger: A Thought Experiment on Darwinian Alignment - Research, accessed April 18, 2026, [https://discuss.huggingface.co/t/ai-systems-have-no-hunger-a-thought-experiment-on-darwinian-alignment/174760](https://discuss.huggingface.co/t/ai-systems-have-no-hunger-a-thought-experiment-on-darwinian-alignment/174760)  
-16. The Nash equilibrium: A perspective - PMC - NIH, accessed April 18, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC384684/](https://pmc.ncbi.nlm.nih.gov/articles/PMC384684/)  
-17. Online Markets Workshop: Predictive Game Theory, accessed April 18, 2026, [https://theory.cs.northwestern.edu/dsom-predictive-game-theory/](https://theory.cs.northwestern.edu/dsom-predictive-game-theory/)  
-18. Game Theory - Stanford Encyclopedia of Philosophy, accessed April 18, 2026, [https://plato.stanford.edu/entries/game-theory/](https://plato.stanford.edu/entries/game-theory/)  
-19. Agentic AI, Retrieval-Augmented Generation, and the ... - arXiv, accessed April 18, 2026, [https://arxiv.org/pdf/2603.13244](https://arxiv.org/pdf/2603.13244)  
-20. Von Neumann and the Development of Game Theory - Stanford Computer Science, accessed April 18, 2026, [https://cs.stanford.edu/people/eroberts/courses/soco/projects/1998-99/game-theory/neumann.html](https://cs.stanford.edu/people/eroberts/courses/soco/projects/1998-99/game-theory/neumann.html)  
-21. Multi-Agent Systems - IJCAI, accessed April 18, 2026, [https://www.ijcai.org/Proceedings/01/IJCAI-2001-m.pdf](https://www.ijcai.org/Proceedings/01/IJCAI-2001-m.pdf)  
-22. Game Theory | Open Yale Courses, accessed April 18, 2026, [https://oyc.yale.edu/economics/econ-159](https://oyc.yale.edu/economics/econ-159)  
-23. Computer Science and Decision Theory Fred S. Roberts1 Abstract 1 Introduction - DIMACS, accessed April 18, 2026, [http://dimacs.rutgers.edu/archive/TechnicalReports/TechReports/2007/2007-18.pdf](http://dimacs.rutgers.edu/archive/TechnicalReports/TechReports/2007/2007-18.pdf)  
-24. Theory and Practice of Social Work | PDF - Scribd, accessed April 18, 2026, [https://www.scribd.com/document/941043054/Theory-and-Practice-of-Social-Case-Work-By-Gordon-Hamilton](https://www.scribd.com/document/941043054/Theory-and-Practice-of-Social-Case-Work-By-Gordon-Hamilton)  
-25. (PDF) Diagnosing Structural Change in Digital Interventions: A Configurational Evaluation Framework - ResearchGate, accessed April 18, 2026, [https://www.researchgate.net/publication/394866143_Diagnosing_Structural_Change_in_Digital_Interventions_A_Configurational_Evaluation_Framework](https://www.researchgate.net/publication/394866143_Diagnosing_Structural_Change_in_Digital_Interventions_A_Configurational_Evaluation_Framework)  
-26. Extending Q-Learning for Economic Modelling: A Design Framework with Equilibrium Benchmarks - MDPI, accessed April 18, 2026, [https://www.mdpi.com/2079-3197/14/2/50](https://www.mdpi.com/2079-3197/14/2/50)  
-27. Predictive Game Theory - NASA Technical Reports Server (NTRS), accessed April 18, 2026, [https://ntrs.nasa.gov/citations/20060015677](https://ntrs.nasa.gov/citations/20060015677)  
-28. Chapter 7: Game-Theoretic Foundations of Mechanism Design, accessed April 18, 2026, [https://www.cs.cmu.edu/~conitzer/thesis_ch7.pdf](https://www.cs.cmu.edu/~conitzer/thesis_ch7.pdf)  
-29. Game Theory PDF | PDF | Game Theory | Cognitive Radio - Scribd, accessed April 18, 2026, [https://www.scribd.com/document/368205126/Game-Theory-pdf](https://www.scribd.com/document/368205126/Game-Theory-pdf)  
-30. The Undecidable Game: When Matrices Meet Chaos in the Theater ..., accessed April 18, 2026, [https://michael-filimowicz.medium.com/the-undecidable-game-when-matrices-meet-chaos-in-the-theater-of-strategic-choice-cc9dacec7354](https://michael-filimowicz.medium.com/the-undecidable-game-when-matrices-meet-chaos-in-the-theater-of-strategic-choice-cc9dacec7354)  
-31. A theory of bounded inductive rationality - andrew.cmu.ed, accessed April 18, 2026, [https://www.andrew.cmu.edu/user/coesterh/RIA.pdf](https://www.andrew.cmu.edu/user/coesterh/RIA.pdf)  
-32. The Coordination Gap: Multi-Agent Alternation Metrics for Temporal Fairness in Repeated Games - arXiv, accessed April 18, 2026, [https://arxiv.org/html/2603.05789v3](https://arxiv.org/html/2603.05789v3)
+This report establishes the **ontological constitution** for *Stunspot's Guide to Game Theory* (the Strategic Systems Canon). It defines the foundational shift from isolated parametric optimization to recursive strategic interdependence. Synthesizing non-cooperative game theory from von Neumann and Morgenstern through Nash, Schelling, Selten, Harsanyi, and Aumann, Report A supplies the load-bearing primitives—players, actions, strategies, ordinal vs. cardinal utility, information structures, dominance, best-response correspondences, and equilibrium—together with verified canonical payoff geometries, failure-mode repairs, and the `A-ONT` Strategic Field Frame.
 
 ---
+
+## 2. Executive Orientation & Foundational Thesis
+
+Game theory is often caricatured as puzzle math for parlor games. In model-facing strategic analysis, it is something far more useful: an **ontology of interdependent systems**. When an AI assistant explains institutional failure, market competition, negotiation breakdown, or organizational dysfunction with vague motive-talk (*"they are irrational"*, *"management is greedy"*, *"the market panicked"*), it has failed to read the game underneath.
+
+**Foundational Thesis:** *Strategic reality begins where isolated optimization fails. Outcomes are not merely chosen; they are jointly produced by interdependent agents whose incentives, beliefs, and actions recursively condition one another—so an incentive is never a standalone reward, only a best response inside a field of other choosers.*
+
+---
+
+## 3. The Ontological Shift: From Parametric Choice to Strategic Interdependence
+
+Traditional decision theory models a **game against nature**: the environment is static or stochastic, but indifferent to the observer's reasoning. A farmer deciding when to plant based on a weather forecast optimizes against exogenous probabilities; the rain does not anticipate the farmer's schedule.
+
+Strategic interaction begins when the environment contains other deliberating agents whose choices jointly determine payoffs. Uncertainty ceases to be merely **parametric** (ignorance or noise) and becomes **strategic** (no single agent controls the outcome, and every agent knows that every other agent is reasoning about them).
+
+| Feature | Parametric Decision Theory | Strategic Game Theory (Non-Cooperative) |
+|---|---|---|
+| **Agent Focus** | Isolated optimizer facing an indifferent environment | Interacting agents whose choices mutually determine outcomes |
+| **Event Probabilities** | Exogenous moves of Nature or fixed distributions | Endogenous consequences of mutual anticipation and play |
+| **Recursive Reasoning** | Absent; the environment does not model the agent | Central; players model how others model them |
+| **Core Analytical Problem** | Expected-value / expected-utility choice under risk | Mutual consistency of best responses under interdependence |
+| **Canonical Example** | Choosing crop timing against rainfall forecasts | Setting a competitive price against a rival who watches your price |
+
+This shift rewires how an analyst reads incentives. An agent does not have an unqualified incentive to *"cooperate"* or *"comply"*; an agent has an incentive to cooperate **if and only if** the expected utility of cooperating—after accounting for others' best responses and retaliatory or rewarding rules—meets or exceeds the utility of every available deviation.
+
+---
+
+## 4. Primitives of the Strategic Ontology
+
+Non-cooperative game theory treats five elements as primitive building blocks. Every downstream report in the canon inherits these definitions without redefinition.
+
+### Players and Agency
+A **player** is an autonomous unit of decision-making equipped with preferences over outcomes and a set of feasible actions. Players need not be human individuals; they may be firms, states, bureaus, biological lineages, or software agents. Non-cooperative game theory practices **methodological individualism**: even when groups appear to cooperate, the theory demands an account of why each constituent agent has an individual incentive to uphold the arrangement without assuming costless external enforcement.
+
+### Actions vs. Strategies
+An **action** (`a_i`) is a discrete or continuous move taken at a single decision point (e.g., setting a price today or moving a rook). A **strategy** (`s_i`) is a **complete contingent plan** specifying which action player `i` will choose at *every* information set where player `i` might be called upon to move—including contingencies that never occur along the equilibrium path.
+- A **pure strategy** picks one definite action at each information set.
+- A **mixed strategy** (`σ_i`) assigns a probability distribution over pure strategies, capturing deliberate unpredictability or population-level heterogeneity.
+
+### Material Payoffs vs. Utility (Ordinal vs. Cardinal)
+A **payoff** is the raw material or observable outcome of play (dollars, territory, market share, prison years). **Utility** (`u_i`) is a numerical representation of player `i`'s preference ordering over outcomes.
+- **Ordinal utility** ranks deterministic outcomes (`A ≻ B ≻ C`) and is invariant under any strictly increasing transformation; it suffices for pure-strategy dominance and deterministic best responses.
+- **Cardinal (von Neumann–Morgenstern) expected utility** is required whenever risk, lotteries, or mixed strategies enter. It is invariant only under **positive affine transformations** (`a · u_i + b` with `a > 0`), because ratios of payoff differences govern risk aversion and mixed-strategy indifference.
+
+Utility does not assume narrow selfishness. It readily encodes altruism, spite, fairness preferences, status costs, or internalized guilt—provided those preferences are stable enough across the modeled interaction to discipline predictions rather than serve as post-hoc excuses.
+
+### Information Structure
+The **information structure** specifies what players know when they act:
+- **Perfect vs. Imperfect Information:** Whether every prior move is observable (chess) or some moves are hidden or simultaneous (poker, sealed bids).
+- **Complete vs. Incomplete Information:** Whether the game's payoff functions and player types are commonly known, or players face uncertainty about opponents' hidden costs, valuations, or motives.
+
+### Best Responses, Dominance, and Equilibrium
+Given opponents' strategy profile `s_-i`, player `i`'s **best-response correspondence** `BR_i(s_-i)` is the set of strategies maximizing `u_i(s_i, s_-i)`.
+- **Strict Dominance:** Strategy `s_i` strictly dominates `s'_i` if `u_i(s_i, s_-i) > u_i(s'_i, s_-i)` for *every* possible opponent profile `s_-i`. Rational players never play strictly dominated strategies; iteratively removing them (**IESDS**) solves dominance-solvable games without assuming equilibrium conjectures.
+- **Weak Dominance:** Strategy `s_i` weakly dominates `s'_i` if it is always at least as good and strictly better against at least one `s_-i`. Unlike strict dominance, the order of eliminating weakly dominated strategies can alter surviving outcomes.
+- **Nash Equilibrium (NE):** A strategy profile `s*` (pure or mixed) such that `s*_i ∈ BR_i(s*_-i)` for every player `i`—no player can strictly improve expected utility by deviating unilaterally.
+
+---
+
+## 5. Four Senses of Equilibrium and Four Analytical Registers
+
+Treating Nash equilibrium as a magical prophecy causes half the bad criticism—and half the bad application—of game theory. Keep its **four senses** distinct:
+1. **Mathematical Fixed Point:** The intersection of best-response correspondences (guaranteed to exist in mixed strategies for every finite game by Nash's 1950/1951 theorem via Kakutani/Brouwer fixed points).
+2. **Behavioral Prediction:** A candidate rest-state toward which rational or adapting agents may converge under stable rules and sufficient learning.
+3. **Diagnostic Resting Point:** An explanation for why a dysfunctional pattern (price war, arms race, bureaucratic corruption) persists—because unilateral deviation hurts the deviator.
+4. **Modeling Benchmark:** A disciplined baseline against which behavioral deviations, framing effects, and learning dynamics can be measured.
+
+Across the canon, game theory operates in **four distinct analytical registers**:
+
+| Register | Core Question | Operational Output | Primary Risk if Confused |
+|---|---|---|---|
+| **Predictive** | *What will agents actually do?* | Forecast calibrated with behavioral/learning limits | Mistaking idealized NE for guaranteed human play |
+| **Diagnostic / Interpretive** | *What hidden game makes this mess stable?* | Identification of Nash traps and incentive geometry | Post-hoc rationalization by inventing arbitrary utilities |
+| **Normative / Advisory** | *What should this player do against rational rivals?* | Best-response strategy, dominance check, commitment move | Assuming rivals are hyper-rational when they are Level-k |
+| **Design / Governance** | *What rules make the desired outcome self-enforcing?* | Mechanism/rule architecture (deepened in Report G) | Moralizing behavior instead of altering incentives |
+
+---
+
+## 6. Historical Spine: From Zero-Sum to Institutional Design
+
+1. **von Neumann & Morgenstern (1928, 1944):** Established the Minimax Theorem for two-person zero-sum games and axiomatized cardinal expected utility (`Theory of Games and Economic Behavior`). Proved that strictly competitive games have a unique value and optimal mixed strategies.
+2. **Nash (1950, 1951):** Generalized equilibrium beyond zero-sum conflict to arbitrary finite `n`-player non-cooperative games—opening mixed-motive conflict, coordination, and market competition to unified analysis.
+3. **Schelling (1960):** Demonstrated that focal points, credible commitments, threats, promises, and self-binding shape real-world equilibrium selection far beyond bare payoff matrices.
+4. **Selten, Harsanyi & Aumann (1965–1987):** Extended the ontology across time (Subgame Perfection), private types (Bayesian games), and interactive epistemology (Common Knowledge, Correlated Equilibrium, Agreement Theorem).
+5. **Mechanism Design, Evolutionary & Algorithmic Turns (1970s–Present):** Inverted the field into institutional engineering (Hurwicz, Myerson, Maskin, Milgrom, Roth), relaxed hyper-rationality via evolutionary/behavioral dynamics (Maynard Smith, Axelrod, Camerer, Young), and quantified computational and network limits (Roughgarden, Nisan, Daskalakis).
+
+---
+
+## 7. Verified Anchor Cases: Four Canonical Geometries
+
+Every strategic analyst should hold four baseline `2 × 2` payoff geometries in working memory, with every equilibrium verified explicitly. (Row = Player 1, Column = Player 2; cells list `(u_1, u_2)`.)
+
+### 1. Prisoner's Dilemma (Incentive Conflict & the Nash Trap)
+
+| P1 \ P2 | Cooperate (`C`) | Defect (`D`) |
+|---|---|---|
+| **Cooperate (`C`)** | `(3, 3)` | `(0, 5)` |
+| **Defect (`D`)** | `(5, 0)` | `(1, 1)` |
+
+- **Verification:** Against `C`, `5 > 3` favors `D`; against `D`, `1 > 0` favors `D`. Thus `D` strictly dominates `C` for both players.
+- **Unique NE:** `(D, D)` yielding `(1, 1)`—strictly Pareto-dominated by `(C, C)` yielding `(3, 3)`.
+- **Lesson:** Collective misery can be individually rational and stable without malice or stupidity. Escaping a Nash trap requires changing the game (repetition, binding contracts, monitoring, or payoffs), not lecturing the players.
+
+### 2. Matching Pennies (Pure Opposition & Mixed-Strategy Indifference)
+
+| P1 \ P2 | Heads (`H`) | Tails (`T`) |
+|---|---|---|
+| **Heads (`H`)** | `(1, -1)` | `(-1, 1)` |
+| **Tails (`T`)** | `(-1, 1)` | `(1, -1)` |
+
+- **Verification:** Zero-sum (`u_1 + u_2 = 0` in every cell); no pure-strategy NE exists because one player always wants to switch. In mixed strategies, Player 1 plays `H` with probability `p` to leave Player 2 indifferent: `E_2(H) = -p + (1 - p) = 1 - 2p` equals `E_2(T) = p - (1 - p) = 2p - 1` when `p = 1/2`. Symmetrically `q = 1/2`.
+- **Unique NE:** `(1/2 H + 1/2 T, 1/2 H + 1/2 T)`, expected payoff `(0, 0)`.
+- **Lesson:** In strictly competitive games, predictability is exploitable; equilibrium randomization makes the opponent indifferent rather than chasing a static optimum.
+
+### 3. Battle of the Sexes (Divergent Coordination & Multiplicity)
+
+| P1 \ P2 | Opera (`O`) | Boxing (`B`) |
+|---|---|---|
+| **Opera (`O`)** | `(3, 2)` | `(0, 0)` |
+| **Boxing (`B`)** | `(0, 0)` | `(2, 3)` |
+
+- **Verification:** Two pure-strategy NE: `(O, O)` yielding `(3, 2)` and `(B, B)` yielding `(2, 3)`. One mixed-strategy NE: Player 1 chooses `p = P(O)` to equate `E_2(O) = 2p` with `E_2(B) = 3(1 - p)`, giving `5p = 3 ⇒ p = 3/5 (0.6)`. Player 2 chooses `q = P(O)` to equate `E_1(O) = 3q` with `E_1(B) = 2(1 - q)`, giving `5q = 2 ⇒ q = 2/5 (0.4)`. Expected payoffs are `(6/5, 6/5) = (1.2, 1.2)` with miscoordination probability `0.6 × 0.6 + 0.4 × 0.4 = 0.52`.
+- **Lesson:** Payoff logic alone cannot select among multiple equilibria; real coordination relies on focal points, conventions, communication, or timing.
+
+### 4. Static Entry Deterrence (Why Equilibrium Alone Misses Credibility)
+
+| Entrant \ Incumbent | Accommodate (`A`) | Fight (`F`) |
+|---|---|---|
+| **Enter (`E`)** | `(2, 2)` | `(-1, -1)` |
+| **Stay Out (`O`)** | `(0, 5)` | `(0, 5)` |
+
+- **Verification:** Two pure-strategy NE in the simultaneous matrix: `(E, A)` (since `2 > 0` and `2 > -1`) and `(O, F)` (since `0 > -1` and `5 ≥ 5`).
+- **Lesson:** Static Nash equilibrium admits `(O, F)` even though fighting after entry yields `-1 < 2`. Exposing why `Fight` is an incredible threat requires the sequential game tree and Subgame Perfection (Reports C and D).
+
+---
+
+## 8. Failure Modes and Repair Table
+
+| Failure Mode | Mechanism | Typical Analytical Mistake | Canon Repair Move |
+|---|---|---|---|
+| **Atomistic / Parametric Error** | Treating a strategic rival as passive Nature | Forecasting revenue after a price cut while assuming rivals hold prices fixed | Compute rival best responses `BR_-i(a_i)` before projecting outcomes |
+| **Motive Speculation** | Explaining stable bad outcomes as stupidity or evil | *"Teams keep hoarding data because they don't care about the company"* | Check whether hoarding is a Nash best response to local KPIs or risk asymmetry |
+| **Equilibrium Prophecy** | Treating a single NE as a guaranteed empirical forecast | Predicting instant convergence in a multi-equilibrium or high-complexity game | State equilibrium sense (benchmark vs. prediction), check multiplicity, and verify learning/focal-point support |
+| **Ordinal/Cardinal Collapse** | Using ordinal rankings inside expected-utility or mixed-strategy math | Ranking outcomes `1, 2, 3` and solving mixed-strategy indifference probabilities from arbitrary ranks | Confirm cardinal vNM utility (positive affine scale) before computing mixtures or risk trade-offs |
+| **Register Mixing** | Blending normative advice, empirical prediction, and moral condemnation | Switching mid-analysis from *"what maximizes profit"* to *"why they failed morally"* | Explicitly declare the active register (Predictive, Diagnostic, Normative, or Design) |
+| **Action/Strategy Collapse** | Describing a single observed move as a complete strategy | Calling *"they cut prices"* a strategy without specifying reactions to rival contingencies | Specify contingent responses across all relevant information sets |
+
+---
+
+## 9. Operational Doctrine for Strategic Analysis
+
+1. **Test for Interdependence First:** Before applying single-agent optimization, ask whether any other actor's response changes the value of your choice. If yes, leave parametric analysis immediately.
+2. **Name the Register:** State whether the task is Predictive, Diagnostic, Normative, or Design; each requires different evidence and outputs.
+3. **Separate Material Payoffs from Effective Utility:** Account for risk aversion, time horizons, reputation, and institutional penalties explicitly—never smuggle unexplained motives into post-hoc utility scores.
+4. **Check Dominance Before Searching for Equilibria:** Strictly dominated strategies collapse the problem immediately; never confuse weak-dominance elimination with order-independent strict elimination.
+5. **Respect Multiplicity:** When multiple equilibria exist (as in Battle of the Sexes or Stag Hunt), never declare a single winner from the matrix alone—surface the convention, focal point, or institutional rule doing the selection work.
+6. **Diagnose Traps Before Blaming People:** When a suboptimal outcome persists across personnel turnover, treat it as a candidate Nash trap and map the unilateral deviation penalty before prescribing training or exhortation.
+
+---
+
+## 10. Assistant Imitation Patterns
+
+### Pattern 1: Escaping the Atomistic Error
+- **Naive:** *"If we cut subscription prices by 20% and demand elasticity is −1.5, our volume will surge and market share will expand permanently."*
+- **Canon-Disciplined:** *"That elasticity estimate treats the market parametrically—as if competitors were weather. Because your main rival matches price cuts rapidly (strategic complements in Bertrand-style pricing), compute the best-response equilibrium: a 20% cut is likely to trigger a matching cut, moving both firms into a lower-margin Nash trap unless you differentiate the offer or hold a verifiable cost advantage."*
+
+### Pattern 2: Diagnosing a Nash Trap Without Moralizing
+- **Naive:** *"Sales and engineering keep throwing half-baked features over the wall because both teams lack collaborative culture; we should run a teamwork workshop."*
+- **Canon-Disciplined:** *"Persistent cross-team friction surviving multiple hires points to a Prisoner's Dilemma payoff geometry, not a culture deficit. Sales is compensated on quarterly bookings (`+5` for shipping promises immediately), while engineering absorbs post-launch outage penalties (`-1` when resisting, `-3` when absorbing silent debt). A workshop leaves the payoff matrix untouched; shift the rules—for example, tie a share of sales commission to 90-day implementation acceptance—so cooperation becomes each team's best response."*
+
+### Pattern 3: Handling Multiplicity Honestly
+- **Naive:** *"Game theory proves both platforms will converge on the superior open technical standard."*
+- **Canon-Disciplined:** *"Standard adoption has a Battle-of-the-Sexes / coordination payoff geometry with multiple Nash equilibria: both on Standard A, both on Standard B, or costly miscoordination. Superior technical merit alone does not guarantee convergence if an installed base or dominant vendor anchors expectations on Standard B. To predict or steer adoption, identify the focal point, switching-cost asymmetry, and pre-commitment moves (Reports D and I)."*
+
+---
+
+## 11. RAG-Ready Artifacts
+
+### Strategic Field & Payoff Frame (`A-ONT`)
+
+| Field | Allowed Values / Format | Operational Purpose |
+|---|---|---|
+| `decision_regime` | `parametric` \| `strategic_noncooperative` \| `mixed_nature_and_strategic` | Prevents applying single-agent optimization to reactive rivals |
+| `active_register` | `predictive` \| `diagnostic` \| `normative` \| `design` | Prevents mixing empirical forecasts with moral or design claims |
+| `players` | Named list of autonomous decision units (flag unitary vs. coalition risk) | Anchors agency explicitly |
+| `utility_scale` | `ordinal` (pure deterministic) \| `cardinal_vnm` (risk/mixed strategies) | Blocks invalid expected-utility arithmetic on ordinal ranks |
+| `geometry_archetype` | `dominance_pd` \| `zero_sum_opposition` \| `coordination_multi` \| `sequential_credibility` \| `custom` | Routes quickly to relevant structural failure modes |
+| `equilibrium_status` | `unique_dominant` \| `unique_mixed` \| `multiple_equilibria` \| `unverified` | Prevents false certainty when selection requires focal points or dynamics |
+
+### Ontological Intake Checklist
+1. Whose response changes my payoff, and am I modeling them as an optimizing agent rather than passive Nature?
+2. Are we specifying complete contingent **strategies**, or merely isolated **actions**?
+3. Do mixed strategies or risk trade-offs require **cardinal vNM utility** rather than ordinal preference ranks?
+4. Is the observed dysfunction a **Nash trap** (stable because unilateral deviation loses) rather than mere error or malice?
+5. If multiple equilibria exist, what non-payoff mechanism (focal point, timing, convention, rule) selects among them?
+
+---
+
+## 12. Boundary Discipline & Canon Continuity
+
+| Concept | Report A Treatment | Deepened In |
+|---|---|---|
+| Beliefs, Common Knowledge, Incomplete Information | Ontological preview | **Report B** (Equilibrium and Information) |
+| Matrices, Trees, Information Sets, Type Spaces | Anchor `2 × 2` examples | **Report C** (Strategic Representation and Formalization) |
+| Timing, Subgame Perfection, Credible Commitments | Entry-deterrence preview | **Report D** (Sequential Strategy and Dynamic Commitment) |
+| Surplus Division, Coalitions, Core & Shapley | Non-cooperative boundary | **Report E** (Bargaining, Coalition Pressure, and Surplus Division) |
+| Repeated PD, Discounting & Folk Theorem | One-shot PD baseline | **Report F** (Repeated Interaction, Reputation, and the Shadow of the Future) |
+| Designing Rules & Incentive Compatibility | Design register introduction | **Report G** (Mechanism Design and Institutional Engineering) |
+| Selection Without Deliberation | Rational-player baseline | **Report H** (Evolutionary and Population Game Dynamics) |
+| Inverse Diagnosis of Persistent Traps | Diagnostic register foundation | **Report J** (Strategic Failure and Diagnostic Analysis) |
+
+**Scope Limits:** Where cognitive bounds are extreme, preferences shift rapidly mid-interaction through trauma or identity contagion, or players continually rewrite the rules themselves, static one-shot equilibrium becomes thin and must hand off to behavioral, evolutionary, or institutional-ecology lenses (Reports D, H, K, and L).
+
+---
+
+## 13. Source Conflict Map
+
+- **Rational-Choice Idealization vs. Behavioral Realism:** Classical non-cooperative theory assumes hyper-rational expected-utility maximizers; behavioral game theory (Camerer, Kahneman, Tversky) documents framing effects, loss aversion, social preferences, and shallow Level-k depth. **Canon Integration:** Keep classical equilibrium as the structural benchmark that exposes incentive geometry, then layer behavioral depth and cognitive bounds explicitly when predicting live human play (Reports D, H, and K).
+- **Non-Cooperative Methodological Individualism vs. Cooperative Coalition Primitives:** Cooperative theory models binding coalition agreements directly; non-cooperative theory demands micro-foundations showing why agreements self-enforce. **Canon Integration:** Use non-cooperative self-enforcement as the default test of durability, and bridge to cooperative benchmarks (Nash Bargaining, Core, Shapley Value) via the Nash Program in Report E.
+
+---
+
+## 14. Doctrine Capsule
+
+1. Strategic reality starts the moment another chooser's reaction alters your best move.
+2. An incentive is never an isolated reward; it is a best response inside a web of mutual expectations.
+3. Keep **actions** (single moves) distinct from **strategies** (complete contingent plans).
+4. Use **ordinal** ranks only for deterministic orderings; use **cardinal vNM utility** for risk and mixed strategies.
+5. Equilibrium is a candidate rest-state—never an automatic prophecy.
+6. A persistent mess that survives personnel turnover is usually a **Nash trap**, not a character defect.
+7. Never let a single payoff matrix settle a multi-equilibrium game without naming the selection mechanism.
+8. Change the rules, payoffs, or information when you want behavior to change durably; exhortation leaves best responses intact.
+
+---
+
+## 15. What Report A Gives the Canon
+
+Report A provides the **Strategic Constitution**: the invariant vocabulary of players, strategies, cardinal utility, dominance, best responses, equilibrium senses, and analytical registers. Every later report inherits this geometry—first adding beliefs and hidden information in Report B, then formalizing representations in Report C.
+
+---
+
+## Primary Anchor Bibliography
+
+- von Neumann, J., & Morgenstern, O. (1944). *Theory of Games and Economic Behavior*. Princeton University Press.
+- Nash, J. F. (1950). "Equilibrium Points in *n*-Person Games." *Proceedings of the National Academy of Sciences*, 36(1), 48–49; and (1951). "Non-Cooperative Games." *Annals of Mathematics*, 54(2), 286–295.
+- Luce, R. D., & Raiffa, H. (1957). *Games and Decisions: Introduction and Critical Survey*. Wiley.
+- Schelling, T. C. (1960). *The Strategy of Conflict*. Harvard University Press.
+- Fudenberg, D., & Tirole, J. (1991). *Game Theory*. MIT Press.
+- Gibbons, R. (1992). *Game Theory for Applied Economists*. Princeton University Press.
+- Osborne, M. J., & Rubinstein, A. (1994). *A Course in Game Theory*. MIT Press.
+- Camerer, C. F. (2003). *Behavioral Game Theory: Experiments in Strategic Interaction*. Princeton University Press.
+- Myerson, R. B. (1991). *Game Theory: Analysis of Conflict*. Harvard University Press.

@@ -7,9 +7,10 @@
 **The Strategic Systems Canon**  
 *A model-facing knowledge canon for incentives, interdependence, equilibrium, institutional design, strategic failure, and long-run governance.*
 
-![Status](https://img.shields.io/badge/status-first_release-darkgreen)
-![Reports](https://img.shields.io/badge/source_reports-12-blue)
-![Compiled Packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
+![Status](https://img.shields.io/badge/status-v1.1_release-darkgreen)
+![Source reports](https://img.shields.io/badge/source_reports-12-blue)
+![Compiled packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
+![Omnibus](https://img.shields.io/badge/omnibus-1-informational)
 ![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-darkgrey)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21039265.svg)](https://doi.org/10.5281/zenodo.21039265)
 
@@ -17,7 +18,7 @@ A Markdown-native knowledge canon by Sam “stunspot” Walker / Collaborative D
 
 *Stunspot's Guide to Game Theory* is built primarily for model-facing use: AI Projects, RAG systems, long-context workspaces, agent memory layers, NotebookLM-style tools, and strategic-analysis assistants. Human readers can browse it as a field manual, but the deeper purpose is to give models a stable doctrinal substrate for reasoning about strategic systems with less hand-waving and more structural grip.
 
-When loaded into an AI workspace, this canon gives the assisting model a practical vocabulary for incentives, best responses, common knowledge, information asymmetry, sequential commitment, bargaining pressure, repeated interaction, mechanism design, evolutionary dynamics, network externalities, strategic failure, inverse reconstruction, and institutional evolution.
+When loaded into an AI workspace, this canon gives the assisting model a practical vocabulary and unified operational toolkit (`A-ONT` through `L-ECO`) for incentives, best responses, common knowledge, information asymmetry, sequential commitment, bargaining pressure, repeated interaction, mechanism design, evolutionary dynamics, network externalities, strategic failure, inverse reconstruction, and institutional evolution.
 
 At its core is a simple strategic premise:
 
@@ -28,15 +29,19 @@ Use it as RAG substrate.
 Use it as project knowledge.  
 Use it as doctrine for AI agents tasked with diagnosing failures, modeling incentives, designing mechanisms, interpreting conflict, or stress-testing institutional arrangements.
 
+Part of the Stunspot’s Guide to… Advanced Knowledge Base Library  
+Browse the full library:  
+[Gateway Repo](https://github.com/Stunspot/stunspots-guides) · [stunspot.com](https://stunspot.com/#guides)
+
 ---
 
 ## Start Here
 
-- [Canon Map](./docs/canon-map.md) — the report sequence and conceptual progression.
+- [Canon Map](./docs/canon-map.md) — the report sequence, four-volume architecture, and artifact spine (`A-ONT`–`L-ECO`).
 - [How to Use This Canon](./docs/how-to-use-this-canon.md) — practical loading, reading, and AI/RAG usage guidance.
 - [Knowledge Packs](./docs/knowledge-packs.md) — which upload format to use for which workflow.
-- [Manifest](./MANIFEST.md) — source-to-output mappings, counts, and release file inventory.
-- [Status](./STATUS.md) — maturity, scope, and maintenance notes.
+- [Manifest](./MANIFEST.md) — source-to-output mappings, counts, and complete release file inventory.
+- [Status](./STATUS.md) — release maturity, scope, and maintenance notes.
 
 ---
 
@@ -58,22 +63,22 @@ Most users should start with the **compiled packs**. They preserve the intellect
 
 ## What This Canon Covers
 
-The canon is organized as **12 source reports** across **4 compiled volumes**:
+The canon is organized as **12 source reports** across **4 compiled volumes**, unified by Report L's artifact registry (`A-ONT` through `L-ECO`) and selective lens-trigger routing matrix:
 
-| Sequence | Report | Strategic Function |
-|---:|---|---|
-| A | The Geometry of Strategic Conflict | Establishes the ontology of players, actions, strategies, payoffs, utility, best responses, and equilibrium. |
-| B | Equilibrium and Information | Explains stability, beliefs, common knowledge, incomplete information, and strategic knowledge systems. |
-| C | Strategic Representation and Formalization | Shows how matrices, trees, information sets, and type spaces model strategic reality. |
-| D | Sequential Strategy and Dynamic Commitment | Introduces time, credibility, subgames, backward induction, threats, promises, and commitment devices. |
-| E | Bargaining, Coalition Pressure, and Surplus Division | Frames settlement, negotiated dependence, coalition constraints, outside options, and surplus allocation. |
-| F | Repeated Interaction, Reputation, and the Shadow of the Future | Maps cooperation, punishment, trust, retaliation, relational stability, and endgame collapse. |
-| G | Mechanism Design and Institutional Engineering | Treats institutions as engineered strategic environments built to make desired behavior incentive-compatible. |
-| H | Evolutionary and Population Game Dynamics | Moves from deliberating agents to selection, imitation, replicators, ESS, and strategy without deliberation. |
-| I | Networked Games, Externalities, and Systemic Inefficiency | Analyzes coordination failure, congestion, spillovers, cascades, and the price of anarchy. |
-| J | Strategic Failure and Diagnostic Analysis | Turns the canon backward: from observed dysfunction to hidden incentives, transmission mechanisms, and root causes. |
-| K | System Reconstruction and Applied Strategic Method | Builds workflows for reconstructing the real game, validating models, and supporting intervention decisions. |
-| L | Institutional Evolution and Strategic Ecology | Extends analysis to long-run institutional fitness, adaptation, succession, lock-in, and civilizational stability. |
+| Sequence | Report | Artifact ID | Strategic Function |
+|---:|---|---|---|
+| A | [The Geometry of Strategic Conflict](./knowledge-packs/by-report/a-the-geometry-of-strategic-conflict.md) | `A-ONT` | Establishes players, actions vs. strategies, cardinal utility, dominance, best responses, and canonical equilibrium geometries. |
+| B | [Equilibrium and Information](./knowledge-packs/by-report/b-equilibrium-and-information.md) | `B-EPI` | Explains belief hierarchies, common knowledge, incomplete information, signaling, screening, refinements, and Global Games. |
+| C | [Strategic Representation and Formalization](./knowledge-packs/by-report/c-strategic-representation-and-formalization.md) | `C-REP` | Shows how matrices, trees, information sets, and type spaces model strategic reality under controlled omission and the Second Rendering Rule. |
+| D | [Sequential Strategy and Dynamic Commitment](./knowledge-packs/by-report/d-sequential-strategy-and-dynamic-commitment.md) | `D-SEQ` | Introduces time, subgame perfection, credible threats/promises, self-binding, first- vs. second-mover timing, and dynamic inconsistency. |
+| E | [Bargaining, Coalition Pressure, and Surplus Division](./knowledge-packs/by-report/e-bargaining-coalition-pressure-and-surplus-division.md) | `E-BRG` | Frames Nash and Rubinstein settlement, inside vs. outside options (OOP), Core/Shapley blocking, Two-Level win-sets, and bargaining failure. |
+| F | [Repeated Interaction, Reputation, and the Shadow of the Future](./knowledge-packs/by-report/f-repeated-interaction-reputation-and-the-shadow-of-the-future.md) | `F-REP` | Maps discounting thresholds, Folk Theorems, penal codes, renegotiation-proofness, monitoring regimes, reputation, and relational contracts. |
+| G | [Mechanism Design and Institutional Engineering](./knowledge-packs/by-report/g-mechanism-design-and-institutional-engineering.md) | `G-MEC` | Treats institutions as engineered rule-sets: Revelation Principle, Myerson's Lemma, VCG caveats, matching markets, Wilson robustness, and braiding. |
+| H | [Evolutionary and Population Game Dynamics](./knowledge-packs/by-report/h-evolutionary-and-population-game-dynamics.md) | `H-EVO` | Moves from deliberation to ESS, replicator flow, RPS cycles, stochastic stability, finite Moran drift (`1/3`-Law), network reciprocity, and routines. |
+| I | [Networked Games, Externalities, and Systemic Inefficiency](./knowledge-packs/by-report/i-networked-games-externalities-and-systemic-inefficiency.md) | `I-NET` | Analyzes congestion potentials, Pigou/Braess paradoxes, PoA vs. PoS, Katz–Bonacich / `λ_min` peer games, cascades, and multiplex financial risk. |
+| J | [Strategic Failure and Diagnostic Analysis](./knowledge-packs/by-report/j-strategic-failure-and-diagnostic-analysis.md) | `J-DIA` | Turns the canon backward: traps vs. cliffs vs. collapse, Symptom/Transmission/Root separation, inverse identifiability, ACH, and Goodhart shadow metrics. |
+| K | [System Reconstruction and Applied Strategic Method](./knowledge-packs/by-report/k-system-reconstruction-and-applied-strategic-method.md) | `K-VAL` | Builds applied workflows: parsimonious modelcraft, five-layer validation, falsification contracts, scenario triggers, and decision-support artifacts. |
+| L | [Institutional Evolution and Strategic Ecology](./knowledge-packs/by-report/l-institutional-evolution-and-strategic-ecology.md) | `L-ECO` | Extends analysis to institutions-as-equilibria, drift/layering/counterpositioning, prognosis, and unifies `A-ONT`–`L-ECO` into one execution layer. |
 
 The intellectual center of gravity is not “game theory as puzzle math.” It is game theory as a practical systems language for reading and designing environments where agents adapt around one another.
 
@@ -97,11 +102,11 @@ The canon can be read straight through, but most readers should enter through th
 
 ### If you need foundations
 
-Start with **A-C**. These reports establish the primitive language of strategic reality: interdependence, equilibrium, information, and formal representation.
+Start with **A–C**. These reports establish the primitive language of strategic reality: interdependence, equilibrium, information, and formal representation.
 
 ### If you are modeling conflict over time
 
-Start with **D-F**. These reports cover sequence, commitment, bargaining, repeated games, reputation, punishment, cooperation, and the shadow of the future.
+Start with **D–F**. These reports cover sequence, commitment, bargaining, repeated interaction, reputation, punishment, cooperation, and the shadow of the future.
 
 ### If you are designing institutions or platforms
 
@@ -109,11 +114,11 @@ Start with **G**, then pair it with **B**, **F**, and **K**. Mechanism design de
 
 ### If a system is failing and the visible explanation feels stupid
 
-Start with **J-K**. Treat observed dysfunction as evidence of a hidden game. Reconstruct players, payoffs, information flows, constraints, and transmission mechanisms before prescribing fixes.
+Start with **J–K**. Treat observed dysfunction as evidence of a hidden game. Reconstruct players, payoffs, information flows, constraints, and transmission mechanisms before prescribing fixes.
 
-### If you are analyzing long-run governance or civilizational stability
+### If you are analyzing long-run governance or building a canon-guided assistant
 
-Start with **L**, then work backward through **G**, **I**, **J**, and **K**. Institutional persistence is a strategic ecology problem, not a static virtues list.
+Start with **L**, then work backward through **G**, **I**, **J**, and **K**. Report L combines long-run institutional ecology with the unified `A-ONT`–`L-ECO` artifact registry and selective lens-trigger routing matrix.
 
 ---
 
@@ -134,6 +139,7 @@ For model-facing ingestion:
 
 ```text
 .
+├── .editorconfig
 ├── .gitattributes
 ├── .gitignore
 ├── .github/
@@ -142,7 +148,9 @@ For model-facing ingestion:
 │   │   ├── config.yml
 │   │   ├── source-quality-or-citation-note.yml
 │   │   └── typo-or-clarity-fix.yml
-│   └── pull_request_template.md
+│   ├── pull_request_template.md
+│   └── workflows/
+│       └── line-ending-policy.yml
 ├── README.md
 ├── LICENSE.md
 ├── CITATION.cff
@@ -163,46 +171,27 @@ For model-facing ingestion:
 │   │   └── default.html
 │   └── assets/
 │       ├── brand/
-│       │   └── coldwire-bg.jpg
 │       └── css/
 │           └── style.css
 └── knowledge-packs/
+    ├── README.md
     ├── by-report/
-    │   ├── a-the-geometry-of-strategic-conflict.md
-    │   ├── b-equilibrium-and-information.md
-    │   ├── c-strategic-representation-and-formalization.md
-    │   ├── d-sequential-strategy-and-dynamic-commitment.md
-    │   ├── e-bargaining-coalition-pressure-and-surplus-division.md
-    │   ├── f-repeated-interaction-reputation-and-the-shadow-of-the-future.md
-    │   ├── g-mechanism-design-and-institutional-engineering.md
-    │   ├── h-evolutionary-and-population-game-dynamics.md
-    │   ├── i-networked-games-externalities-and-systemic-inefficiency.md
-    │   ├── j-strategic-failure-and-diagnostic-analysis.md
-    │   ├── k-system-reconstruction-and-applied-strategic-method.md
-    │   └── l-institutional-evolution-and-strategic-ecology.md
     ├── compiled-packs/
-    │   ├── knowledge-game-theory-vol-1-a-c-foundations-of-strategic-reality.md
-    │   ├── knowledge-game-theory-vol-2-d-g-major-operating-domains.md
-    │   ├── knowledge-game-theory-vol-3-h-j-constraint-and-specialization-layers.md
-    │   └── knowledge-game-theory-vol-4-k-l-diagnostic-and-execution-layers.md
     └── omnibus/
-        └── knowledge-game-theory-omnibus.md
 ```
-
-The README, docs landing page, and HTML metadata reserve image paths for future hero/social assets. Those references are intentionally retained even where the final image files have not been added yet.
 
 ---
 
 ## Citation and Release Metadata
 
-- Version: **1.0**
-- Released: **2026-06-28**
-- License: **Creative Commons Attribution 4.0 International**
+- Version: **1.1**
+- Released: **2026-12-22** (initial v1.0 release: **2026-06-28**)
+- License: **Creative Commons Attribution 4.0 International (CC BY 4.0)**
 - Citation metadata: [`CITATION.cff`](./CITATION.cff)
-- DOI: `10.5281/zenodo.21039265`
+- DOI: [`10.5281/zenodo.21039265`](https://doi.org/10.5281/zenodo.21039265)
 
 GitHub: https://github.com/Stunspot/stunspots-guide-to-game-theory  
-Pages URL, after GitHub Pages is enabled: https://stunspot.github.io/stunspots-guide-to-game-theory/
+Pages URL: https://stunspot.github.io/stunspots-guide-to-game-theory/
 
 ---
 

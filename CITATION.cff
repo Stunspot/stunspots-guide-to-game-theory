@@ -7,8 +7,8 @@ authors:
     given-names: "Sam"
     alias: "stunspot"
     affiliation: "Collaborative Dynamics"
-version: "1.0"
-date-released: "2026-06-28"
+version: "1.1"
+date-released: "2026-12-22"
 license: "CC-BY-4.0"
 doi: "10.5281/zenodo.21039265"
 identifiers:
@@ -16,7 +16,7 @@ identifiers:
     value: "10.5281/zenodo.21039265"
 url: "https://stunspot.github.io/stunspots-guide-to-game-theory/"
 repository-code: "https://github.com/Stunspot/stunspots-guide-to-game-theory"
-abstract: "A model-facing strategic-systems knowledge canon for game theory, covering incentives, interdependence, equilibrium, information, commitment, bargaining, repeated interaction, mechanism design, network externalities, strategic failure, system reconstruction, and institutional evolution."
+abstract: "A model-facing strategic-systems knowledge canon for game theory, covering incentives, interdependence, equilibrium, information, commitment, bargaining, repeated interaction, mechanism design, evolutionary dynamics, network externalities, strategic failure, system reconstruction, and institutional evolution."
 keywords:
   - "game-theory"
   - "strategic-systems"
