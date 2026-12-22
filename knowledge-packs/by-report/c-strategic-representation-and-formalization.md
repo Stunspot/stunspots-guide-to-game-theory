@@ -132,7 +132,7 @@ The single highest-leverage habit in modelcraft is the **Second Rendering Rule**
 
 ### Pattern 1: Applying the Second Rendering Rule
 - **Naive:** *"In this supplier-buyer standoff, both (Buyer Switches, Supplier Cuts Price) and (Buyer Stays, Supplier Holds High Price) are Nash equilibria, so either outcome is equally plausible."*
-- **Canon-Disciplined:** *"A simultaneous payoff matrix makes both outcomes look like symmetric Nash equilibria, but timing is load-bearing here. Re-rendering as an extensive-form tree (Second Rendering Rule): the supplier posts annual contract terms *first*, and the buyer decides whether to incur switching costs *second*. Once the supplier posts a high price, if the buyer's switching cost exceeds the savings, the buyer's threat to leave is **not subgame perfect**—unless the buyer first builds a credible dual-source outside option (Reports D and E)."*
+- **Canon-Disciplined:** *"A simultaneous payoff matrix makes both outcomes look like symmetric Nash equilibria, but timing is load-bearing here. Re-rendering as an extensive-form tree (Second Rendering Rule): the supplier posts annual contract terms **first**, and the buyer decides whether to incur switching costs **second**. Once the supplier posts a high price, if the buyer's switching cost exceeds the savings, the buyer's threat to leave is **not subgame perfect**—unless the buyer first builds a credible dual-source outside option (Reports D and E)."*
 
 ### Pattern 2: Breaking the Unitary Actor Fallacy
 - **Naive:** *"Why is Acme Corp resisting a software rollout that saves Acme USD 4 million per year? Acme is acting irrationally."*
@@ -211,6 +211,7 @@ Report C closes **Volume I (Foundations of Strategic Reality)** by converting th
 - Osborne, M. J., & Rubinstein, A. (1994). *A Course in Game Theory* (Ch. 2, 6, 11). MIT Press.
 - Piccione, M., & Rubinstein, A. (1997). "On the Interpretation of Decision Problems with Imperfect Recall." *Games and Economic Behavior*, 20(1), 3–24.
 - Camerer, C. F. (2003). *Behavioral Game Theory: Experiments in Strategic Interaction*. Princeton University Press.
-- Waugh, K., Zinkevich, M., Johanson, M., Kan, M., Schnizlein, D., & Bowling, M. (2009). "A Practical Use of Imperfect Recall" / "Abstraction Pathologies in Extensive Games." *Proceedings of AAMAS 2009*.
+- Waugh, K., Schnizlein, D., Bowling, M., & Szafron, D. (2009). "Abstraction Pathologies in Extensive Games." *Proceedings of AAMAS 2009*.
+- Waugh, K., Zinkevich, M., Johanson, M., Kan, M., Schnizlein, D., & Bowling, M. (2009). "A Practical Use of Imperfect Recall." *Proceedings of SARA 2009*.
 - Rubinstein, A. (2012). *Economic Fables*. Open Book Publishers.
 - Shapley, L. S. (1953). "Stochastic Games." *Proceedings of the National Academy of Sciences*, 39(10), 1095–1100.

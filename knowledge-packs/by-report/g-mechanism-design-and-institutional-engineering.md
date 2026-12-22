@@ -256,6 +256,6 @@ Report G closes **Volume II (Major Operating Domains)** by completing the engine
 - Ausubel, L. M., & Milgrom, P. (2006). "The Lovely but Lonely Vickrey Auction." In P. Cramton, Y. Shoham, & R. Steinberg (Eds.), *Combinatorial Auctions* (pp. 17–40). MIT Press.
 - Gilson, R. J., Sabel, C. F., & Scott, R. E. (2010). "Braiding: The Interaction of Formal and Informal Contracting in Theory, Practice, and Doctrine." *Columbia Law Review*, 110(6), 1377–1447.
 - Carroll, G. (2015). "Robustness and Linear Contracts." *American Economic Review*, 105(2), 536–563.
-- Hadfield, G. K., & Bozovic, I. (2016). "Scaffolding: Using Formal Contracts to Support Informal Relations in Support of Innovation." *Wisconsin Law Review*, 2016(5), 981–1032.
+- Hadfield, G. K., & Bozovic, I. (2016). "Scaffolding: Using Formal Contracts to Support Informal Relations in Support of Innovation." *Wisconsin Law Review*, 2016(5), 980–1032.
 - Herd, P., & Moynihan, D. P. (2018). *Administrative Burden: Policymaking by Other Means*. Russell Sage Foundation.
 - Gottlieb, D., & Moreira, H. (2022). "Simple Contracts with Adverse Selection and Moral Hazard." *Theoretical Economics*, 17(3), 1357–1401.

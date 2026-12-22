@@ -123,7 +123,7 @@ Private willpower and cheap promises rarely survive severe temptation. Durable c
 - **Domestic Audience Costs (Fearon 1994):** Making a public ultimatum exposes a political leader to electoral or coalition punishment if they back down—raising the cost of retreat and making deterrence more credible than private backchannel warnings (subject to genuine debate over whether domestic audiences punish inconsistency or policy failure; see Section 13).
 - **Contract-Enforcement Institutions (CEIs):** Sequential exchange (deliver today, pay tomorrow) is a one-sided trust game where the second mover is tempted to renege. Courts, escrow agents, and collateral rewrite post-delivery payoffs so performance becomes the **unique subgame-perfect equilibrium**—converting a fragile trust dilemma into reliable market exchange (note: this creates a unique-SPE cooperation game, not a multi-equilibrium coordination game).
 - **Delegated Technocratic Rules:** Independent central banks, constitutional supermajorities, and automatic fiscal/escrow triggers tie the hands of future policymakers against short-term political time inconsistency (**Kydland & Prescott 1977**).
-- **Reputation as Dynamic Commitment:** In finite multi-stage games (such as Selten's **Chain Store Paradox**), even a tiny probability `ε` that an incumbent is a committed tough type makes fighting early entrants sequentially rational to build posterior reputation `μ` (**Kreps, Milgrom, Roberts & Wilson 1982**—deepened in Report F).
+- **Reputation as Dynamic Commitment:** In finite multi-stage games such as Selten's **Chain Store Paradox**, even a tiny probability `ε` that an incumbent is a committed tough type makes fighting early entrants sequentially rational to build posterior reputation `μ` (**Kreps & Wilson 1982**; **Milgrom & Roberts 1982**—parallel to **Kreps, Milgrom, Roberts & Wilson 1982** on finitely repeated Prisoner's Dilemma, deepened in Report F).
 
 ---
 
@@ -238,6 +238,8 @@ Report D gives the canon **temporal sharpness**: the discipline to distinguish b
 - Selten, R. (1965). "Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit." *Zeitschrift für die gesamte Staatswissenschaft*, 121, 301–324; and (1975). "Reexamination of the Perfectness Concept for Equilibrium Points in Extensive Games." *International Journal of Game Theory*, 4(1), 25–55.
 - Kydland, F. E., & Prescott, E. C. (1977). "Rules Rather Than Discretion: The Inconsistency of Optimal Plans." *Journal of Political Economy*, 85(3), 473–491.
 - Kreps, D. M., Milgrom, P., Roberts, J., & Wilson, R. (1982). "Rational Cooperation in the Finitely Repeated Prisoners' Dilemma." *Journal of Economic Theory*, 27(2), 245–252.
+- Kreps, D. M., & Wilson, R. (1982). "Reputation and Imperfect Information." *Journal of Economic Theory*, 27(2), 253–279.
+- Milgrom, P., & Roberts, J. (1982). "Predation, Reputation, and Entry Deterrence." *Journal of Economic Theory*, 27(2), 280–312.
 - Gal-Or, E. (1985). "First Mover and Second Mover Advantages." *International Economic Review*, 26(3), 649–653; and (1987). "First Mover Disadvantages with Private Information." *Review of Economic Studies*, 54(2), 279–292.
 - McKelvey, R. D., & Palfrey, T. R. (1992). "An Experimental Study of the Centipede Game." *Econometrica*, 60(4), 803–836.
 - Fearon, J. D. (1994). "Domestic Political Audiences and the Escalation of International Disputes." *American Political Science Review*, 88(3), 577–592.
@@ -715,7 +717,7 @@ Report F supplies the **Temporal Enforcement Engine**: exact patience thresholds
 - Ely, J. C., & Välimäki, J. (2002). "A Robust Folk Theorem for the Prisoner's Dilemma." *Journal of Economic Theory*, 102(1), 84–105.
 - Cripps, M. W., Mailath, G. J., & Samuelson, L. (2004). "Imperfect Monitoring and Impermanent Reputations." *Econometrica*, 72(2), 407–432.
 - Mailath, G. J., & Samuelson, L. (2006). *Repeated Games and Reputations: Long-Run Relationships*. Oxford University Press.
-- Hadfield, G. K., & Bozovic, I. (2016). "Scaffolding: Using Formal Contracts to Support Informal Relations in Support of Innovation." *Wisconsin Law Review*, 2016(5), 981–1032.
+- Hadfield, G. K., & Bozovic, I. (2016). "Scaffolding: Using Formal Contracts to Support Informal Relations in Support of Innovation." *Wisconsin Law Review*, 2016(5), 980–1032.
 - Calvano, E., Calzolari, G., Denicolò, V., & Pastorello, S. (2020). "Artificial Intelligence, Algorithmic Pricing, and Collusion." *American Economic Review*, 110(10), 3267–3297.
 
 ---
@@ -978,6 +980,6 @@ Report G closes **Volume II (Major Operating Domains)** by completing the engine
 - Ausubel, L. M., & Milgrom, P. (2006). "The Lovely but Lonely Vickrey Auction." In P. Cramton, Y. Shoham, & R. Steinberg (Eds.), *Combinatorial Auctions* (pp. 17–40). MIT Press.
 - Gilson, R. J., Sabel, C. F., & Scott, R. E. (2010). "Braiding: The Interaction of Formal and Informal Contracting in Theory, Practice, and Doctrine." *Columbia Law Review*, 110(6), 1377–1447.
 - Carroll, G. (2015). "Robustness and Linear Contracts." *American Economic Review*, 105(2), 536–563.
-- Hadfield, G. K., & Bozovic, I. (2016). "Scaffolding: Using Formal Contracts to Support Informal Relations in Support of Innovation." *Wisconsin Law Review*, 2016(5), 981–1032.
+- Hadfield, G. K., & Bozovic, I. (2016). "Scaffolding: Using Formal Contracts to Support Informal Relations in Support of Innovation." *Wisconsin Law Review*, 2016(5), 980–1032.
 - Herd, P., & Moynihan, D. P. (2018). *Administrative Burden: Policymaking by Other Means*. Russell Sage Foundation.
 - Gottlieb, D., & Moreira, H. (2022). "Simple Contracts with Adverse Selection and Moral Hazard." *Theoretical Economics*, 17(3), 1357–1401.

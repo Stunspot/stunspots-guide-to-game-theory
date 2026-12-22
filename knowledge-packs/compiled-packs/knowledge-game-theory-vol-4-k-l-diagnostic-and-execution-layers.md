@@ -218,7 +218,7 @@ Report K supplies the **Applied Modeling & Validation Workbench**: converting Re
 - Kreps, D. M. (1990). *Game Theory and Economic Modelling*. Oxford University Press.
 - Heuer, R. J., Jr. (1999). *Psychology of Intelligence Analysis*. Center for the Study of Intelligence, CIA.
 - Al-Najjar, N. I., & Weinstein, J. (2008). "Comparative Testing of Experts." *Econometrica*, 76(3), 541–559; and Olszewski, W., & Sandroni, A. (2008). "Manipulability of Future-Independent Tests." *Econometrica*, 76(6), 1437–1466.
-- Gabaix, X., & Laibson, D. (2008). "The Seven Key Properties of Useful Models." In A. Caplin & A. Schotter (Eds.), *The Foundations of Positive and Normative Economics* (pp. 292–299). Oxford University Press.
+- Gabaix, X., & Laibson, D. (2008). "The Seven Properties of Good Models." In A. Caplin & A. Schotter (Eds.), *The Foundations of Positive and Normative Economics: A Handbook* (pp. 292–299). Oxford University Press.
 - Rubinstein, A. (2012). *Economic Fables*. Open Book Publishers.
 - Sargent, R. G. (2013). "Verification and Validation of Simulation Models." *Journal of Simulation*, 7(1), 12–24.
 - Spiegelhalter, D., Pearson, M., & Short, I. (2011). "Visualizing Uncertainty About the Future." *Science*, 333(6048), 1393–1400.
@@ -319,6 +319,17 @@ Classify any enduring institution along this seven-state prognosis matrix before
 | **5. Brittle / Succession-Vulnerable** | Hyper-optimized for yesterday's environment; zero slack or shock valves | Install buffers/circuit breakers immediately; test against tail shocks (`I-NET`) |
 | **6. Quietly Hollowed Out** | Formal shells intact while routine waivers, policy–practice gaps, and learning blindness dominate | Surface-level patches fail; requires structural reset or parallel replacement |
 | **7. Active Competitive Succession** | Incumbents and counterpositioned challengers locked in piggybacking, coalition shifts, or coopetition | Map switching thresholds (`H-EVO`), coalition realignments (`E-BRG`), and exit timing |
+
+### Institutional Fitness & Ecology Prognosis Card (`L-ECO`)
+
+| Field | Allowed Values / Format | Operational Purpose |
+|---|---|---|
+| `institutional_mode` | `rules_on_paper` \| `self_enforcing_equilibrium` \| `polycentric_nested` | Distinguishes nominal rules from live self-enforcing regularities |
+| `selection_level` | `org_routine` \| `sector_org` \| `state_regime` \| `geopolitical_substrate` | Locates the dominant competitive arena inside the Ecology of Games |
+| `active_change_mode` | `layering` \| `drift` \| `conversion` \| `displacement` \| `adaptive_repair` \| `maladaptive_repair` \| `capture` | Identifies gradual transformation before sudden crisis |
+| `stress_response_profile` | `robust_brittle` \| `resilient` \| `adaptive` \| `antifragile` \| `degraded_plasticity` | Separates shock resistance from recovery and learning capacity |
+| `prognosis_class` | `1_adaptive` \| `2_fit_legitimate` \| `3_lock_in` \| `4_captured` \| `5_brittle` \| `6_hollowed_out` \| `7_active_succession` | Classifies current institutional health and disruption risk |
+| `hollowing_and_substrate_flags` | Routine waivers, accountability blur, policy–practice gap, counterpositioning, algorithmic substrate shift | Surfaces early warning markers for long-run intervention design |
 
 ---
 
@@ -445,9 +456,10 @@ The canon is complete.
 - Long, N. E. (1958). "The Local Community as an Ecology of Games." *American Journal of Sociology*, 64(3), 251–261.
 - Arthur, W. B. (1989). "Competing Technologies, Increasing Returns, and Lock-In by Historical Events." *Economic Journal*, 99(394), 116–131.
 - North, D. C. (1990). *Institutions, Institutional Change and Economic Performance*. Cambridge University Press.
-- Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*; and (2005). *Understanding Institutional Diversity*. Cambridge / Princeton University Press.
+- Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press.
 - Pierson, P. (2000). "Increasing Returns, Path Dependence, and the Study of Politics." *American Political Science Review*, 94(2), 251–267.
 - Aoki, M. (2001). *Toward a Comparative Institutional Analysis*. MIT Press.
+- Ostrom, E. (2005). *Understanding Institutional Diversity*. Princeton University Press.
 - Streeck, W., & Thelen, K. (Eds.). (2005). *Beyond Continuity: Institutional Change in Advanced Political Economies*. Oxford University Press.
 - Mahoney, J., & Thelen, K. (Eds.). (2010). *Explaining Institutional Change: Ambiguity, Agency, and Power*. Cambridge University Press.
 - Greif, A., & Kingston, C. (2011). "Institutions: Rules or Equilibria?" In N. Schofield & G. Caballero (Eds.), *Political Economy of Institutions, Democracy and Voting* (pp. 13–43). Springer.

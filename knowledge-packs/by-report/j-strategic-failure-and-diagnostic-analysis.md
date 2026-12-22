@@ -48,11 +48,11 @@ Amateur postmortems attack visible symptoms and leave the causal engine running.
 
 ## 5. Inverse Game Theory and the Identifiability Limit
 
-Diagnosing hidden incentives formally is **Inverse Game Theory** (or multi-agent **Inverse Reinforcement Learning**, **Ng & Russell 2000**; **Waugh, Ziebart & Bagnell 2011**; **Kuleshov & Schrijver 2015**): given observed action histories `a`, infer the utility parameters `θ` (and possibly graph structure `G`) that rationalize `a` as an equilibrium or learning trajectory.
+Diagnosing hidden incentives formally is **Inverse Game Theory** (or multi-agent **Inverse Reinforcement Learning**, **Ng & Russell 2000**; **Waugh, Ziebart & Bagnell 2011**; **Kuleshov & Schrijvers 2015**): given observed action histories `a`, infer the utility parameters `θ` (and possibly graph structure `G`) that rationalize `a` as an equilibrium or learning trajectory.
 
 ### Two Hard Structural Bounds Every Diagnostician Must Honor
 1. **Non-Identifiability (Observational Equivalence):** Many distinct payoff functions—and trivial constant payoffs—can rationalize the exact same stationary equilibrium profile! *Example:* Seeing two firms charge identical high prices is observationally consistent with (a) identical high marginal costs, (b) explicit cartel collusion, (c) algorithmic tacit collusion (Calvano et al. 2020), or (d) Stackelberg price leadership. Separating competing hidden games requires **off-equilibrium perturbations**: watching how actors respond to exogenous cost shocks, entry attempts, deadline shifts, or rule tweaks.
-2. **Computational Hardness of Joint Inversion:** When the game structure (players, graph `G`, action space) is known, finding utilities consistent with observed correlated or Nash play reduces to a tractable **linear or convex program** (**Kuleshov & Schrijver 2015**). Simultaneously inferring *both* hidden network topology/players ("dark hubs") *and* hidden utility parameters from raw action logs is generally **NP-hard**. Effective diagnosis therefore pairs **domain-guided structural hypotheses** with **empirical data disconfirmation**.
+2. **Computational Hardness of Joint Inversion:** When the game structure (players, graph `G`, action space) is known, finding utilities consistent with observed correlated or Nash play reduces to a tractable **linear or convex program** (**Kuleshov & Schrijvers 2015**). Simultaneously inferring *both* hidden network topology/players ("dark hubs") *and* hidden utility parameters from raw action logs is generally **NP-hard**. Effective diagnosis therefore pairs **domain-guided structural hypotheses** with **empirical data disconfirmation**.
 
 ---
 
@@ -221,5 +221,5 @@ Report J closes **Volume III (Constraint and Specialization Layers)** by turning
 - Ng, A. Y., & Russell, S. J. (2000). "Algorithms for Inverse Reinforcement Learning." *Proceedings of ICML 2000*, 663–670.
 - Lucas, H. C., Jr., & Goh, J. M. (2009). "Disruptive Technology: How Kodak Missed the Digital Photography Revolution." *Journal of Strategic Information Systems*, 18(1), 46–55.
 - Waugh, K., Ziebart, B. D., & Bagnell, J. A. (2011). "Computational Rationalization: The Inverse Equilibrium Problem." *Proceedings of ICML 2011*, 1169–1176.
-- Kuleshov, V., & Schrijver, O. (2015). "Inverse Game Theory: Learning Utilities in Succinct Games." *Proceedings of WINE 2015*, LNCS 9470, 413–427.
+- Kuleshov, V., & Schrijvers, O. (2015). "Inverse Game Theory: Learning Utilities in Succinct Games." *Proceedings of WINE 2015*, LNCS 9470, 413–427.
 - Calvano, E., Calzolari, G., Denicolò, V., & Pastorello, S. (2020). "Artificial Intelligence, Algorithmic Pricing, and Collusion." *American Economic Review*, 110(10), 3267–3297.

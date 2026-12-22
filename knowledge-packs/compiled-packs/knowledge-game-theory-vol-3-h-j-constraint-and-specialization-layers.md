@@ -248,14 +248,17 @@ Report H adds the **Spontaneous-Order Engine** to the canon: explaining how norm
 - Maynard Smith, J. (1982). *Evolution and the Theory of Games*. Cambridge University Press.
 - Nelson, R. R., & Winter, S. G. (1982). *An Evolutionary Theory of Economic Change*. Harvard University Press.
 - Kandori, M., Mailath, G. J., & Rob, R. (1993). "Learning, Mutation, and Long Run Equilibria in Games." *Econometrica*, 61(1), 29–56.
+- Young, H. P. (1993). "The Evolution of Conventions." *Econometrica*, 61(1), 57–84.
 - Weibull, J. W. (1995). *Evolutionary Game Theory*. MIT Press.
-- Skyrms, B. (1996). *Evolution of the Social Contract*; and (2010). *Signals: Evolution, Learning, and Information*. Cambridge / Oxford University Press.
+- Skyrms, B. (1996). *Evolution of the Social Contract*. Cambridge University Press.
 - Börgers, T., & Sarin, R. (1997). "Learning Through Reinforcement and Replicator Dynamics." *Journal of Economic Theory*, 77(1), 1–14.
 - Hofbauer, J., & Sigmund, K. (1998). *Evolutionary Games and Population Dynamics*. Cambridge University Press.
-- Young, H. P. (1998). *Individual Strategy and Social Structure*; and (2009). "Learning by Trial and Error." *Games and Economic Behavior*, 65(2), 626–643.
+- Young, H. P. (1998). *Individual Strategy and Social Structure: An Evolutionary Theory of Institutions*. Princeton University Press.
 - Nowak, M. A., Sasaki, A., Taylor, C., & Fudenberg, D. (2004). "Emergence of Cooperation and Evolutionary Stability in Finite Populations." *Nature*, 428, 646–650.
 - Ohtsuki, H., Hauert, C., Lieberman, E., & Nowak, M. A. (2006). "A Simple Rule for the Evolution of Cooperation on Graphs and Social Networks." *Nature*, 441, 502–505.
+- Young, H. P. (2009). "Learning by Trial and Error." *Games and Economic Behavior*, 65(2), 626–643.
 - Sandholm, W. H. (2010). *Population Games and Evolutionary Dynamics*. MIT Press.
+- Skyrms, B. (2010). *Signals: Evolution, Learning, and Information*. Oxford University Press.
 - Bloembergen, D., Tuyls, K., Hennes, D., & Kaisers, M. (2015). "Evolutionary Dynamics of Multi-Agent Learning: A Survey." *Journal of Artificial Intelligence Research*, 53, 659–697.
 
 ---
@@ -322,7 +325,7 @@ Introduced by **Koutsoupias and Papadimitriou (1999)** and systematized by **Rou
 | **Non-atomic selfish routing**, degree-`d` polynomial latencies | Total cost (sum) | **PoA = `Θ(d / ln d)`** | Roughgarden (2003) |
 | **Unweighted atomic congestion**, affine latencies (Pure, Mixed, CCE) | Total cost (sum) | **PoA = `5/2 = 2.5`** | Christodoulou & Koutsoupias (2005) |
 | **Weighted atomic congestion**, affine latencies | Total cost (sum) | **PoA = `(3 + √5)/2 ≈ 2.618`** | Awerbuch, Azar & Epstein (2005) |
-| **Atomic congestion**, degree-`d` polynomial latencies | Total cost (sum) | **PoA = `d^{Θ(d)}`** (`Θ((d / ln d)^d)`) | Aland et al. (2011) |
+| **Atomic congestion**, degree-`d` polynomial latencies | Total cost (sum) | **PoA = `d^{Θ(d)}`** (`(Θ(d / ln d))^{d+1}`; exact weighted `Φ_d^{d+1}` where `(Φ_d + 1)^d = Φ_d^{d+1}`) | Aland et al. (2011) |
 | **Fair cost-sharing network design** (`n` players, equal edge split) | Total cost (sum) | **PoA = `n`**, **PoS = `H_n = Σ_{k=1}^n (1/k) ≈ ln(n) + 0.577`** | Anshelevich et al. (2008) |
 
 ### Three Profound Design Insights from Algorithmic Game Theory
@@ -555,11 +558,11 @@ Amateur postmortems attack visible symptoms and leave the causal engine running.
 
 ## 5. Inverse Game Theory and the Identifiability Limit
 
-Diagnosing hidden incentives formally is **Inverse Game Theory** (or multi-agent **Inverse Reinforcement Learning**, **Ng & Russell 2000**; **Waugh, Ziebart & Bagnell 2011**; **Kuleshov & Schrijver 2015**): given observed action histories `a`, infer the utility parameters `θ` (and possibly graph structure `G`) that rationalize `a` as an equilibrium or learning trajectory.
+Diagnosing hidden incentives formally is **Inverse Game Theory** (or multi-agent **Inverse Reinforcement Learning**, **Ng & Russell 2000**; **Waugh, Ziebart & Bagnell 2011**; **Kuleshov & Schrijvers 2015**): given observed action histories `a`, infer the utility parameters `θ` (and possibly graph structure `G`) that rationalize `a` as an equilibrium or learning trajectory.
 
 ### Two Hard Structural Bounds Every Diagnostician Must Honor
 1. **Non-Identifiability (Observational Equivalence):** Many distinct payoff functions—and trivial constant payoffs—can rationalize the exact same stationary equilibrium profile! *Example:* Seeing two firms charge identical high prices is observationally consistent with (a) identical high marginal costs, (b) explicit cartel collusion, (c) algorithmic tacit collusion (Calvano et al. 2020), or (d) Stackelberg price leadership. Separating competing hidden games requires **off-equilibrium perturbations**: watching how actors respond to exogenous cost shocks, entry attempts, deadline shifts, or rule tweaks.
-2. **Computational Hardness of Joint Inversion:** When the game structure (players, graph `G`, action space) is known, finding utilities consistent with observed correlated or Nash play reduces to a tractable **linear or convex program** (**Kuleshov & Schrijver 2015**). Simultaneously inferring *both* hidden network topology/players ("dark hubs") *and* hidden utility parameters from raw action logs is generally **NP-hard**. Effective diagnosis therefore pairs **domain-guided structural hypotheses** with **empirical data disconfirmation**.
+2. **Computational Hardness of Joint Inversion:** When the game structure (players, graph `G`, action space) is known, finding utilities consistent with observed correlated or Nash play reduces to a tractable **linear or convex program** (**Kuleshov & Schrijvers 2015**). Simultaneously inferring *both* hidden network topology/players ("dark hubs") *and* hidden utility parameters from raw action logs is generally **NP-hard**. Effective diagnosis therefore pairs **domain-guided structural hypotheses** with **empirical data disconfirmation**.
 
 ---
 
@@ -728,5 +731,5 @@ Report J closes **Volume III (Constraint and Specialization Layers)** by turning
 - Ng, A. Y., & Russell, S. J. (2000). "Algorithms for Inverse Reinforcement Learning." *Proceedings of ICML 2000*, 663–670.
 - Lucas, H. C., Jr., & Goh, J. M. (2009). "Disruptive Technology: How Kodak Missed the Digital Photography Revolution." *Journal of Strategic Information Systems*, 18(1), 46–55.
 - Waugh, K., Ziebart, B. D., & Bagnell, J. A. (2011). "Computational Rationalization: The Inverse Equilibrium Problem." *Proceedings of ICML 2011*, 1169–1176.
-- Kuleshov, V., & Schrijver, O. (2015). "Inverse Game Theory: Learning Utilities in Succinct Games." *Proceedings of WINE 2015*, LNCS 9470, 413–427.
+- Kuleshov, V., & Schrijvers, O. (2015). "Inverse Game Theory: Learning Utilities in Succinct Games." *Proceedings of WINE 2015*, LNCS 9470, 413–427.
 - Calvano, E., Calzolari, G., Denicolò, V., & Pastorello, S. (2020). "Artificial Intelligence, Algorithmic Pricing, and Collusion." *American Economic Review*, 110(10), 3267–3297.

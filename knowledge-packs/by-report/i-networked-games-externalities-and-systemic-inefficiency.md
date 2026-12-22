@@ -60,7 +60,7 @@ Introduced by **Koutsoupias and Papadimitriou (1999)** and systematized by **Rou
 | **Non-atomic selfish routing**, degree-`d` polynomial latencies | Total cost (sum) | **PoA = `Θ(d / ln d)`** | Roughgarden (2003) |
 | **Unweighted atomic congestion**, affine latencies (Pure, Mixed, CCE) | Total cost (sum) | **PoA = `5/2 = 2.5`** | Christodoulou & Koutsoupias (2005) |
 | **Weighted atomic congestion**, affine latencies | Total cost (sum) | **PoA = `(3 + √5)/2 ≈ 2.618`** | Awerbuch, Azar & Epstein (2005) |
-| **Atomic congestion**, degree-`d` polynomial latencies | Total cost (sum) | **PoA = `d^{Θ(d)}`** (`Θ((d / ln d)^d)`) | Aland et al. (2011) |
+| **Atomic congestion**, degree-`d` polynomial latencies | Total cost (sum) | **PoA = `d^{Θ(d)}`** (`(Θ(d / ln d))^{d+1}`; exact weighted `Φ_d^{d+1}` where `(Φ_d + 1)^d = Φ_d^{d+1}`) | Aland et al. (2011) |
 | **Fair cost-sharing network design** (`n` players, equal edge split) | Total cost (sum) | **PoA = `n`**, **PoS = `H_n = Σ_{k=1}^n (1/k) ≈ ln(n) + 0.577`** | Anshelevich et al. (2008) |
 
 ### Three Profound Design Insights from Algorithmic Game Theory

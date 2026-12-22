@@ -240,12 +240,15 @@ Report H adds the **Spontaneous-Order Engine** to the canon: explaining how norm
 - Maynard Smith, J. (1982). *Evolution and the Theory of Games*. Cambridge University Press.
 - Nelson, R. R., & Winter, S. G. (1982). *An Evolutionary Theory of Economic Change*. Harvard University Press.
 - Kandori, M., Mailath, G. J., & Rob, R. (1993). "Learning, Mutation, and Long Run Equilibria in Games." *Econometrica*, 61(1), 29–56.
+- Young, H. P. (1993). "The Evolution of Conventions." *Econometrica*, 61(1), 57–84.
 - Weibull, J. W. (1995). *Evolutionary Game Theory*. MIT Press.
-- Skyrms, B. (1996). *Evolution of the Social Contract*; and (2010). *Signals: Evolution, Learning, and Information*. Cambridge / Oxford University Press.
+- Skyrms, B. (1996). *Evolution of the Social Contract*. Cambridge University Press.
 - Börgers, T., & Sarin, R. (1997). "Learning Through Reinforcement and Replicator Dynamics." *Journal of Economic Theory*, 77(1), 1–14.
 - Hofbauer, J., & Sigmund, K. (1998). *Evolutionary Games and Population Dynamics*. Cambridge University Press.
-- Young, H. P. (1998). *Individual Strategy and Social Structure*; and (2009). "Learning by Trial and Error." *Games and Economic Behavior*, 65(2), 626–643.
+- Young, H. P. (1998). *Individual Strategy and Social Structure: An Evolutionary Theory of Institutions*. Princeton University Press.
 - Nowak, M. A., Sasaki, A., Taylor, C., & Fudenberg, D. (2004). "Emergence of Cooperation and Evolutionary Stability in Finite Populations." *Nature*, 428, 646–650.
 - Ohtsuki, H., Hauert, C., Lieberman, E., & Nowak, M. A. (2006). "A Simple Rule for the Evolution of Cooperation on Graphs and Social Networks." *Nature*, 441, 502–505.
+- Young, H. P. (2009). "Learning by Trial and Error." *Games and Economic Behavior*, 65(2), 626–643.
 - Sandholm, W. H. (2010). *Population Games and Evolutionary Dynamics*. MIT Press.
+- Skyrms, B. (2010). *Signals: Evolution, Learning, and Information*. Oxford University Press.
 - Bloembergen, D., Tuyls, K., Hennes, D., & Kaisers, M. (2015). "Evolutionary Dynamics of Multi-Agent Learning: A Survey." *Journal of Artificial Intelligence Research*, 53, 659–697.

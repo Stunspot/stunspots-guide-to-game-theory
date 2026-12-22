@@ -1,32 +1,32 @@
 # Stunspot's Guide to Game Theory — Complete Omnibus
 
-## Volume 1. A-C — Foundations of Strategic Reality
+**Volume 1. A-C — Foundations of Strategic Reality**
 
 - [A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium)
 - [B. Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems)
 - [C. Strategic Representation and Formalization — Modeling Strategic Reality with Matrices, Trees, Information Sets, and Type Spaces](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces)
 
-## Volume 2. D-G — Major Operating Domains
+**Volume 2. D-G — Major Operating Domains**
 
 - [D. Sequential Strategy and Dynamic Commitment — Timing, Credibility, and Subgame Structure](#d-sequential-strategy-and-dynamic-commitment--timing-credibility-and-subgame-structure)
 - [E. Bargaining, Coalition Pressure, and Surplus Division — Strategic Settlement Under Conflict and Mutual Dependence](#e-bargaining-coalition-pressure-and-surplus-division--strategic-settlement-under-conflict-and-mutual-dependence)
 - [F. Repeated Interaction, Reputation, and the Shadow of the Future — Cooperation, Punishment, and Relational Stability](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability)
 - [G. Mechanism Design and Institutional Engineering — Designing Rules So Incentives Produce Desired Outcomes](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes)
 
-## Volume 3. H-J — Constraint and Specialization Layers
+**Volume 3. H-J — Constraint and Specialization Layers**
 
 - [H. Evolutionary and Population Game Dynamics — Strategy Without Deliberation](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation)
 - [I. Networked Games, Externalities, and Systemic Inefficiency — Coordination Failure, Congestion, and the Price of Anarchy](#i-networked-games-externalities-and-systemic-inefficiency--coordination-failure-congestion-and-the-price-of-anarchy)
 - [J. Strategic Failure and Diagnostic Analysis — Hidden Incentives, Fragility, and System Reconstruction](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)
 
-## Volume 4. K-L — Diagnostic and Execution Layers
+**Volume 4. K-L — Diagnostic and Execution Layers**
 
 - [K. System Reconstruction and Applied Strategic Method — Modeling Workflow, Validation, and Decision Support](#k-system-reconstruction-and-applied-strategic-method--modeling-workflow-validation-and-decision-support)
 - [L. Institutional Evolution and Strategic Ecology — Long-Run Adaptation, Succession, and Civilizational Stability](#l-institutional-evolution-and-strategic-ecology--long-run-adaptation-succession-and-civilizational-stability)
 
 ---
 
-## Volume 1. A-C — Foundations of Strategic Reality
+> **Volume 1. A-C — Foundations of Strategic Reality**
 
 # A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium
 
@@ -673,7 +673,7 @@ The single highest-leverage habit in modelcraft is the **Second Rendering Rule**
 
 ### Pattern 1: Applying the Second Rendering Rule
 - **Naive:** *"In this supplier-buyer standoff, both (Buyer Switches, Supplier Cuts Price) and (Buyer Stays, Supplier Holds High Price) are Nash equilibria, so either outcome is equally plausible."*
-- **Canon-Disciplined:** *"A simultaneous payoff matrix makes both outcomes look like symmetric Nash equilibria, but timing is load-bearing here. Re-rendering as an extensive-form tree (Second Rendering Rule): the supplier posts annual contract terms *first*, and the buyer decides whether to incur switching costs *second*. Once the supplier posts a high price, if the buyer's switching cost exceeds the savings, the buyer's threat to leave is **not subgame perfect**—unless the buyer first builds a credible dual-source outside option (Reports D and E)."*
+- **Canon-Disciplined:** *"A simultaneous payoff matrix makes both outcomes look like symmetric Nash equilibria, but timing is load-bearing here. Re-rendering as an extensive-form tree (Second Rendering Rule): the supplier posts annual contract terms **first**, and the buyer decides whether to incur switching costs **second**. Once the supplier posts a high price, if the buyer's switching cost exceeds the savings, the buyer's threat to leave is **not subgame perfect**—unless the buyer first builds a credible dual-source outside option (Reports D and E)."*
 
 ### Pattern 2: Breaking the Unitary Actor Fallacy
 - **Naive:** *"Why is Acme Corp resisting a software rollout that saves Acme USD 4 million per year? Acme is acting irrationally."*
@@ -752,13 +752,14 @@ Report C closes **Volume I (Foundations of Strategic Reality)** by converting th
 - Osborne, M. J., & Rubinstein, A. (1994). *A Course in Game Theory* (Ch. 2, 6, 11). MIT Press.
 - Piccione, M., & Rubinstein, A. (1997). "On the Interpretation of Decision Problems with Imperfect Recall." *Games and Economic Behavior*, 20(1), 3–24.
 - Camerer, C. F. (2003). *Behavioral Game Theory: Experiments in Strategic Interaction*. Princeton University Press.
-- Waugh, K., Zinkevich, M., Johanson, M., Kan, M., Schnizlein, D., & Bowling, M. (2009). "A Practical Use of Imperfect Recall" / "Abstraction Pathologies in Extensive Games." *Proceedings of AAMAS 2009*.
+- Waugh, K., Schnizlein, D., Bowling, M., & Szafron, D. (2009). "Abstraction Pathologies in Extensive Games." *Proceedings of AAMAS 2009*.
+- Waugh, K., Zinkevich, M., Johanson, M., Kan, M., Schnizlein, D., & Bowling, M. (2009). "A Practical Use of Imperfect Recall." *Proceedings of SARA 2009*.
 - Rubinstein, A. (2012). *Economic Fables*. Open Book Publishers.
 - Shapley, L. S. (1953). "Stochastic Games." *Proceedings of the National Academy of Sciences*, 39(10), 1095–1100.
 
 ---
 
-## Volume 2. D-G — Major Operating Domains
+> **Volume 2. D-G — Major Operating Domains**
 
 # D. Sequential Strategy and Dynamic Commitment — Timing, Credibility, and Subgame Structure
 
@@ -876,7 +877,7 @@ Private willpower and cheap promises rarely survive severe temptation. Durable c
 - **Domestic Audience Costs (Fearon 1994):** Making a public ultimatum exposes a political leader to electoral or coalition punishment if they back down—raising the cost of retreat and making deterrence more credible than private backchannel warnings (subject to genuine debate over whether domestic audiences punish inconsistency or policy failure; see Section 13).
 - **Contract-Enforcement Institutions (CEIs):** Sequential exchange (deliver today, pay tomorrow) is a one-sided trust game where the second mover is tempted to renege. Courts, escrow agents, and collateral rewrite post-delivery payoffs so performance becomes the **unique subgame-perfect equilibrium**—converting a fragile trust dilemma into reliable market exchange (note: this creates a unique-SPE cooperation game, not a multi-equilibrium coordination game).
 - **Delegated Technocratic Rules:** Independent central banks, constitutional supermajorities, and automatic fiscal/escrow triggers tie the hands of future policymakers against short-term political time inconsistency (**Kydland & Prescott 1977**).
-- **Reputation as Dynamic Commitment:** In finite multi-stage games (such as Selten's **Chain Store Paradox**), even a tiny probability `ε` that an incumbent is a committed tough type makes fighting early entrants sequentially rational to build posterior reputation `μ` (**Kreps, Milgrom, Roberts & Wilson 1982**—deepened in Report F).
+- **Reputation as Dynamic Commitment:** In finite multi-stage games such as Selten's **Chain Store Paradox**, even a tiny probability `ε` that an incumbent is a committed tough type makes fighting early entrants sequentially rational to build posterior reputation `μ` (**Kreps & Wilson 1982**; **Milgrom & Roberts 1982**—parallel to **Kreps, Milgrom, Roberts & Wilson 1982** on finitely repeated Prisoner's Dilemma, deepened in Report F).
 
 ---
 
@@ -991,6 +992,8 @@ Report D gives the canon **temporal sharpness**: the discipline to distinguish b
 - Selten, R. (1965). "Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit." *Zeitschrift für die gesamte Staatswissenschaft*, 121, 301–324; and (1975). "Reexamination of the Perfectness Concept for Equilibrium Points in Extensive Games." *International Journal of Game Theory*, 4(1), 25–55.
 - Kydland, F. E., & Prescott, E. C. (1977). "Rules Rather Than Discretion: The Inconsistency of Optimal Plans." *Journal of Political Economy*, 85(3), 473–491.
 - Kreps, D. M., Milgrom, P., Roberts, J., & Wilson, R. (1982). "Rational Cooperation in the Finitely Repeated Prisoners' Dilemma." *Journal of Economic Theory*, 27(2), 245–252.
+- Kreps, D. M., & Wilson, R. (1982). "Reputation and Imperfect Information." *Journal of Economic Theory*, 27(2), 253–279.
+- Milgrom, P., & Roberts, J. (1982). "Predation, Reputation, and Entry Deterrence." *Journal of Economic Theory*, 27(2), 280–312.
 - Gal-Or, E. (1985). "First Mover and Second Mover Advantages." *International Economic Review*, 26(3), 649–653; and (1987). "First Mover Disadvantages with Private Information." *Review of Economic Studies*, 54(2), 279–292.
 - McKelvey, R. D., & Palfrey, T. R. (1992). "An Experimental Study of the Centipede Game." *Econometrica*, 60(4), 803–836.
 - Fearon, J. D. (1994). "Domestic Political Audiences and the Escalation of International Disputes." *American Political Science Review*, 88(3), 577–592.
@@ -1468,7 +1471,7 @@ Report F supplies the **Temporal Enforcement Engine**: exact patience thresholds
 - Ely, J. C., & Välimäki, J. (2002). "A Robust Folk Theorem for the Prisoner's Dilemma." *Journal of Economic Theory*, 102(1), 84–105.
 - Cripps, M. W., Mailath, G. J., & Samuelson, L. (2004). "Imperfect Monitoring and Impermanent Reputations." *Econometrica*, 72(2), 407–432.
 - Mailath, G. J., & Samuelson, L. (2006). *Repeated Games and Reputations: Long-Run Relationships*. Oxford University Press.
-- Hadfield, G. K., & Bozovic, I. (2016). "Scaffolding: Using Formal Contracts to Support Informal Relations in Support of Innovation." *Wisconsin Law Review*, 2016(5), 981–1032.
+- Hadfield, G. K., & Bozovic, I. (2016). "Scaffolding: Using Formal Contracts to Support Informal Relations in Support of Innovation." *Wisconsin Law Review*, 2016(5), 980–1032.
 - Calvano, E., Calzolari, G., Denicolò, V., & Pastorello, S. (2020). "Artificial Intelligence, Algorithmic Pricing, and Collusion." *American Economic Review*, 110(10), 3267–3297.
 
 ---
@@ -1731,13 +1734,13 @@ Report G closes **Volume II (Major Operating Domains)** by completing the engine
 - Ausubel, L. M., & Milgrom, P. (2006). "The Lovely but Lonely Vickrey Auction." In P. Cramton, Y. Shoham, & R. Steinberg (Eds.), *Combinatorial Auctions* (pp. 17–40). MIT Press.
 - Gilson, R. J., Sabel, C. F., & Scott, R. E. (2010). "Braiding: The Interaction of Formal and Informal Contracting in Theory, Practice, and Doctrine." *Columbia Law Review*, 110(6), 1377–1447.
 - Carroll, G. (2015). "Robustness and Linear Contracts." *American Economic Review*, 105(2), 536–563.
-- Hadfield, G. K., & Bozovic, I. (2016). "Scaffolding: Using Formal Contracts to Support Informal Relations in Support of Innovation." *Wisconsin Law Review*, 2016(5), 981–1032.
+- Hadfield, G. K., & Bozovic, I. (2016). "Scaffolding: Using Formal Contracts to Support Informal Relations in Support of Innovation." *Wisconsin Law Review*, 2016(5), 980–1032.
 - Herd, P., & Moynihan, D. P. (2018). *Administrative Burden: Policymaking by Other Means*. Russell Sage Foundation.
 - Gottlieb, D., & Moreira, H. (2022). "Simple Contracts with Adverse Selection and Moral Hazard." *Theoretical Economics*, 17(3), 1357–1401.
 
 ---
 
-## Volume 3. H-J — Constraint and Specialization Layers
+> **Volume 3. H-J — Constraint and Specialization Layers**
 
 # H. Evolutionary and Population Game Dynamics — Strategy Without Deliberation
 
@@ -1981,14 +1984,17 @@ Report H adds the **Spontaneous-Order Engine** to the canon: explaining how norm
 - Maynard Smith, J. (1982). *Evolution and the Theory of Games*. Cambridge University Press.
 - Nelson, R. R., & Winter, S. G. (1982). *An Evolutionary Theory of Economic Change*. Harvard University Press.
 - Kandori, M., Mailath, G. J., & Rob, R. (1993). "Learning, Mutation, and Long Run Equilibria in Games." *Econometrica*, 61(1), 29–56.
+- Young, H. P. (1993). "The Evolution of Conventions." *Econometrica*, 61(1), 57–84.
 - Weibull, J. W. (1995). *Evolutionary Game Theory*. MIT Press.
-- Skyrms, B. (1996). *Evolution of the Social Contract*; and (2010). *Signals: Evolution, Learning, and Information*. Cambridge / Oxford University Press.
+- Skyrms, B. (1996). *Evolution of the Social Contract*. Cambridge University Press.
 - Börgers, T., & Sarin, R. (1997). "Learning Through Reinforcement and Replicator Dynamics." *Journal of Economic Theory*, 77(1), 1–14.
 - Hofbauer, J., & Sigmund, K. (1998). *Evolutionary Games and Population Dynamics*. Cambridge University Press.
-- Young, H. P. (1998). *Individual Strategy and Social Structure*; and (2009). "Learning by Trial and Error." *Games and Economic Behavior*, 65(2), 626–643.
+- Young, H. P. (1998). *Individual Strategy and Social Structure: An Evolutionary Theory of Institutions*. Princeton University Press.
 - Nowak, M. A., Sasaki, A., Taylor, C., & Fudenberg, D. (2004). "Emergence of Cooperation and Evolutionary Stability in Finite Populations." *Nature*, 428, 646–650.
 - Ohtsuki, H., Hauert, C., Lieberman, E., & Nowak, M. A. (2006). "A Simple Rule for the Evolution of Cooperation on Graphs and Social Networks." *Nature*, 441, 502–505.
+- Young, H. P. (2009). "Learning by Trial and Error." *Games and Economic Behavior*, 65(2), 626–643.
 - Sandholm, W. H. (2010). *Population Games and Evolutionary Dynamics*. MIT Press.
+- Skyrms, B. (2010). *Signals: Evolution, Learning, and Information*. Oxford University Press.
 - Bloembergen, D., Tuyls, K., Hennes, D., & Kaisers, M. (2015). "Evolutionary Dynamics of Multi-Agent Learning: A Survey." *Journal of Artificial Intelligence Research*, 53, 659–697.
 
 ---
@@ -2055,7 +2061,7 @@ Introduced by **Koutsoupias and Papadimitriou (1999)** and systematized by **Rou
 | **Non-atomic selfish routing**, degree-`d` polynomial latencies | Total cost (sum) | **PoA = `Θ(d / ln d)`** | Roughgarden (2003) |
 | **Unweighted atomic congestion**, affine latencies (Pure, Mixed, CCE) | Total cost (sum) | **PoA = `5/2 = 2.5`** | Christodoulou & Koutsoupias (2005) |
 | **Weighted atomic congestion**, affine latencies | Total cost (sum) | **PoA = `(3 + √5)/2 ≈ 2.618`** | Awerbuch, Azar & Epstein (2005) |
-| **Atomic congestion**, degree-`d` polynomial latencies | Total cost (sum) | **PoA = `d^{Θ(d)}`** (`Θ((d / ln d)^d)`) | Aland et al. (2011) |
+| **Atomic congestion**, degree-`d` polynomial latencies | Total cost (sum) | **PoA = `d^{Θ(d)}`** (`(Θ(d / ln d))^{d+1}`; exact weighted `Φ_d^{d+1}` where `(Φ_d + 1)^d = Φ_d^{d+1}`) | Aland et al. (2011) |
 | **Fair cost-sharing network design** (`n` players, equal edge split) | Total cost (sum) | **PoA = `n`**, **PoS = `H_n = Σ_{k=1}^n (1/k) ≈ ln(n) + 0.577`** | Anshelevich et al. (2008) |
 
 ### Three Profound Design Insights from Algorithmic Game Theory
@@ -2288,11 +2294,11 @@ Amateur postmortems attack visible symptoms and leave the causal engine running.
 
 ## 5. Inverse Game Theory and the Identifiability Limit
 
-Diagnosing hidden incentives formally is **Inverse Game Theory** (or multi-agent **Inverse Reinforcement Learning**, **Ng & Russell 2000**; **Waugh, Ziebart & Bagnell 2011**; **Kuleshov & Schrijver 2015**): given observed action histories `a`, infer the utility parameters `θ` (and possibly graph structure `G`) that rationalize `a` as an equilibrium or learning trajectory.
+Diagnosing hidden incentives formally is **Inverse Game Theory** (or multi-agent **Inverse Reinforcement Learning**, **Ng & Russell 2000**; **Waugh, Ziebart & Bagnell 2011**; **Kuleshov & Schrijvers 2015**): given observed action histories `a`, infer the utility parameters `θ` (and possibly graph structure `G`) that rationalize `a` as an equilibrium or learning trajectory.
 
 ### Two Hard Structural Bounds Every Diagnostician Must Honor
 1. **Non-Identifiability (Observational Equivalence):** Many distinct payoff functions—and trivial constant payoffs—can rationalize the exact same stationary equilibrium profile! *Example:* Seeing two firms charge identical high prices is observationally consistent with (a) identical high marginal costs, (b) explicit cartel collusion, (c) algorithmic tacit collusion (Calvano et al. 2020), or (d) Stackelberg price leadership. Separating competing hidden games requires **off-equilibrium perturbations**: watching how actors respond to exogenous cost shocks, entry attempts, deadline shifts, or rule tweaks.
-2. **Computational Hardness of Joint Inversion:** When the game structure (players, graph `G`, action space) is known, finding utilities consistent with observed correlated or Nash play reduces to a tractable **linear or convex program** (**Kuleshov & Schrijver 2015**). Simultaneously inferring *both* hidden network topology/players ("dark hubs") *and* hidden utility parameters from raw action logs is generally **NP-hard**. Effective diagnosis therefore pairs **domain-guided structural hypotheses** with **empirical data disconfirmation**.
+2. **Computational Hardness of Joint Inversion:** When the game structure (players, graph `G`, action space) is known, finding utilities consistent with observed correlated or Nash play reduces to a tractable **linear or convex program** (**Kuleshov & Schrijvers 2015**). Simultaneously inferring *both* hidden network topology/players ("dark hubs") *and* hidden utility parameters from raw action logs is generally **NP-hard**. Effective diagnosis therefore pairs **domain-guided structural hypotheses** with **empirical data disconfirmation**.
 
 ---
 
@@ -2461,12 +2467,12 @@ Report J closes **Volume III (Constraint and Specialization Layers)** by turning
 - Ng, A. Y., & Russell, S. J. (2000). "Algorithms for Inverse Reinforcement Learning." *Proceedings of ICML 2000*, 663–670.
 - Lucas, H. C., Jr., & Goh, J. M. (2009). "Disruptive Technology: How Kodak Missed the Digital Photography Revolution." *Journal of Strategic Information Systems*, 18(1), 46–55.
 - Waugh, K., Ziebart, B. D., & Bagnell, J. A. (2011). "Computational Rationalization: The Inverse Equilibrium Problem." *Proceedings of ICML 2011*, 1169–1176.
-- Kuleshov, V., & Schrijver, O. (2015). "Inverse Game Theory: Learning Utilities in Succinct Games." *Proceedings of WINE 2015*, LNCS 9470, 413–427.
+- Kuleshov, V., & Schrijvers, O. (2015). "Inverse Game Theory: Learning Utilities in Succinct Games." *Proceedings of WINE 2015*, LNCS 9470, 413–427.
 - Calvano, E., Calzolari, G., Denicolò, V., & Pastorello, S. (2020). "Artificial Intelligence, Algorithmic Pricing, and Collusion." *American Economic Review*, 110(10), 3267–3297.
 
 ---
 
-## Volume 4. K-L — Diagnostic and Execution Layers
+> **Volume 4. K-L — Diagnostic and Execution Layers**
 
 # K. System Reconstruction and Applied Strategic Method — Modeling Workflow, Validation, and Decision Support
 
@@ -2681,7 +2687,7 @@ Report K supplies the **Applied Modeling & Validation Workbench**: converting Re
 - Kreps, D. M. (1990). *Game Theory and Economic Modelling*. Oxford University Press.
 - Heuer, R. J., Jr. (1999). *Psychology of Intelligence Analysis*. Center for the Study of Intelligence, CIA.
 - Al-Najjar, N. I., & Weinstein, J. (2008). "Comparative Testing of Experts." *Econometrica*, 76(3), 541–559; and Olszewski, W., & Sandroni, A. (2008). "Manipulability of Future-Independent Tests." *Econometrica*, 76(6), 1437–1466.
-- Gabaix, X., & Laibson, D. (2008). "The Seven Key Properties of Useful Models." In A. Caplin & A. Schotter (Eds.), *The Foundations of Positive and Normative Economics* (pp. 292–299). Oxford University Press.
+- Gabaix, X., & Laibson, D. (2008). "The Seven Properties of Good Models." In A. Caplin & A. Schotter (Eds.), *The Foundations of Positive and Normative Economics: A Handbook* (pp. 292–299). Oxford University Press.
 - Rubinstein, A. (2012). *Economic Fables*. Open Book Publishers.
 - Sargent, R. G. (2013). "Verification and Validation of Simulation Models." *Journal of Simulation*, 7(1), 12–24.
 - Spiegelhalter, D., Pearson, M., & Short, I. (2011). "Visualizing Uncertainty About the Future." *Science*, 333(6048), 1393–1400.
@@ -2782,6 +2788,17 @@ Classify any enduring institution along this seven-state prognosis matrix before
 | **5. Brittle / Succession-Vulnerable** | Hyper-optimized for yesterday's environment; zero slack or shock valves | Install buffers/circuit breakers immediately; test against tail shocks (`I-NET`) |
 | **6. Quietly Hollowed Out** | Formal shells intact while routine waivers, policy–practice gaps, and learning blindness dominate | Surface-level patches fail; requires structural reset or parallel replacement |
 | **7. Active Competitive Succession** | Incumbents and counterpositioned challengers locked in piggybacking, coalition shifts, or coopetition | Map switching thresholds (`H-EVO`), coalition realignments (`E-BRG`), and exit timing |
+
+### Institutional Fitness & Ecology Prognosis Card (`L-ECO`)
+
+| Field | Allowed Values / Format | Operational Purpose |
+|---|---|---|
+| `institutional_mode` | `rules_on_paper` \| `self_enforcing_equilibrium` \| `polycentric_nested` | Distinguishes nominal rules from live self-enforcing regularities |
+| `selection_level` | `org_routine` \| `sector_org` \| `state_regime` \| `geopolitical_substrate` | Locates the dominant competitive arena inside the Ecology of Games |
+| `active_change_mode` | `layering` \| `drift` \| `conversion` \| `displacement` \| `adaptive_repair` \| `maladaptive_repair` \| `capture` | Identifies gradual transformation before sudden crisis |
+| `stress_response_profile` | `robust_brittle` \| `resilient` \| `adaptive` \| `antifragile` \| `degraded_plasticity` | Separates shock resistance from recovery and learning capacity |
+| `prognosis_class` | `1_adaptive` \| `2_fit_legitimate` \| `3_lock_in` \| `4_captured` \| `5_brittle` \| `6_hollowed_out` \| `7_active_succession` | Classifies current institutional health and disruption risk |
+| `hollowing_and_substrate_flags` | Routine waivers, accountability blur, policy–practice gap, counterpositioning, algorithmic substrate shift | Surfaces early warning markers for long-run intervention design |
 
 ---
 
@@ -2908,9 +2925,10 @@ The canon is complete.
 - Long, N. E. (1958). "The Local Community as an Ecology of Games." *American Journal of Sociology*, 64(3), 251–261.
 - Arthur, W. B. (1989). "Competing Technologies, Increasing Returns, and Lock-In by Historical Events." *Economic Journal*, 99(394), 116–131.
 - North, D. C. (1990). *Institutions, Institutional Change and Economic Performance*. Cambridge University Press.
-- Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*; and (2005). *Understanding Institutional Diversity*. Cambridge / Princeton University Press.
+- Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press.
 - Pierson, P. (2000). "Increasing Returns, Path Dependence, and the Study of Politics." *American Political Science Review*, 94(2), 251–267.
 - Aoki, M. (2001). *Toward a Comparative Institutional Analysis*. MIT Press.
+- Ostrom, E. (2005). *Understanding Institutional Diversity*. Princeton University Press.
 - Streeck, W., & Thelen, K. (Eds.). (2005). *Beyond Continuity: Institutional Change in Advanced Political Economies*. Oxford University Press.
 - Mahoney, J., & Thelen, K. (Eds.). (2010). *Explaining Institutional Change: Ambiguity, Agency, and Power*. Cambridge University Press.
 - Greif, A., & Kingston, C. (2011). "Institutions: Rules or Equilibria?" In N. Schofield & G. Caballero (Eds.), *Political Economy of Institutions, Democracy and Voting* (pp. 13–43). Springer.

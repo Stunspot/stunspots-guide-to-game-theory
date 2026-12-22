@@ -211,7 +211,7 @@ Report K supplies the **Applied Modeling & Validation Workbench**: converting Re
 - Kreps, D. M. (1990). *Game Theory and Economic Modelling*. Oxford University Press.
 - Heuer, R. J., Jr. (1999). *Psychology of Intelligence Analysis*. Center for the Study of Intelligence, CIA.
 - Al-Najjar, N. I., & Weinstein, J. (2008). "Comparative Testing of Experts." *Econometrica*, 76(3), 541–559; and Olszewski, W., & Sandroni, A. (2008). "Manipulability of Future-Independent Tests." *Econometrica*, 76(6), 1437–1466.
-- Gabaix, X., & Laibson, D. (2008). "The Seven Key Properties of Useful Models." In A. Caplin & A. Schotter (Eds.), *The Foundations of Positive and Normative Economics* (pp. 292–299). Oxford University Press.
+- Gabaix, X., & Laibson, D. (2008). "The Seven Properties of Good Models." In A. Caplin & A. Schotter (Eds.), *The Foundations of Positive and Normative Economics: A Handbook* (pp. 292–299). Oxford University Press.
 - Rubinstein, A. (2012). *Economic Fables*. Open Book Publishers.
 - Sargent, R. G. (2013). "Verification and Validation of Simulation Models." *Journal of Simulation*, 7(1), 12–24.
 - Spiegelhalter, D., Pearson, M., & Short, I. (2011). "Visualizing Uncertainty About the Future." *Science*, 333(6048), 1393–1400.

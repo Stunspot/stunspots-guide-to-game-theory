@@ -229,5 +229,5 @@ Report F supplies the **Temporal Enforcement Engine**: exact patience thresholds
 - Ely, J. C., & Välimäki, J. (2002). "A Robust Folk Theorem for the Prisoner's Dilemma." *Journal of Economic Theory*, 102(1), 84–105.
 - Cripps, M. W., Mailath, G. J., & Samuelson, L. (2004). "Imperfect Monitoring and Impermanent Reputations." *Econometrica*, 72(2), 407–432.
 - Mailath, G. J., & Samuelson, L. (2006). *Repeated Games and Reputations: Long-Run Relationships*. Oxford University Press.
-- Hadfield, G. K., & Bozovic, I. (2016). "Scaffolding: Using Formal Contracts to Support Informal Relations in Support of Innovation." *Wisconsin Law Review*, 2016(5), 981–1032.
+- Hadfield, G. K., & Bozovic, I. (2016). "Scaffolding: Using Formal Contracts to Support Informal Relations in Support of Innovation." *Wisconsin Law Review*, 2016(5), 980–1032.
 - Calvano, E., Calzolari, G., Denicolò, V., & Pastorello, S. (2020). "Artificial Intelligence, Algorithmic Pricing, and Collusion." *American Economic Review*, 110(10), 3267–3297.
