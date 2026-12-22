@@ -351,7 +351,7 @@ x* = α · (I - δ · G)^(-1) · 1       provided  δ · λ_max(G) < 1
 
 ### Strategic Substitutes & Free-Riding Thresholds (Bramoullé & Kranton 2007; Bramoullé, Kranton & D'Amours 2014)
 When neighbors' effort lowers your marginal return (local public goods, open-source maintenance, vaccination, intelligence gathering), high connectivity encourages **free-riding**: players with many active neighbors contribute zero while peripheral or isolated nodes carry the load.
-- **Lowest Eigenvalue Governance (`λ_min(G)`):** Because `λ_min(G) < 0` measures network bipartiteness / anti-coordination amplification, equilibrium uniqueness holds iff `δ · |λ_min(G)| < 1`. Beyond that threshold, equilibria multiply into fragmented **specialized patterns** (maximal independent sets of active contributors surrounded by free-riding neighborhoods).
+- **Lowest Eigenvalue Governance (`λ_min(G)`):** Because `λ_min(G) < 0` measures network bipartiteness / anti-coordination amplification, equilibrium uniqueness holds iff `δ · abs(λ_min(G)) < 1`. Beyond that threshold, equilibria multiply into fragmented **specialized patterns** (maximal independent sets of active contributors surrounded by free-riding neighborhoods).
 
 | Property | Strategic Complements | Strategic Substitutes |
 |---|---|---|
@@ -396,7 +396,7 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 | **PoA / PoS Conflation** | Treating a bad worst-case PoA as proof decentralization cannot work | Over-centralizing an architecture-responsive system with small PoS (`H_n`) | Compare PoA against PoS; where PoS is tiny, deploy a lightweight coordination seed or default |
 | **Single-Layer Financial Blindness** | Modeling interbank risk using only direct loan edges | Missing fire-sale portfolio overlap and liquidity-hoarding runs | Audit all three channels (solvency, liquidity, common assets) as a **multiplex network** |
 | **Linear-Latency Complacency** | Assuming `PoA ≤ 4/3` or `2.5` holds near hard capacity walls | Being blindsided when steep polynomial queuing delays blow PoA up (`Θ(d/ln d)` or `d^{Θ(d)}`) | Measure latency convexity near saturation; enforce admission control or congestion pricing before the knee of the curve |
-| **Ignoring Spectral Thresholds** | Plugging Katz–Bonacich formulas where `δ · λ_max(G) ≥ 1` | Producing nonsensical negative or divergent equilibrium predictions | Verify `δ · λ_max(G) < 1` (complements) or `δ · |λ_min(G)| < 1` (substitutes) before inverting `(I - δG)` |
+| **Ignoring Spectral Thresholds** | Plugging Katz–Bonacich formulas where `δ · λ_max(G) ≥ 1` | Producing nonsensical negative or divergent equilibrium predictions | Verify `δ · λ_max(G) < 1` (complements) or `δ · abs(λ_min(G)) < 1` (substitutes) before inverting `(I - δG)` |
 
 ---
 
@@ -431,7 +431,7 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 | `graph_architecture` | `undirected` \| `directed` \| `weighted` \| `multiplex` | Prevents single-layer modeling of multilayer risks |
 | `interaction_class` | `congestion_potential` \| `complements` \| `substitutes` \| `cascade_contagion` | Selects exact governing math (`Φ`, `λ_max`, `λ_min`, thresholds) |
 | `inefficiency_profile` | Estimated `PoA` vs. `PoS`, latency convexity `d`, Braess risk | Distinguishes pricing problems from coordination-seed problems |
-| `spectral_or_threshold_gate` | `δ·λ_max < 1` \| `δ·|λ_min| < 1` \| `q vs. cohesive enclaves` | Prevents invalid equilibrium inversion and spots phase transitions |
+| `spectral_or_threshold_gate` | `δ·λ_max < 1` \| `δ·abs(λ_min) < 1` \| `q vs. cohesive enclaves` | Prevents invalid equilibrium inversion and spots phase transitions |
 | `contagion_channels` | `solvency` \| `liquidity` \| `fire_sale` \| `supply_bottleneck` | Ensures non-neighbor and reverse-direction risks are audited |
 | `minimal_topological_lever` | `pigouvian_toll` \| `remove_braess_link` \| `seed_key_player` \| `circuit_breaker` | Translates graph diagnostics into targeted structural fixes |
 

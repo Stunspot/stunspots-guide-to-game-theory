@@ -131,7 +131,7 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 | **PoA / PoS Conflation** | Treating a bad worst-case PoA as proof decentralization cannot work | Over-centralizing an architecture-responsive system with small PoS (`H_n`) | Compare PoA against PoS; where PoS is tiny, deploy a lightweight coordination seed or default |
 | **Single-Layer Financial Blindness** | Modeling interbank risk using only direct loan edges | Missing fire-sale portfolio overlap and liquidity-hoarding runs | Audit all three channels (solvency, liquidity, common assets) as a **multiplex network** |
 | **Linear-Latency Complacency** | Assuming `PoA ≤ 4/3` or `2.5` holds near hard capacity walls | Being blindsided when steep polynomial queuing delays blow PoA up (`Θ(d/ln d)` or `d^{Θ(d)}`) | Measure latency convexity near saturation; enforce admission control or congestion pricing before the knee of the curve |
-| **Ignoring Spectral Thresholds** | Plugging Katz–Bonacich formulas where `δ · λ_max(G) ≥ 1` | Producing nonsensical negative or divergent equilibrium predictions | Verify `δ · λ_max(G) < 1` (complements) or `δ · |λ_min(G)| < 1` (substitutes) before inverting `(I - δG)` |
+| **Ignoring Spectral Thresholds** | Plugging Katz–Bonacich formulas where `δ · λ_max(G) ≥ 1` | Producing nonsensical negative or divergent equilibrium predictions | Verify `δ · λ_max(G) < 1` (complements) or `δ · abs(λ_min(G)) < 1` (substitutes) before inverting `(I - δG)` |
 
 ---
 
@@ -166,7 +166,7 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 | `graph_architecture` | `undirected` \| `directed` \| `weighted` \| `multiplex` | Prevents single-layer modeling of multilayer risks |
 | `interaction_class` | `congestion_potential` \| `complements` \| `substitutes` \| `cascade_contagion` | Selects exact governing math (`Φ`, `λ_max`, `λ_min`, thresholds) |
 | `inefficiency_profile` | Estimated `PoA` vs. `PoS`, latency convexity `d`, Braess risk | Distinguishes pricing problems from coordination-seed problems |
-| `spectral_or_threshold_gate` | `δ·λ_max < 1` \| `δ·|λ_min| < 1` \| `q vs. cohesive enclaves` | Prevents invalid equilibrium inversion and spots phase transitions |
+| `spectral_or_threshold_gate` | `δ·λ_max < 1` \| `δ·abs(λ_min) < 1` \| `q vs. cohesive enclaves` | Prevents invalid equilibrium inversion and spots phase transitions |
 | `contagion_channels` | `solvency` \| `liquidity` \| `fire_sale` \| `supply_bottleneck` | Ensures non-neighbor and reverse-direction risks are audited |
 | `minimal_topological_lever` | `pigouvian_toll` \| `remove_braess_link` \| `seed_key_player` \| `circuit_breaker` | Translates graph diagnostics into targeted structural fixes |
 
