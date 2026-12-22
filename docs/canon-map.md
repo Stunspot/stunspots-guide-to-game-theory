@@ -1,3 +1,8 @@
+---
+title: "Canon Map"
+description: "Four-volume report sequence (A–L) and unified Strategic Canon Artifact IDs (A-ONT through L-ECO) for Stunspot's Guide to Game Theory."
+---
+
 # Canon Map — Stunspot's Guide to Game Theory
 
 **The Strategic Systems Canon** maps game theory as a practical systems language: how agents act when their outcomes depend on one another, how those interactions stabilize or fail, and how rules can be engineered so private incentives produce more useful collective outcomes.
