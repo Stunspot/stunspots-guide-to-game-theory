@@ -1,315 +1,254 @@
 # H. Evolutionary and Population Game Dynamics — Strategy Without Deliberation
 
-The movement from individual optimization to strategic interdependence represents the foundational shift of this 12-report canon, but the deepest reality of systemic interaction is not found in the sterile deliberation of hyper-rational agents. It is found in the relentless, decentralized flow of populations. While earlier reports established the geometry of conflict, the architecture of information, and the engineering of institutions, this eighth report addresses the governing burden of spontaneous strategic order. It explains how strategic behavior is discovered, selected, stabilized, and transformed when agents operate without full reflective optimization or top-down design. In this register, strategic order emerges because successful behaviors spread through selection, imitation, or reinforcement, while failing behaviors are culled by the friction of the environment.1
+## 1. Abstract
 
-## **The Ontological Foundations of Strategy Without Deliberation**
-
-The transition from classical non-cooperative theory to evolutionary game dynamics marks a departure from the "Robinson Crusoe" model of isolated maximization toward a relational reality governed by frequency-dependent fitness.1 In the classical register, a player is an autonomous unit of agency that solves a recursive puzzle: "I think that you think that I think".1 In the evolutionary register, the unit of analysis is the "replicator"—an entity, whether a gene, a technique, or a belief, that possesses the means to make approximately accurate copies of itself.7 The "best response" is no longer an internal calculation but an external outcome of survival.2
-
-### **Frequency-Dependent Fitness and the Strategic Element of Evolution**
-
-The foundational insight of this field, articulated by R.A. Fisher and later formalized by Maynard Smith and Price, is that the success of a trait is not absolute but relative to its prevalence in the population.5 Fisher’s analysis of the sex ratio serves as the prototypical population game: the individual fitness of having a male or female offspring depends entirely on the current distribution of males and females in the population.5 When one sex is rare, the individuals producing that sex earn a higher "fitness" (in terms of grandchildren), leading the population to move toward an equal ratio where the advantage disappears.10
-
-This frequency dependence introduces a strategic element into systems that previously seemed purely parametric.5 In a strategic field, incentives are best responses to the anticipated actions of others; in a population field, incentives are best responses to the *actual distribution* of others.1 This shift transforms the "payoff" from a scalar utility value into a growth rate.2
-
-### **Replicators and the Macro-Social Shift**
-
-Evolutionary and population game theory describes macro-social behavioral regularities rather than temporally isolated encounters.7 The "player" in this framework is a carrier of a strategy, often programmed by genetics or habit to act in a specific way.2 Because the identity of these players is not fixed—they are born, they die, and they imitate—the population composition changes over time as more successful strategies crowd out the less successful ones.2
-
-| Dimension | Classical Strategic Analysis | Evolutionary Population Dynamics |
-| :---- | :---- | :---- |
-| **Primary Agent** | Rational Deliberator 1 | Strategy Replicator 7 |
-| **Decision Logic** | Recursive Anticipation 1 | Differential Success 2 |
-| **Stability Concept** | Nash Equilibrium 1 | Evolutionary Stability (ESS) 12 |
-| **Outcome Nature** | Static/Instantaneous 6 | Dynamic/Flowing 16 |
-| **Information Load** | Common Knowledge 6 | Environmental Feedback 17 |
-
-## **Evolutionary Stability: The Mechanics of Invasion Resistance**
-
-The most significant stabilization of the population register was achieved through the concept of the Evolutionarily Stable Strategy (ESS). Developed as a refinement of the Nash equilibrium, an ESS identifies behavioral programs that, once established in a population, cannot be displaced by any rare alternative strategy.5 This resistance to "invasion" is the social glue of the evolutionary framework; it explains why some conventions and norms persist even when they are socially suboptimal or when no central authority enforces them.5
-
-### **The Maynard Smith-Price Refinement**
-
-The standard Nash equilibrium (NE) is necessary but insufficient for evolutionary stability. A strategy sigma is an NE if no individual has an incentive to switch to a different strategy mu, given that everyone else is playing sigma. However, evolution is noisy; small groups of "mutants" or innovators appear constantly.5 If an NE allows for a "neutral invasion"—where the mutant mu does just as well as the incumbent sigma—the population may drift away from the equilibrium, eventually leading to a collapse of the original order.18
-
-To prevent this drift, an ESS sigma must satisfy a higher burden of proof. For every possible mutant strategy mu, one of two conditions must hold 5:
-
-1. **Strict Best Response:** pi(sigma, sigma) > pi(mu, sigma). The incumbent earns a strictly higher payoff against itself than the mutant earns against the incumbent. The mutant is culled before it can gain a foothold.5  
-2. **Neutral Resistance:** If pi(sigma, sigma) = pi(mu, sigma), then pi(sigma, mu) > pi(mu, mu). If the mutant does as well as the incumbent against the "crowd," the incumbent must be superior when interacting with the mutants themselves. This ensures that as the mutants begin to interact with each other, they suffer a relative fitness loss that prevents their expansion.2
-
-### **The Uniform Invasion Barrier and Local Superiority**
-
-Later refinements by Hofbauer and others proved that the ESS concept is equivalent to having a "uniform invasion barrier".12 This means there is a specific proportion epsilon such that any mutant strategy comprising less than epsilon of the population will inevitably be eliminated by selection pressure.8 An ESS is therefore a state of "local superiority": in a sufficiently small neighborhood of the ESS, the incumbent strategy earns a higher average payoff than any alternative mixture of strategies.5
-
-### **The Anchor Case: Hawk-Dove and the Logic of Aggression**
-
-The Hawk-Dove game serves as the definitive model for how population dynamics discover limited conflict.23 Two individuals compete for a resource of value V. A Hawk initiates aggressive behavior and continues until injured (cost C) or the opponent retreats. A Dove retreats immediately if the opponent is aggressive.10
-
-If the value of the resource exceeds the cost of injury (V > C), "Hawk" is a dominant strategy, and the population converges to an All-Hawk ESS.5 However, if the cost of conflict is high (V < C), the All-Hawk state is not an ESS because a Dove can invade by avoiding the negative payoffs of injury.5 Similarly, an All-Dove state is not an ESS because a Hawk can invade by capturing every resource without cost.5
-
-The resulting strategic order is a mixed ESS: a population where a specific fraction p = V/C of the population plays Hawk and 1-p plays Dove.19 In this state, the average payoffs of Hawks and Doves are equalized, and any movement away from this proportion is corrected by selection pressure.19 This macro-pattern of "ritualized aggression" is not the result of a treaty or a conscious balance of power, but a self-enforcing property of the fitness landscape.9
-
-| Population State | Payoff Relationship | Evolutionary Trajectory |
-| :---- | :---- | :---- |
-| **All Doves** | E(H, D) > E(D, D) | Hawks invade rapidly.24 |
-| **All Hawks** | E(D, H) > E(H, H) | Doves invade (if C > V).24 |
-| **Mixed ESS** | E(H, x*) = E(D, x*) | Stable rest state.19 |
-| **Extreme Aggression** | E(H, H) < 0 | High selection pressure for restraint.5 |
-
-## **Replicator Dynamics: The Mathematics of Behavior Flow**
-
-While the ESS provides a static definition of stability, it does not describe the path by which a population discovers it.12 Replicator dynamics provide the governing differential equations for strategy prevalence over time, assuming that the mass of agents using a given strategy grows at a rate proportional to that strategy’s current performance relative to the average.2
-
-### **The Replicator Equation and the Taylor-Jonker Result**
-
-In a symmetric population game with a finite set of pure strategies i = 1,..., n, let x_i be the population share of strategy i. The state of the population is represented by a point in the simplex Sn. The continuous-time replicator equation, pioneered by Taylor and Jonker (1978), is defined as 13:
-
-x_dot_i = x_i * [f_i(x) - avg_f(x)]
-
-Where f_i(x) is the expected payoff (fitness) of strategy i given the population state x, and avg_f(x) = sum(x_j * f_j(x)) is the mean fitness of the population.2
-
-This equation produces three critical insights into the emergence of strategic order:
-
-1. **Survival of the Fitter:** Strategies that earn more than the average increase their share; those that earn less shrink.2  
-2. **Boundary Stasis:** If a strategy is not present in the population (x_i = 0), the replicator dynamics cannot "invent" it. Strategy discovery in these models requires an external source of variation, such as mutation or experimentation.2  
-3. **Nash Stationarity:** Every Nash equilibrium is a steady state (a fixed point) of the replicator dynamics because at an NE, all strategies in use earn the same payoff, and no unused strategy earns more.13
-
-### **Replicator Dynamics vs. Rationality**
-
-A central result in this canon is that ESS implies asymptotic stability under the replicator dynamic.13 If a population is in an ESS, any small perturbation will be corrected, and the system will return to the ESS.13 This bridges the gap between biological selection and economic rationality: population flow "solves" the game that rational agents are supposed to solve by deliberation.5
-
-However, the converse is not always true. Not every asymptotically stable state of the replicator dynamic is an ESS, and not every Nash equilibrium is stable.13 Specifically, non-Nash steady states (where a strategy earns less than the average but its share is zero) cannot be asymptotically stable; a small weight on a better-performing deviation will cause it to grow.13
-
-### **Pathological Cycles and Rock-Paper-Scissors**
-
-Strategic order is not always a static resting point. In games with cyclic dominance, such as Rock-Paper-Scissors, the replicator dynamics produce endless oscillations.2 In this environment, the "totally mixed" Nash equilibrium (where everyone plays each move with 1/3 probability) is a steady state, but it is not asymptotically stable.9 Any deviation from this point triggers a cycle where the population "chases" the strategy that beats the current majority.33 This demonstrates that some systems are inherently dynamic, where strategic behavior is a permanent process of transformation rather than a settled convention.9
-
-## **Cultural Evolution: Strategy Revision Through Imitation and Learning**
-
-Evolutionary dynamics are not restricted to birth-and-death processes. In human and organizational systems, the "replicator" is a social artifact—a norm, a technique, or a rule of thumb—that spreads through "revision protocols".14 These protocols describe how myopic individuals switch strategies based on local feedback rather than global optimization.28
-
-### **Imitation Dynamics: The Social Replicator**
-
-The most common model for social systems is the imitation protocol. An agent occasionally samples a peer, observes their strategy and payoff, and switches to that strategy if the peer is doing better.2 Weibull and Björnerstedt (1996) demonstrated that this imitation process in a large population converges exactly to the deterministic replicator equation.14 This provides a social microfoundation for biological dynamics: successful strategies proliferate not because people are "born" with them, but because people copy what works.2
-
-### **Best-Response Dynamics and Fictitious Play**
-
-Alternatively, agents may be more "rational" but still myopic, using best-response dynamics (also known as fictitious play).16 Here, an agent estimates the current strategy distribution of the population and switches to the strategy that would maximize their expected payoff against that estimate.38
-
-| Protocol Type | Mechanism | Cognitive Burden | Dynamical Property |
-| :---- | :---- | :---- | :---- |
-| **Imitation** | Copy successful peers.2 | Low; observe neighbors. | Converges to Replicator Dynamic.14 |
-| **Best-Response** | Local optimization against state.16 | Moderate; requires local estimation. | Jumpy; may fail to converge in coord. games.38 |
-| **Reinforcement** | Increase weight on high payoffs.39 | Low; requires internal feedback. | Smooth; eliminates dominated strategies.37 |
-| **Aspiration** | Switch if benchmark is not met.17 | Minimal; internal only. | Highly robust to noisy environments.17 |
-
-The interaction of these protocols determines the speed and stability of norm emergence. In "Battle of the Sexes" coordination games, the quick movements of best-response dynamics can cause the population to "over-correct," leading to instability, whereas the gradual adjustment of imitation/replicator dynamics often permits convergence to a stable convention.37
-
-### **Interactive Trial and Error: Learning in the Dark**
-
-A sophisticated model of behavior discovery is "Interactive Trial and Error Learning".17 This protocol applies to environments where agents do not know the game, the payoffs of others, or even who their opponents are.17 Behavior is determined by psychological states or "moods" triggered by the relationship between realized payoffs and internal expectations (aspirations) 17:
-
-* **Content:** The agent occasionally experiments with small probability. They only switch permanently if the new strategy is strictly better.17  
-* **Discontent:** Triggered when payoffs drop significantly due to others' actions. The agent enters a "random search," thrashing around until they find a strategy that restores a level of satisfaction.17  
-* **Watchful/Hopeful:** Transitional states where the agent monitors whether a payoff change is temporary or permanent before shifting moods.17
-
-This "completely uncoupled" rule shows that populations can implement pure Nash equilibrium behavior even when every single actor is "in the dark" about the strategic field.17
-
-## **The Evolution of Meaning: Signaling and Spontaneous Coordination**
-
-One of the most profound instances of strategic order without design is the spontaneous emergence of signaling conventions and linguistic meaning.45 Brian Skyrms utilizes evolutionary game theory to model how "cheap talk"—signals that carry no inherent cost or meaning—acquires content through repeated interaction and selection.45
-
-### **Symmetry Breaking and the Emergence of Meaning**
-
-In a standard signaling game, there are two equally efficient conventions (e.g., Signal A means State 1, Signal B means State 2; or vice versa).45 Rational choice theory provides no reason to prefer one over the other, leading to "babbling equilibria" where information is never transferred.45 However, evolutionary dynamics spontaneously "break the symmetry".45
-
-As the population interacts, small accidental correlations between signals and states are amplified by the positive feedback of successful coordination.45 Over time, the population "finds" a convention because those who use it earn higher mutual payoffs than those who do not communicate.46 This process demonstrates how complex information-processing tasks can be implemented by very simple means, and how signaling networks can coordinate action without a central "dictionary".48
-
-### **Deception and the Stag Hunt**
-
-The evolution of meaning is often complicated by conflicting interests. In the "Stag Hunt" coordination game, pre-play signaling can stabilize the cooperative (Stag) equilibrium.45 However, evolutionary dynamics can also lead to "deceptive signaling," where "Hare Hunters" evolve to send the "Stag" signal to attract partners, only to exploit them later.45 The success of cooperative conventions in these cases depends on the relative speed of "structure modification" (who interacts with whom) versus "strategy revision".45 If agents can quickly change their social network to interact only with those who signal honestly, cooperation can thrive; if structures are frozen, cooperation often collapses.45
-
-## **Stochastic Stability: Norms, Persistence, and Punctuated Equilibrium**
-
-Strategic order is not just a resting point of a deterministic flow; it is a stationary distribution of a noisy system.32 Real-world populations are subject to "trembles"—small, persistent random errors or experiments by individuals.6 H. Peyton Young’s theory of "Adaptive Play" uses stochastic evolutionary game theory to identify which norms are truly robust to these errors.32
-
-### **Tipping Points and Persistence**
-
-Social norms typically exhibit "punctuated equilibrium": long periods of stasis followed by sudden, rapid shifts.51 A norm (like a 50/50 bargaining split or a rule of the road) is stochastically stable if it is the equilibrium that the population spends almost all of its time in as the probability of "trembles" goes to zero.32
-
-These shifts are rarely incremental.51 A social innovation may exist at a low frequency for centuries, unable to cross the "tipping point" required for coordination benefits to kick in.51 However, once a critical threshold of penetration is reached, the positive feedback of the coordination technology causes the old norm to collapse and the new one to become established in a "big burst" of change.51
-
-### **Risk Dominance and Focal Points**
-
-In coordination games with multiple equilibria, stochastic stability often selects the "risk-dominant" equilibrium—the one that is safer to play if the agent is uncertain about what others will do.32 This provides a powerful explanation for why suboptimal or "fair" conventions persist.2 For example, the 50/50 split in bargaining may emerge as an evolutionary "focal point" because it simplifies the cognitive burden of coordination and acts as a "Darwinian veil of ignorance," where agents do not know their future roles and thus settle on a robustly safe division.32
-
-| Stability Type | Key Mechanism | Outcome Prediction |
-| :---- | :---- | :---- |
-| **Static ESS** | Resistance to rare mutants.5 | Locally superior strategy.22 |
-| **Asymptotic Stability** | Convergence of deterministic flow.13 | Attractor of the replicator dynamic.31 |
-| **Stochastic Stability** | Resilience against persistent noise.32 | Risk-dominant conventions.32 |
-| **Fixation Probability** | Likelihood of mutant takeover.55 | Stationary distribution in finite pop.49 |
-
-## **The Geography of Strategy: Networks, Space, and Structure**
-
-The "well-mixed" population assumption, where any two individuals interact with equal probability, is a reference point that rarely holds in reality.21 Population structure—the social network or spatial grid that determines "who interacts with whom"—fundamentally alters the dynamics of strategic order.49
-
-### **Cluster Stability and Network Reciprocity**
-
-In a well-mixed population, defectors often exploit and eliminate altruists or cooperators. However, on a network or lattice, cooperators can survive by forming local "clumps" or enclaves.21 Within these clusters, cooperators interact primarily with each other, earning high mutual payoffs that provide a defense against the "predation" of defectors at the boundaries of the cluster.21
-
-This "network reciprocity" explains how macro-patterns of altruism and coordination can thrive in a world of self-interested actors.21 The structure of the network also governs the rate of diffusion: innovations spread rapidly in "small-world" networks where everyone is a few steps away, but may become trapped in fragmented communities.45
-
-### **The Role of "Thickness" and "Congestion"**
-
-Institutional engineering in populations (such as the design of platform markets or matching systems) must manage the "social geometry" of the game.57
-
-* **Thickness:** A successful population game requires a high concentration of participants to ensure diverse options and coordination efficiency.60  
-* **Congestion:** Conversely, too many participants can lead to informational overload, where the "revision protocol" of agents fails because they cannot process all available signals.60  
-* **Decentralized Control:** In engineering problems like power grid management or building lighting systems, population dynamics are used to split limited resources among lamps or substations without a central controller, using the aggregate "mass" of the population to reach an optimal coupled constraint.61
-
-## **Finite Populations: Drift, Stochasticity, and the 1/3 Rule**
-
-Most classical EGT models assume infinite populations to permit deterministic differential equations. However, real strategic systems are finite, and in small populations, random "drift" can be as decisive as selection pressure.21 In a finite population, even a "worse" strategy can occasionally take over the entire population simply by chance.21
-
-### **The Moran Process and Fixation**
-
-The "fixation probability" is the likelihood that a single mutant will eventually displace the entire resident population.49 In a population of size N, this process is modeled as a Markov chain.2
-
-* **Neutral Selection:** If all strategies have equal fitness, the fixation probability of a mutant is simply 1/N.54  
-* **Weak Selection:** In cases where fitness differences are small, a famous result is the "1/3 rule": a single cooperator can invade a population of defectors in a Prisoner's Dilemma if the cooperator’s fitness crosses a threshold where the basin of attraction for cooperation is wider than 1/3.54
-
-This stochastic approach reveals that strategic stability in finite populations is probabilistic.21 Order is represented not as a single fixed point, but as a stationary distribution where the population spends the majority of its history.49
-
-### **Payoff Stochasticity**
-
-A further complication in finite systems is "payoff stochasticity," where individuals using the same strategy earn different payoffs due to a randomly distributed number of interactions.55 This reducing of selection intensity essentially "increases the temperature" of the system, making it more likely for the population to drift away from strict Nash equilibria and potentially move toward more efficient, but less stable, cooperative regimes.54
-
-## **Organizational Routines and the Evolutionary Theory of the Firm**
-
-The concepts of strategy without deliberation find their most practical application in the "Evolutionary Economics" of Nelson and Winter.35 This perspective rejects the view of the firm as a unitary rational actor and instead treats it as a repository of "organizational routines".35
-
-### **Routines as Genes**
-
-Routines are regular, predictable behavioral patterns that allow organizations to achieve their goals habitually.35 They function as the firm's "genes," embodying collective knowledge perceived by organizational members.35
-
-* **Inertia and Stability:** Routines lead to organizational inertia, providing a stable "truce" that coordinates actions without the need for constant, explicit bargaining.35  
-* **Search and Adaptation:** Organizations "evolve" by changing these routines through a process of trial-and-error search for novelty.35  
-* **Selection and Growth:** The market acts as the environment that selects among firms with different bundles of routines. Successful firms grow and replicate their routines; failing firms are culled.64
-
-The evolution of the "Platform Market" (Industry 4.0/5.0) is a macro-example of this routine-based selection.57 The technology embedded in a platform reshapes its structural and institutional configuration, creating a new "technological paradigm" that replaces old routines with more efficient digital coordination mechanisms.57
-
-## **AI and MARL: Strategy Discovery in Algorithmic Populations**
-
-The most recent extension of this register is the interaction of algorithmic agents in Multi-Agent Reinforcement Learning (MARL) environments.67 Unlike humans, whose deliberation is bounded by biology, AI agents learn through the relentless iteration of successful reward-seeking, making them the purest form of strategic replicators.39
-
-### **The AI4Games Framework**
-
-Current research (2025) has introduced frameworks like "AI4Games" that transform strategy design into a reinforcement learning optimization task.56 This pipeline abstracts strategy representation, interaction design, and reward construction to systematically "mine" strategies with long-term evolutionary advantages.56
-
-* **Strategy Discovery:** Instead of human experts designing heuristics (like Tit-for-Tat), the AI explores vast strategy spaces to identify behavioral programs that are uninvadable and possess high fitness across dynamic environments.56  
-* **Tacit Collusion:** In high-frequency environments, these agents often "discover" collusive patterns (implicit cooperation) that were never explicitly programmed, purely because such patterns maximize the long-term reward stream.56
-
-### **Explainable AI (XAI) and Strategic Policy Evolution**
-
-As strategic behaviors evolve beyond human design, XAI becomes essential for interpreting why a certain policy was selected by the dynamic.69 By applying XAI to agents in adversarial settings like Connect-4 or financial markets, analysts can "debug" strategy formation and understand the move selection that leads to stable macro-patterns of coordination or competition.69
-
-## **Diagnostic Framework for Strategic Population Analysis**
-
-To troubleshoot systemic failure or predict the transition of conventions, the analyst must treat the population as a dynamical system. The following diagnostic indicators are used to read the state of strategic population order 72:
-
-1. **Effective Population Size (Ne):** Determine whether the population is large enough for deterministic replicator dynamics to hold. If Ne is small, assume that stochastic drift will dominate and look for "fixation probabilities" rather than static ESS.54  
-2. **Revision Protocol Identification:** Observe how agents change behavior. Is it by imitation of peers (Replicator flow), local optimization (Best-Response), or internal satisfaction (Aspiration-based)?17  
-3. **Environmental Stationarity:** Assess whether the "fitness landscape" is static or shifting due to external technological or pricing shocks.19 Norm shifts are often triggered by "bursts" of idiosyncratic changes in individual perceptions.53  
-4. **Interaction Topology:** Map the social network. Identify "clumps" of interacting agents that might support local conventions or altruistic norms that would be unstable in a well-mixed population.21  
-5. **Signal Synchronicity:** Check for "public signals" (triggering common knowledge) versus "private signals" (causing divergent beliefs and coordination breakdown).6
-
-## **Synthesis: The Resilience of Spontaneous Order**
-
-The governing burden of this eighth report has been to demonstrate that strategic stability is an emergent property of population dynamics rather than a calculated choice of individuals. In the classical non-cooperative reports, order required "Common Knowledge of Rationality"—a fragile epistemic scaffolding that often fails in the real world.5 Population game dynamics provide a more robust alternative: strategic behavior as a living commercial relationship between agents and their history.9
-
-Strategic order is discovered through the sheer pressure of success, selected by the environment's rewards, stabilized by the invasion barriers of ESS, and transformed by the punctuated equilibrium of social innovations.12 Whether in the biological struggle of the Hawk and the Dove, the organizational evolution of firms, or the algorithmic competition of MARL agents, the underlying principle remains constant: the system "solves" the game.5
-
-By shifting the strategic camera angle from the mind of the player to the flow of the population, the analyst moves from observing conflict to understanding the architecture of civilization.1 Strategic systems analysis, in its most comprehensive form, is the study of how civilization endures through the selection of self-enforcing conventions that survive the presence of their neighbors.2 This report completes the evolutionary layer of the canon, providing the infrastructure for the final modules on systemic failure and the diagnostic troubleshooting of "Nash Traps" where successful but destructive behaviors become stochastically locked into the social fabric.
-
-#### **Works cited**
-
-1. Game Theory 1 - The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium  
-2. Evolutionary game theory - Wikipedia, accessed April 18, 2026, [https://en.wikipedia.org/wiki/Evolutionary_game_theory](https://en.wikipedia.org/wiki/Evolutionary_game_theory)  
-3. Evolutionary Game Theory: Darwinian Dynamics and the G Function Approach - MDPI, accessed April 18, 2026, [https://www.mdpi.com/2073-4336/12/4/72](https://www.mdpi.com/2073-4336/12/4/72)  
-4. The Contribution of Evolutionary Game Theory to Understanding and Treating Cancer, accessed April 18, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC9117378/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9117378/)  
-5. Evolutionary Game Theory - Stanford Encyclopedia of Philosophy, accessed April 18, 2026, [https://plato.stanford.edu/archives/win2020/entries/game-evolutionary/](https://plato.stanford.edu/archives/win2020/entries/game-evolutionary/)  
-6. Game Theory 2 - Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems  
-7. commentary discussion of brian skyrms' paper - 300 - classical versus evolutionary game theory, accessed April 18, 2026, [https://www.umass.edu/preferen/gintis/Skyrms%20Critique%20JCS.pdf](https://www.umass.edu/preferen/gintis/Skyrms%20Critique%20JCS.pdf)  
-8. Evolutionary Game Theory for linguists. A primer, accessed April 18, 2026, [https://profgerhard.de/sfs/publications/egtPrimer.pdf](https://profgerhard.de/sfs/publications/egtPrimer.pdf)  
-9. Evolutionary Games and Population Dynamics by Josef Hofbauer | Goodreads, accessed April 18, 2026, [https://www.goodreads.com/book/show/1659003.Evolutionary_Games_and_Population_Dynamics](https://www.goodreads.com/book/show/1659003.Evolutionary_Games_and_Population_Dynamics)  
-10. Evolutionary Game Theory - Stanford Encyclopedia of Philosophy, accessed April 18, 2026, [https://plato.stanford.edu/archives/fall2013/entries/game-evolutionary/](https://plato.stanford.edu/archives/fall2013/entries/game-evolutionary/)  
-11. Evolutionary Game Theory - Stanford Encyclopedia of Philosophy, accessed April 18, 2026, [https://plato.stanford.edu/entries/game-evolutionary/](https://plato.stanford.edu/entries/game-evolutionary/)  
-12. Evolutionary Game Theory (Stanford Encyclopedia of Philosophy ..., accessed April 18, 2026, [https://plato.stanford.edu/archives/spr2024/entries/game-evolutionary/](https://plato.stanford.edu/archives/spr2024/entries/game-evolutionary/)  
-13. In a Nash equilibrium, each player's strategy is a best response to the strategies of the other players. Nash equilibrium an, accessed April 18, 2026, [https://www.cirje.e.u-tokyo.ac.jp/research/workshops/micro/micropaper04/fudenberg_lecture_note.pdf](https://www.cirje.e.u-tokyo.ac.jp/research/workshops/micro/micropaper04/fudenberg_lecture_note.pdf)  
-14. Jörgen Weibull - Evolutionary Game Theory - JASSS, accessed April 18, 2026, [https://www.jasss.org/2/1/review3.html](https://www.jasss.org/2/1/review3.html)  
-15. Evolutionary Game Theory - University of Puget Sound, accessed April 18, 2026, [https://www.pugetsound.edu/sites/default/files/file/evolutionarygametheorysample_0.pdf](https://www.pugetsound.edu/sites/default/files/file/evolutionarygametheorysample_0.pdf)  
-16. Dynamics in Games, accessed April 18, 2026, [https://www.ma.imperial.ac.uk/~svanstri/Files/dynamics-in-games-lyndsey-clark.pdf](https://www.ma.imperial.ac.uk/~svanstri/Files/dynamics-in-games-lyndsey-clark.pdf)  
-17. Learning a Game by Trial and Error - Economics, accessed April 18, 2026, [http://www.econ2.jhu.edu/People/Young/Learning22Feb08.pdf](http://www.econ2.jhu.edu/People/Young/Learning22Feb08.pdf)  
-18. Evolutionarily stable strategy - Wikipedia, accessed April 18, 2026, [https://en.wikipedia.org/wiki/Evolutionarily_stable_strategy](https://en.wikipedia.org/wiki/Evolutionarily_stable_strategy)  
-19. Understanding Evolutionarily Stable Strategy (ESS) in ... - Umbrex, accessed April 18, 2026, [https://umbrex.com/resources/economics-concepts/microeconomic-theory/evolutionarily-stable-strategy-ess/](https://umbrex.com/resources/economics-concepts/microeconomic-theory/evolutionarily-stable-strategy-ess/)  
-20. Evolutionary Stable Strategies (ESS) - SIUE, accessed April 18, 2026, [https://www.siue.edu/~evailat/ev-gt.htm](https://www.siue.edu/~evailat/ev-gt.htm)  
-21. Evolutionary dynamics in structured populations, accessed April 18, 2026, [https://webhomes.maths.ed.ac.uk/~antal/Mypapers/sigmarev10.pdf](https://webhomes.maths.ed.ac.uk/~antal/Mypapers/sigmarev10.pdf)  
-22. Evolutionary Game Theory - Stanford Encyclopedia of Philosophy, accessed April 18, 2026, [https://seop.illc.uva.nl/entries/game-evolutionary/](https://seop.illc.uva.nl/entries/game-evolutionary/)  
-23. accessed April 18, 2026, [https://www.rug.nl/research/gelifes/tres/_pdf/socialbehavch4.pdf](https://www.rug.nl/research/gelifes/tres/_pdf/socialbehavch4.pdf)  
-24. 13.1: App. E: Evolutionary Game Theory | AI Safety, Ethics, and Society Textbook, accessed April 18, 2026, [https://www.aisafetybook.com/textbook/appendix-evolutionary-game-theory](https://www.aisafetybook.com/textbook/appendix-evolutionary-game-theory)  
-25. Evolutionary Game Theory.pdf - Middlebury College, accessed April 18, 2026, [https://f24.middlebury.edu/MATH0315A/Additional%20Chapters/Evolutionary%20Game%20Theory.pdf](https://f24.middlebury.edu/MATH0315A/Additional%20Chapters/Evolutionary%20Game%20Theory.pdf)  
-26. Picking strategies in games of cooperation - PNAS, accessed April 18, 2026, [https://www.pnas.org/doi/10.1073/pnas.2319925121](https://www.pnas.org/doi/10.1073/pnas.2319925121)  
-27. The Projection Dynamic and the Replicator Dynamic, accessed April 18, 2026, [https://users.ssc.wisc.edu/~whs/research/proj2.pdf](https://users.ssc.wisc.edu/~whs/research/proj2.pdf)  
-28. Population Games and Deterministic Evolutionary Dynamics - EconPapers, accessed April 18, 2026, [https://econpapers.repec.org/RePEc:eee:gamchp:v:4:y:2015:i:c:p:703-778](https://econpapers.repec.org/RePEc:eee:gamchp:v:4:y:2015:i:c:p:703-778)  
-29. Other game dynamics (Chapter 8) - Evolutionary Games and Population Dynamics, accessed April 18, 2026, [https://www.cambridge.org/core/books/evolutionary-games-and-population-dynamics/other-game-dynamics/4984DC6DDD54D437688251C6452A1283](https://www.cambridge.org/core/books/evolutionary-games-and-population-dynamics/other-game-dynamics/4984DC6DDD54D437688251C6452A1283)  
-30. Strategy variability: How too much of a good thing can hurt performance, accessed April 18, 2026, [https://lrdc.pitt.edu/schunn/research/papers/StrategyVariabilityM&C2006.pdf](https://lrdc.pitt.edu/schunn/research/papers/StrategyVariabilityM&C2006.pdf)  
-31. Evolutionarily stable strategies in stable and periodically fluctuating populations: The Rosenzweig–MacArthur predator–prey model - PNAS, accessed April 18, 2026, [https://www.pnas.org/doi/pdf/10.1073/pnas.2017463118](https://www.pnas.org/doi/pdf/10.1073/pnas.2017463118)  
-32. H. Peyton Young: Individual Strategy and Social Structure - An Evolutionary Theory of Institutions - JASSS, accessed April 18, 2026, [https://jasss.soc.surrey.ac.uk/3/4/reviews/kirchkamp.html](https://jasss.soc.surrey.ac.uk/3/4/reviews/kirchkamp.html)  
-33. Reinforcement learning in population games | Request PDF - ResearchGate, accessed April 18, 2026, [https://www.researchgate.net/publication/257315008_Reinforcement_learning_in_population_games](https://www.researchgate.net/publication/257315008_Reinforcement_learning_in_population_games)  
-34. Lecture 6 Game theory and replicator dynamics | Theoretical Community Ecology, accessed April 18, 2026, [https://stefanoallesina.github.io/Theoretical_Community_Ecology/game-theory-and-replicator-dynamics.html](https://stefanoallesina.github.io/Theoretical_Community_Ecology/game-theory-and-replicator-dynamics.html)  
-35. Chapter 2: Organizational Routines (ORs) - Emerald Insight, accessed April 18, 2026, [https://www.emerald.com/books/edited-volume/11838/chapter/81806909/Organizational-Routines-ORs](https://www.emerald.com/books/edited-volume/11838/chapter/81806909/Organizational-Routines-ORs)  
-36. [PDF] CHAPTER 13 Population Games and Deterministic Evolutionary Dynamics | Semantic Scholar, accessed April 18, 2026, [https://www.semanticscholar.org/paper/CHAPTER-13-Population-Games-and-Deterministic-Sandholm/0877d84de9bcd4a665f48b954a7b389d037bb4b4](https://www.semanticscholar.org/paper/CHAPTER-13-Population-Games-and-Deterministic-Sandholm/0877d84de9bcd4a665f48b954a7b389d037bb4b4)  
-37. Learning Through Reinforcement and Replicator Dynamics ¤, accessed April 18, 2026, [http://www.dklevine.com/archive/refs4380.pdf](http://www.dklevine.com/archive/refs4380.pdf)  
-38. A Note on Best Response Dynamics - School of Economics Home Pages Server, accessed April 18, 2026, [https://homepages.econ.ed.ac.uk/~hopkinse/brd.pdf](https://homepages.econ.ed.ac.uk/~hopkinse/brd.pdf)  
-39. (PDF) Evolutionary game theory and multi-agent reinforcement learning - ResearchGate, accessed April 18, 2026, [https://www.researchgate.net/publication/220254307_Evolutionary_game_theory_and_multi-agent_reinforcement_learning](https://www.researchgate.net/publication/220254307_Evolutionary_game_theory_and_multi-agent_reinforcement_learning)  
-40. Young, Individual Strategy and Social Structure - Cosma Shalizi, accessed April 18, 2026, [https://bactra.org/reviews/young-strategy-and-structure/](https://bactra.org/reviews/young-strategy-and-structure/)  
-41. Reinforcement Learning in Repeated Interaction Games - BU Personal Websites, accessed April 18, 2026, [https://people.bu.edu/dilipm/publications/BendorMookherjeeRay2001%20ATE.pdf](https://people.bu.edu/dilipm/publications/BendorMookherjeeRay2001%20ATE.pdf)  
-42. Aspiration dynamics of multi-player games in finite populations - PMC, accessed April 18, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC3973373/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3973373/)  
-43. Learning by trial and error - IDEAS/RePEc, accessed April 18, 2026, [https://ideas.repec.org/a/eee/gamebe/v65y2009i2p626-643.html](https://ideas.repec.org/a/eee/gamebe/v65y2009i2p626-643.html)  
-44. Aspiration-based Perturbed Learning Automata in Games with Noisy Utility Measurements. Part B - arXiv, accessed April 18, 2026, [https://arxiv.org/pdf/2511.18418](https://arxiv.org/pdf/2511.18418)  
-45. EVOLUTION, NORMS, AND THE SOCIAL CONTRACT Brian Skyrms* - Arizona State Law Journal, accessed April 18, 2026, [https://arizonastatelawjournal.org/wp-content/uploads/2017/03/Skyrms_final.pdf](https://arizonastatelawjournal.org/wp-content/uploads/2017/03/Skyrms_final.pdf)  
-46. Evolution of the Social Contract, accessed April 18, 2026, [https://faculty.washington.edu/conormw/Teaching/Files/Models/Summer_School/Recommended_Readings/Summer_School_Further_Readings/Skyrms-Evolution_of_the_Social_Contract.pdf](https://faculty.washington.edu/conormw/Teaching/Files/Models/Summer_School/Recommended_Readings/Summer_School_Further_Readings/Skyrms-Evolution_of_the_Social_Contract.pdf)  
-47. Evolution of the Social Contract - Brian Skyrms - Google Books, accessed April 18, 2026, [https://books.google.co.ls/books?id=BENfDAAAQBAJ&source=gbs_navlinks_s](https://books.google.co.ls/books?id=BENfDAAAQBAJ&source=gbs_navlinks_s)  
-48. [7] Skyrms (2010) Signals.pdf - Code Biology, accessed April 18, 2026, [https://www.codebiology.org/pdf/%5B7%5D%20Skyrms%20(2010)%20Signals.pdf](https://www.codebiology.org/pdf/%5B7%5D%20Skyrms%20(2010)%20Signals.pdf)  
-49. Strategy selection in structured populations - PMC - NIH, accessed April 18, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC2710410/](https://pmc.ncbi.nlm.nih.gov/articles/PMC2710410/)  
-50. Path Dependence, its critics, and the quest for 'historical economics', accessed April 18, 2026, [https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/pathdep.pdavid.pdf](https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/pathdep.pdavid.pdf)  
-51. The Evolution of Social Norms - Economics, accessed April 18, 2026, [http://www.econ2.jhu.edu/people/young/SocialNormsFinal.pdf](http://www.econ2.jhu.edu/people/young/SocialNormsFinal.pdf)  
-52. Individual Strategy and Social Structure: An Evolutionary Theory of Institutions - Young, Hobart Peyton: 9780691086873 - AbeBooks, accessed April 18, 2026, [https://www.abebooks.com/9780691086873/Individual-Strategy-Social-Structure-Evolutionary-0691086877/plp](https://www.abebooks.com/9780691086873/Individual-Strategy-Social-Structure-Evolutionary-0691086877/plp)  
-53. The Dynamics of Social Innovation H. Peyton Young Department of Economics, University of Oxford, Oxford OX1 3UQ, UK Abstract. So, accessed April 18, 2026, [https://warwick.ac.uk/fac/soc/economics/seminars/seminars/conferences/theoryworkshop/dynsocinnovation.pdf](https://warwick.ac.uk/fac/soc/economics/seminars/seminars/conferences/theoryworkshop/dynsocinnovation.pdf)  
-54. (PDF) Stochasticity and evolutionary stability - ResearchGate, accessed April 18, 2026, [https://www.researchgate.net/publication/6770532_Stochasticity_and_evolutionary_stability](https://www.researchgate.net/publication/6770532_Stochasticity_and_evolutionary_stability)  
-55. Stochastic payoff evaluation increases the temperature of selection - PMC - NIH, accessed April 18, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC1866307/](https://pmc.ncbi.nlm.nih.gov/articles/PMC1866307/)  
-56. AI4Games: A General Strategy Search Frame- work for Evolutionary Games, accessed April 18, 2026, [https://f004.backblazeb2.com/file/chinaxiv/english_pdfs/chinaxiv-202508.00255.pdf](https://f004.backblazeb2.com/file/chinaxiv/english_pdfs/chinaxiv-202508.00255.pdf)  
-57. Platform market: The evolution of research paradigms - ResearchGate, accessed April 18, 2026, [https://www.researchgate.net/publication/393379208_Platform_market_The_evolution_of_research_paradigms](https://www.researchgate.net/publication/393379208_Platform_market_The_evolution_of_research_paradigms)  
-58. The platform economy and futures of market societies: Salient tensions in ecosystem evolution - IDEAS/RePEc, accessed April 18, 2026, [https://ideas.repec.org/a/eee/jbrese/v189y2025ics0148296324005411.html](https://ideas.repec.org/a/eee/jbrese/v189y2025ics0148296324005411.html)  
-59. Can AgentExchange Cement Salesforce's Lead in the Agentic AI Platform Race? - The Futurum Group, accessed April 18, 2026, [https://futurumgroup.com/insights/can-agentexchange-cement-salesforces-lead-in-the-agentic-ai-platform-race/](https://futurumgroup.com/insights/can-agentexchange-cement-salesforces-lead-in-the-agentic-ai-platform-race/)  
-60. Game Theory 7 - Mechanism Design and Institutional Engineering — Designing Rules So Incentives Produce Desired Outcomes  
-61. The Role of Population Games and Evolutionary Dynamics in Distributed Control Systems, accessed April 18, 2026, [http://www.iri.upc.edu/files/scidoc/1783-The-Role-of-Population-Games-and-Evolutionary-Dynamics-in-Distributed-Control-Systems.pdf](http://www.iri.upc.edu/files/scidoc/1783-The-Role-of-Population-Games-and-Evolutionary-Dynamics-in-Distributed-Control-Systems.pdf)  
-62. The Nature And Dynamics Of Organizational Capabilities | Request PDF - ResearchGate, accessed April 18, 2026, [https://www.researchgate.net/publication/200465508_The_Nature_And_Dynamics_Of_Organizational_Capabilities](https://www.researchgate.net/publication/200465508_The_Nature_And_Dynamics_Of_Organizational_Capabilities)  
-63. Materiality and Routine Dynamics (Chapter 7) - Cambridge University Press & Assessment, accessed April 18, 2026, [https://www.cambridge.org/core/books/cambridge-handbook-of-routine-dynamics/materiality-and-routine-dynamics/DE9B48AD7F92C510F83DAB04703AFA77](https://www.cambridge.org/core/books/cambridge-handbook-of-routine-dynamics/materiality-and-routine-dynamics/DE9B48AD7F92C510F83DAB04703AFA77)  
-64. Demystifying emergence of organizational routines - Emerald Insight, accessed April 18, 2026, [https://www.emerald.com/jocm/article/30/4/525/250079/Demystifying-emergence-of-organizational-routines](https://www.emerald.com/jocm/article/30/4/525/250079/Demystifying-emergence-of-organizational-routines)  
-65. Organizational Evolution, Learning, and Selection: A Genetic-Algorithm-Based Model, accessed April 18, 2026, [https://journals.aom.org/doi/10.5465/257001](https://journals.aom.org/doi/10.5465/257001)  
-66. The Evolutionary Dynamics of the Artificial Intelligence Ecosystem - Semantic Scholar, accessed April 18, 2026, [https://pdfs.semanticscholar.org/6a49/a26aa12d00d5227c51805c6ed422e1d8788c.pdf](https://pdfs.semanticscholar.org/6a49/a26aa12d00d5227c51805c6ed422e1d8788c.pdf)  
-67. Evolutionary game theory and multi-agent reinforcement learning - Maximum Academic Press, accessed April 18, 2026, [https://maxapress.com/data/article/ker/preview/pdf/S026988890500041X.pdf](https://maxapress.com/data/article/ker/preview/pdf/S026988890500041X.pdf)  
-68. Game Theory and Multi-Agent Reinforcement Learning : From Nash Equilibria to Evolutionary Dynamics - arXiv, accessed April 18, 2026, [https://arxiv.org/html/2412.20523v1](https://arxiv.org/html/2412.20523v1)  
-69. Connect-4 AI: A Comprehensive Taxonomy and Critical Review of Methods and Metrics, accessed April 18, 2026, [https://www.preprints.org/manuscript/202601.2416](https://www.preprints.org/manuscript/202601.2416)  
-70. Game Theory 6 - Repeated Interaction, Reputation, and the Shadow of the Future — Cooperation, Punishment, and Relational Stability  
-71. Connect-4 AI: A Comprehensive Taxonomy and Critical Review of Methods and Metrics, accessed April 18, 2026, [https://www.mdpi.com/2073-8994/18/2/293](https://www.mdpi.com/2073-8994/18/2/293)  
-72. Evolution and population dynamics questions (practice) - Khan Academy, accessed April 18, 2026, [https://www.khanacademy.org/test-prep/mcat/biomolecules/evolution-population-dynmaics/e/evolution-and-population-dynamics-questions](https://www.khanacademy.org/test-prep/mcat/biomolecules/evolution-population-dynmaics/e/evolution-and-population-dynamics-questions)  
-73. Measuring Population Dynamics: Ne, Bottlenecks & Migration - CD Genomics, accessed April 18, 2026, [https://www.cd-genomics.com/pop-genomics/resources/measuring-population-dynamics.html](https://www.cd-genomics.com/pop-genomics/resources/measuring-population-dynamics.html)  
-74. Population Ecology Virtual Lab Answers - CLaME, accessed April 18, 2026, [https://clame.nyu.edu/index.jsp/E05E80/311895/PopulationEcologyVirtualLabAnswers.pdf](https://clame.nyu.edu/index.jsp/E05E80/311895/PopulationEcologyVirtualLabAnswers.pdf)  
-75. Evolution Games Theory: Population Games - CSE, CUHK, accessed April 18, 2026, [https://www.cse.cuhk.edu.hk/~cslui/CSC6480/population_games.pdf](https://www.cse.cuhk.edu.hk/~cslui/CSC6480/population_games.pdf)  
-76. Evolution of learned strategy choice in a frequency-dependent game - PMC - NIH, accessed April 18, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC3267151/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3267151/)  
-77. Game Theory 3 - Strategic Representation and Formalization — Modeling Strategic Reality with Matrices, Trees, Information Sets, and Type Spaces
+Report H opens **Volume III (Constraint and Specialization Layers)** by relaxing classical game theory's heaviest cognitive assumption: hyper-rational agents solving recursive belief hierarchies. In biological ecosystems, organizational routines, cultural conventions, and multi-agent reinforcement learning (MARL), strategic order emerges **without central design or deep deliberation**—driven by frequency-dependent fitness, selection, imitation, reinforcement, and random drift. Covering Maynard Smith and Price's **Evolutionarily Stable Strategy (ESS)**, verified **Hawk–Dove** math, **Replicator Dynamics** and the three **Rock–Paper–Scissors** regimes, cultural revision protocols, Skyrms's evolution of signaling, Young's **Stochastic Stability**, finite-population **Moran processes** and **Nowak's `1/3`-Law**, **Ohtsuki's `b/c > k` network reciprocity rule**, and Nelson–Winter organizational routines, Report H equips models with the `H-EVO` Population Dynamics Profile.
 
 ---
+
+## 2. Inherited Foundations
+
+- **From Reports A & B (`A-ONT`, `B-EPI`):** Payoff geometry, mixed strategies, Nash equilibrium, and the heavy epistemic/computational cost (PPAD-completeness) of solving equilibria by pure deduction.
+- **From Reports D–G (`D-SEQ`, `E-BRG`, `F-REP`, `G-MEC`):** Repeated reciprocity (TFT, WSLS), fairness norms, and engineered rules contrasted here with decentralized, spontaneous strategic order.
+
+Report H shifts the camera angle from **what one rational mind deduces** to **how a population of replicators flows over time**.
+
+---
+
+## 3. Frequency-Dependent Fitness and the Population Shift
+
+**R. A. Fisher (1930)** noticed that evolutionary fitness is often **frequency-dependent**: the reproductive payoff of producing male versus female offspring depends on the current sex ratio of the population, driving ratios toward `50/50` where neither sex enjoys a rarity advantage. **John Maynard Smith and George Price (1973)** generalized this insight into **Evolutionary Game Theory (EGT)**.
+
+| Dimension | Classical Non-Cooperative Theory | Evolutionary & Population Dynamics |
+|---|---|---|
+| **Primary Unit** | Deliberating rational player | Strategy carrier / **replicator** (gene, habit, routine, policy) |
+| **Optimization Engine** | Recursive anticipation (*"I think you think..."*) | Differential survival, reproduction, imitation, or reward update |
+| **Meaning of Payoff** | Cardinal utility | Growth rate / replication fitness `f_i(x)` |
+| **Stability Concept** | Nash Equilibrium (NE) | **ESS**, asymptotic stability, stochastic stability |
+| **Epistemic Burden** | Common knowledge & belief hierarchies | Minimal or zero—only local environmental feedback |
+
+---
+
+## 4. Evolutionarily Stable Strategies (ESS) and Verified Hawk–Dove Math
+
+Ordinary Nash equilibrium is necessary but **insufficient** for evolutionary persistence: if a rare mutant strategy `μ` ties the incumbent `σ` against incumbents, neutral drift can let `μ` expand and destroy the resident convention.
+
+### The Maynard Smith–Price Conditions (1973)
+A symmetric strategy `σ` is an **Evolutionarily Stable Strategy (ESS)** if for every alternative mutant strategy `μ ≠ σ`, one of two conditions holds:
+1. **Strict Nash Condition:** `π(σ, σ) > π(μ, σ)` — incumbents strictly outperform rare mutants against the resident crowd.
+2. **Secondary Invasion Resistance:** If `π(σ, σ) = π(μ, σ)`, then `π(σ, μ) > π(μ, μ)` — incumbents strictly outperform mutants when encountering mutants, capping mutant expansion.
+
+Equivalently, `σ` is an ESS iff it possesses a **uniform invasion barrier** `ε̄ > 0` such that any mutant population share `ε < ε̄` earns strictly lower fitness than `σ` (**Hofbauer & Sigmund 1998**).
+
+### Verified Anchor Case: Hawk–Dove (Ritualized Restraint Without Treaties)
+Two individuals contest a resource of value `V > 0` with injury cost `C > 0`. Hawks escalate until injured or the opponent retreats; Doves display and retreat if faced with a Hawk, sharing peacefully with another Dove:
+
+| Player 1 \ Player 2 | Hawk (`H`) | Dove (`D`) |
+|---|---|---|
+| **Hawk (`H`)** | `(V - C) / 2` | `V` |
+| **Dove (`D`)** | `0` | `V / 2` |
+
+- **Case 1 (`V ≥ C`):** `H` dominates `D` (`(V - C)/2 ≥ 0` and `V > V/2`); **All-Hawk** is the unique ESS.
+- **Case 2 (`0 < V < C`):** Neither pure state is an ESS (Hawks invade All-Dove since `V > V/2`; Doves invade All-Hawk since `0 > (V - C)/2`). Setting expected payoffs equal for Hawk fraction `p`:
+  ```text
+  E(H, p) = p · (V - C)/2 + (1 - p) · V   =   V - p(V + C)/2
+  E(D, p) = p · 0         + (1 - p) · V/2 =   V/2 - pV/2
+  E(H, p*) = E(D, p*)  ==>  V/2 = p* · C/2  ==>  p* = V / C
+  ```
+- **Numerical & Secondary-Condition Verification (`V = 4, C = 10`):** `p* = 4 / 10 = 0.4` (`40%` Hawk, `60%` Dove). Expected payoffs: `E(H) = 0.4(-3) + 0.6(4) = 1.2` and `E(D) = 0.4(0) + 0.6(2) = 1.2`. For any mutant mixture `q ≠ p*`, `E(p*, q) - E(q, q) = (C / 2) · (p* - q)² = 5(0.4 - q)² > 0`, confirming `p* = V / C` is the **unique ESS**.
+
+---
+
+## 5. Replicator Dynamics and the Three Rock–Paper–Scissors Regimes
+
+**Taylor and Jonker (1978)** supplied the continuous-time dynamic showing *how* populations move across the strategy simplex `Δ`. With population share `x_i` for strategy `i`, expected fitness `f_i(x)`, and mean population fitness `f̄(x) = Σ_j x_j · f_j(x)`:
+
+```text
+dx_i / dt = x_i · [f_i(x) - f̄(x)]
+```
+
+### The Folk Theorem of Evolutionary Game Theory (Weibull 1995; Hofbauer & Sigmund 1998)
+1. **Boundary Invariance:** Strategies absent from the population (`x_i = 0`) cannot appear without mutation or experimentation.
+2. **NE ↔ Rest Points:** Every Nash equilibrium is a steady state of the replicator dynamic; every *interior* steady state, every *Lyapunov-stable* steady state, and every limit of an interior convergent trajectory is a Nash equilibrium.
+3. **ESS ⇒ Asymptotic Stability (Converse Fails):** Every ESS is an asymptotically stable attractor under replicator dynamics—but in games with `≥ 3` strategies, an asymptotically stable rest point need not be an ESS!
+
+### Rock–Paper–Scissors: Cycles Are Real Equilibrium Phenomena
+Cyclic dominance reveals that evolutionary dynamics need not converge to a static rest point. For symmetric RPS with tie `= 0`, win `= w > 0`, and loss `= -l < 0`, the unique interior NE is `(1/3, 1/3, 1/3)`, yet its dynamic behavior splits into **three sharp regimes**:
+- **Standard Zero-Sum RPS (`w = l = 1`):** `(1/3, 1/3, 1/3)` is **Lyapunov (neutrally) stable**—trajectories orbit forever in closed periodic cycles preserving `x_1 · x_2 · x_3 = const` (never converging, never exploding).
+- **Good RPS (`w > l`, e.g., `w = 2, l = 1`):** Trajectories spiral **inward**—`(1/3, 1/3, 1/3)` is asymptotically stable (an ESS).
+- **Bad RPS (`w < l`, e.g., `w = 1, l = 2`):** Trajectories spiral **outward** toward a boundary **heteroclinic cycle**—the population whipsaws endlessly near pure Rock, Paper, and Scissors extremes, never settling at Nash equilibrium.
+
+---
+
+## 6. Cultural Revision Protocols and Learning in the Dark
+
+In human institutions and algorithmic populations, replication operates through **revision protocols** rather than biological death (**Sandholm 2010**):
+
+| Revision Protocol | Local Update Rule | Cognitive Load | Key Dynamical Property |
+|---|---|---|---|
+| **Proportional Imitation** | Sample a peer; copy them with probability proportional to their payoff advantage | Low (observe one peer) | Large-population mean-field limit recovers the exact **Replicator Equation** (**Weibull 1995**) |
+| **Best-Response / Fictitious Play** | Switch to the best response against current or empirical population shares | Moderate (estimate distribution) | Rapid convergence in potential games; can overshoot or cycle (Shapley game) |
+| **Reinforcement Learning** | Increase action weights proportionally to realized personal reward | Low (own payoffs only) | Smooth adjustment; eliminates strictly dominated strategies (**Börgers & Sarin 1997**) |
+| **Interactive Trial-and-Error (Aspiration)** | Stay when payoff meets aspiration (`Content`); search randomly when disappointed (`Discontent`) | Minimal (zero knowledge of game or opponents) | **Completely uncoupled** learning converges to pure Nash equilibria in generic games (**Young 2009**) |
+
+---
+
+## 7. Spontaneous Signaling, Stochastic Stability, and Punctuated Equilibrium
+
+### Skyrms and the Evolution of Meaning (1996, 2010)
+In Lewis sender–receiver signaling games with costless *"cheap talk,"* classical equilibrium analysis admits useless **babbling equilibria** alongside arbitrary mirrored signaling codes. Under replicator dynamics, tiny initial asymmetries break symmetry: successful sender–receiver correlations amplify through positive feedback until a shared code locks in without any central dictionary. In Stag Hunt games with pre-play cheap talk, honest signals stabilize Stag cooperation *only* when players can rewire interaction partners faster than deceptive Hare-hunters can invade.
+
+### Stochastic Stability and Risk Dominance (Kandori, Mailath & Rob 1993; Young 1993, 1998)
+When persistent tiny mutations or errors (`ε > 0`) perturb a population, deterministic basins can be crossed. A convention is **stochastically stable** if the population spends almost `100%` of its long-run time there as `ε → 0`.
+- **Risk Dominance Wins:** In symmetric `2 × 2` coordination games (e.g., Stag Hunt), stochastic stability selects the **Risk-Dominant equilibrium** (the one with the wider basin of attraction, `x* < 1/2`) even when the rival equilibrium is strictly **Payoff-Dominant**!
+- **Punctuated Equilibrium:** Social norms stay frozen for long periods until shocks or local clusters push adopters past the critical tipping threshold, triggering abrupt transition to a new convention.
+
+---
+
+## 8. Finite Populations, Drift, and Network Reciprocity
+
+Deterministic differential equations assume infinite, well-mixed populations. Real groups are **finite** and **structured**.
+
+### Finite Moran Processes and Nowak's `1/3`-Law (Nowak et al. 2004)
+In a finite well-mixed population of size `N` evolving via a Moran birth–death process, random **drift** allows even inferior mutants to take over occasionally. Under neutral selection, a single mutant's fixation probability is `1 / N`.
+
+Now consider a `2 × 2` **coordination game** (`a > c`, `d > b`)—for instance, **Tit-for-Tat (`A`) vs. Always-Defect (`B`)** in a *repeated* Prisoner's Dilemma (note: *not* a one-shot PD, where Defect strictly dominates and no interior equilibrium exists!). Let `x* = (d - b) / (a - b - c + d)` be the unstable interior threshold above which `A` outperforms `B` (so `A`'s basin of attraction has width `1 - x*`).
+- **Nowak's `1/3`-Law (Large `N`, Weak Selection `w → 0`):** Selection favors a single `A` mutant invading and replacing an all-`B` population (`ρ_A > 1 / N`) **if and only if**:
+  ```text
+  x* < 1/3     <==>     a + 2b > c + 2d     <==>     A's basin of attraction (1 - x*) > 2/3
+  ```
+- Notice the sharp hierarchy of selection criteria in `2 × 2` coordination games:
+  - **Risk Dominance (`x* < 1/2`, `A`'s basin `> 1/2`):** Governs long-run stochastic stability under persistent mutations.
+  - **Nowak's `1/3`-Law (`x* < 1/3`, `A`'s basin `> 2/3`):** Required for weak selection to boost a *single* mutant's fixation probability above neutral drift `1/N`.
+
+### Network Reciprocity: The `b / c > k` Rule (Ohtsuki et al. 2006)
+In a well-mixed population, one-shot altruists (paying cost `c` to give benefit `b`) are wiped out by defectors. On a structured social network or lattice, cooperators survive in **assortative clusters** interacting mainly with neighbors. **Ohtsuki, Hauert, Lieberman, and Nowak (2006)** proved a crisp threshold for death–birth updating under weak selection on a degree-`k` regular graph: **natural selection favors cooperation over defection if and only if**:
+
+```text
+b / c > k    (benefit-to-cost ratio exceeds average number of neighbors)
+```
+
+Sparse, clustered neighborhoods sustain cooperation far more easily than dense anonymous crowds.
+
+---
+
+## 9. Organizational Routines and Multi-Agent Reinforcement Learning (MARL)
+
+- **Organizational Routines as Replicators (Nelson & Winter 1982):** Firms are not unitary calculators; they are bundles of habitual **routines**—standard operating procedures acting as organizational "genes." Routines stabilize internal truces and encode tacit skill, while market competition selects among firms carrying different routine bundles and drives trial-and-error search when performance falls below aspiration.
+- **MARL as Evolutionary Dynamics (Bloembergen et al. 2015):** Multi-agent reinforcement learners (Q-learning, policy gradient, fictitious self-play) update policies iteratively from local rewards without explicit belief hierarchies. Their learning dynamics map directly onto evolutionary dynamics—meaning MARL collectives can converge to Nash equilibria, fall into Bad-RPS cycles, lock into risk-dominant traps, or autonomously discover tacit collusion (Report F).
+
+---
+
+## 10. Failure Modes and Repair Table
+
+| Failure Mode | Mechanism | Analytical Distortion | Canon Repair Move |
+|---|---|---|---|
+| **One-Shot PD / `1/3`-Law Confusion** | Applying Nowak's `1/3`-Law to one-shot PD or reversing `x* < 1/3` as "basin `> 1/3`" | Claiming cooperation easily invades a well-mixed one-shot PD | Restrict `1/3`-Law to `2 × 2` coordination games (e.g., repeated TFT vs. AllD) and verify `x* < 1/3` (basin `> 2/3`) |
+| **Well-Mixed Assumption Bias** | Treating clustered networks as uniform random mixing | Under-predicting local enclaves, viral subcultures, or network reciprocity | Check degree `k` and clustering (`b / c > k`) before ruling out cooperative pockets |
+| **Static-Convergence Fallacy** | Assuming evolutionary systems always settle at a fixed point | Missing persistent cyclic dynamics in competitive or MARL ecosystems | Test for cyclic dominance (Good vs. Zero-Sum vs. Bad RPS) and boundary heteroclinic cycles |
+| **Infinite-Population Drift Blindness** | Applying deterministic ODEs to small teams, boards, or niche markets (`N` small) | Ignoring random fixation of suboptimal strategies by finite drift | Evaluate effective population size `N_e` and Moran fixation probabilities |
+| **Payoff-Dominance Optimism** | Expecting populations to evolve toward the highest-welfare equilibrium | Missing lock-in to inferior **risk-dominant** conventions | Check risk dominance (`x* < 1/2`), switching thresholds, and punctuated transition barriers |
+| **Mutation-Free Boundary Blindness** | Forgetting replicator dynamics cannot invent absent strategies (`x_i = 0`) | Assuming better strategies appear automatically | Audit sources of experimentation, entry, R&D search, or institutional innovation |
+
+---
+
+## 11. Operational Doctrine for Strategic Analysis
+
+1. **Switch to Population Dynamics When Cognition Is Shallow or Scale Is Large:** Use EGT instead of high-order belief refinements whenever behavior propagates by imitation, habit, market selection, or algorithmic gradient updates.
+2. **Diagnose the Revision Protocol Explicitly:** Ask *how* agents switch—peer imitation (replicator), local best response, personal reinforcement, or aspiration search—because protocol choice alters both speed and stability.
+3. **Check Risk Dominance vs. Payoff Dominance:** If an efficient norm has a narrow basin of attraction, random errors and timid imitators will drag the population back to the safer risk-dominant convention unless coordinated intervention pushes adoption across the tipping point.
+4. **Separate Well-Mixed vs. Structured Interaction:** Verify whether cooperators or innovators can cluster locally (`b / c > k`) or are constantly exposed to global predation.
+5. **Distinguish Finite Drift from Selection:** In small cohorts, luck and timing can fixate mediocre practices; do not mistake every surviving organizational routine for an optimal ESS.
+
+---
+
+## 12. Assistant Imitation Patterns
+
+### Pattern 1: Diagnosing Sticky Mediocre Norms via Risk Dominance
+- **Naive:** *"Our new collaborative workflow gives everyone a `20%` productivity gain over legacy email chains, so once a few teams adopt it, it will naturally spread across the entire company."*
+- **Canon-Disciplined:** *"Workflow adoption is a **Stag Hunt** coordination game, not a dominant-strategy upgrade: adopting the new tool alone while colleagues stay on email incurs a heavy coordination loss. Even though the new workflow is **payoff-dominant**, legacy email is **risk-dominant** with a wide basin of attraction. Under imitation dynamics and occasional errors (Young's stochastic stability), isolated early adopters will get dragged back to email. To cross the tipping threshold, seed an entire interdependent cluster (`network reciprocity`) or enforce a synchronized cutover date."*
+
+### Pattern 2: Reading Cyclic Competition Without Hunting for a Static Equilibrium
+- **Naive:** *"Because competitors keep rotating between low-price bundling, premium unbundling, and freemium tiers every 18 months, executives must be making irrational mistakes."*
+- **Canon-Disciplined:** *"That pattern matches **cyclic dominance (Rock–Paper–Scissors dynamics)**: unbundling beats bloated bundles, freemium beats unbundled subscriptions, and full-suite bundling beats freemium conversion. Under imitation and market selection, cyclic payoffs produce persistent **oscillations or outward heteroclinic cycles** around the mixed Nash point rather than a static equilibrium. Strategic advantage comes from anticipating the next phase transition—not searching for a permanently dominant pricing tier."*
+
+---
+
+## 13. RAG-Ready Artifacts
+
+### Population & Evolutionary Dynamics Profile (`H-EVO`)
+
+| Field | Allowed Values / Format | Operational Purpose |
+|---|---|---|
+| `replicator_unit` | `trait` \| `norm_convention` \| `org_routine` \| `marl_policy` | Identifies what actually copies and survives |
+| `population_scale` | `large_deterministic` \| `finite_stochastic_drift (N_e)` | Flags whether ODE replicator or Moran fixation governs |
+| `revision_protocol` | `imitation` \| `best_response` \| `reinforcement` \| `aspiration_trial_error` | Matches local behavioral updating to dynamical predictions |
+| `stability_regime` | `pure_ESS` \| `mixed_ESS (p*)` \| `cyclic_RPS` \| `risk_dominant_stochastic` | Prevents mistaking cycles or metastable norms for static ESS |
+| `assortment_topology` | `well_mixed` \| `clustered_network (b/c vs k)` | Checks whether local enclaves sustain cooperation or innovation |
+| `invasion_barrier` | Threshold `x*` (`1/2` risk dominance; `1/3` weak-selection Moran) | Quantifies tipping-point mass required for norm shift |
+
+### Evolutionary Population Checklist
+1. What is the **replicator** (routine, norm, algorithm), and does a source of **variation/experimentation** exist to introduce missing strategies?
+2. Is the population large enough for deterministic selection, or small enough for **finite drift**?
+3. What **revision protocol** (imitation, reinforcement, aspiration) drives switching?
+4. Is the system converging to an **ESS**, trapped in a **risk-dominant** inferior convention, or oscillating in a **cyclic dominance** loop?
+5. Does **network clustering** protect minority cooperators or innovators (`b / c > k`)?
+
+---
+
+## 14. Boundary Discipline & Canon Continuity
+
+| Concept | Report H Treatment | Deepened In |
+|---|---|---|
+| Network Graphs, Congestion, Cascades & Spectral Eigenvalues | Assortment & clustering preview (`b/c > k`) | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Diagnosing Locked-In Traps & Organizational Routine Inertia | Routine evolution baseline | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Multi-Level Selection Among Institutions & Governance Regimes | Strategy-level evolution | **Report L** (Institutional Evolution and Strategic Ecology) |
+
+---
+
+## 15. Source Conflict Map
+
+- **Adaptive Selection Optimism vs. Path-Dependent Lock-In:** Simple evolutionary metaphors assume *"survival of the fittest"* weeds out inefficiency; stochastic EGT and finite-population theory (Young 1998; Hofbauer & Sigmund 1998) prove selection routinely locks into **risk-dominant suboptimal conventions**, Bad-RPS cycles, or drift-fixated mediocre routines. **Canon Integration:** Never equate evolutionary survival with global optimality—treat ESS and stochastic stability as tests of *invasion resistance*, not social welfare.
+- **Imitation Replicator vs. Uncoupled Aspiration Learning:** Replicator models assume agents observe peers' strategies and payoffs; many real systems hide peers' internal payoffs entirely. **Canon Integration:** When peer payoffs are opaque, switch from imitation dynamics to **aspiration / trial-and-error learning** (Young 2009) or reinforcement dynamics.
+
+---
+
+## 16. Doctrine Capsule
+
+1. Strategic order does not require hyper-rational deliberation: frequency-dependent selection and imitation can solve games automatically.
+2. An **ESS** beats Nash equilibrium by resisting rare mutant invasions (`π(σ, σ) > π(μ, σ)`, or tie + `π(σ, μ) > π(μ, μ)`).
+3. In **Hawk–Dove** (`0 < V < C`), selection stabilizes a mixed equilibrium at `p* = V / C`—ritualized restraint without treaties.
+4. Every ESS is asymptotically stable under replicator dynamics, yet **cyclic dominance (RPS)** can orbit forever or spiral into boundary chaos.
+5. Under persistent small errors, **stochastic stability** selects **risk-dominant** conventions (`x* < 1/2`), even when payoff-dominant alternatives exist.
+6. In large finite well-mixed coordination games under weak selection, **Nowak's `1/3`-Law** requires `x* < 1/3` (mutant's basin `> 2/3`) to beat neutral drift `1/N`.
+7. **Network reciprocity** flips cooperation's fate when local clustering satisfies `b / c > k` (Ohtsuki et al. 2006).
+8. Organizational routines and MARL policies act as replicators—audit what the selection environment actually rewards, not what the mission statement proclaims.
+
+---
+
+## 17. What Report H Gives the Canon
+
+Report H adds the **Spontaneous-Order Engine** to the canon: explaining how norms, organizational routines, signaling codes, and algorithmic behaviors stabilize, cycle, or tip across populations without central design. Report I now opens the explicit geometry of **networks, externalities, congestion, cascades, and the Price of Anarchy**.
+
+---
+
+## Primary Anchor Bibliography
+
+- Fisher, R. A. (1930). *The Genetical Theory of Natural Selection*. Clarendon Press.
+- Maynard Smith, J., & Price, G. R. (1973). "The Logic of Animal Conflict." *Nature*, 246, 15–18.
+- Taylor, P. D., & Jonker, L. B. (1978). "Evolutionary Stable Strategies and Game Dynamics." *Mathematical Biosciences*, 40(1–2), 145–156.
+- Maynard Smith, J. (1982). *Evolution and the Theory of Games*. Cambridge University Press.
+- Nelson, R. R., & Winter, S. G. (1982). *An Evolutionary Theory of Economic Change*. Harvard University Press.
+- Kandori, M., Mailath, G. J., & Rob, R. (1993). "Learning, Mutation, and Long Run Equilibria in Games." *Econometrica*, 61(1), 29–56.
+- Young, H. P. (1993). "The Evolution of Conventions." *Econometrica*, 61(1), 57–84.
+- Weibull, J. W. (1995). *Evolutionary Game Theory*. MIT Press.
+- Skyrms, B. (1996). *Evolution of the Social Contract*. Cambridge University Press.
+- Börgers, T., & Sarin, R. (1997). "Learning Through Reinforcement and Replicator Dynamics." *Journal of Economic Theory*, 77(1), 1–14.
+- Hofbauer, J., & Sigmund, K. (1998). *Evolutionary Games and Population Dynamics*. Cambridge University Press.
+- Young, H. P. (1998). *Individual Strategy and Social Structure: An Evolutionary Theory of Institutions*. Princeton University Press.
+- Nowak, M. A., Sasaki, A., Taylor, C., & Fudenberg, D. (2004). "Emergence of Cooperation and Evolutionary Stability in Finite Populations." *Nature*, 428, 646–650.
+- Ohtsuki, H., Hauert, C., Lieberman, E., & Nowak, M. A. (2006). "A Simple Rule for the Evolution of Cooperation on Graphs and Social Networks." *Nature*, 441, 502–505.
+- Young, H. P. (2009). "Learning by Trial and Error." *Games and Economic Behavior*, 65(2), 626–643.
+- Sandholm, W. H. (2010). *Population Games and Evolutionary Dynamics*. MIT Press.
+- Skyrms, B. (2010). *Signals: Evolution, Learning, and Information*. Oxford University Press.
+- Bloembergen, D., Tuyls, K., Hennes, D., & Kaisers, M. (2015). "Evolutionary Dynamics of Multi-Agent Learning: A Survey." *Journal of Artificial Intelligence Research*, 53, 659–697.

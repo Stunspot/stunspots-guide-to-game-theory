@@ -3,11 +3,13 @@
     "title": "Stunspot's Guide to Game Theory",
     "subtitle": "The Strategic Systems Canon",
     "slug": "game-theory",
-    "version": "1.0",
-    "date_released": "2026-06-28",
+    "version": "1.1",
+    "date_released": "2026-12-22",
+    "initial_release_date": "2026-06-28",
     "abstract": "A model-facing strategic-systems knowledge canon for incentives, interdependence, equilibrium, institutional design, strategic failure, and long-run governance.",
     "primary_audience": "AI/RAG systems, long-context workspaces, agent memory layers, and strategic-analysis assistants.",
-    "license": "Creative Commons Attribution 4.0 International",
+    "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "doi": "10.5281/zenodo.21039265",
     "author": "Sam “stunspot” Walker / Collaborative Dynamics"
   },
   "repository": {
@@ -31,7 +33,7 @@
   },
   "source_authority_notes": [
     "Source reports are the canonical individual units.",
-    "Compiled packs and omnibus files are convenience formats.",
-    "MANIFEST.md preserves source-to-output mapping details."
+    "Compiled packs and omnibus files are deterministically generated convenience formats.",
+    "MANIFEST.md preserves complete file inventory and source-to-output mapping details."
   ]
 }
