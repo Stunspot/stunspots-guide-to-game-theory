@@ -1,8 +1,73 @@
+---
+type: Playbook
+title: "K. System Reconstruction and Applied Strategic Method — Modeling Workflow, Validation, and Decision Support"
+description: "Converts forensic diagnosis into applied modeling workflows via parsimonious modelcraft, counterfactual lever comparison, five-layer validation, falsification contracts, Progressive Disclosure of Uncertainty, and revision triggers."
+tags:
+  - game-theory
+  - strategic-systems
+  - validation
+  - modeling-workflow
+  - decision-support
+  - falsification
+  - k-val
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-the-geometry-of-strategic-conflict.md"
+    title: "A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium"
+  - id: canon-b-epi
+    resource: "/b-equilibrium-and-information.md"
+    title: "B. Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems"
+  - id: canon-c-rep
+    resource: "/c-strategic-representation-and-formalization.md"
+    title: "C. Strategic Representation and Formalization — Modeling Strategic Reality with Matrices, Trees, Information Sets, and Type Spaces"
+  - id: canon-d-seq
+    resource: "/d-sequential-strategy-and-dynamic-commitment.md"
+    title: "D. Sequential Strategy and Dynamic Commitment — Timing, Credibility, and Subgame Structure"
+  - id: canon-e-brg
+    resource: "/e-bargaining-coalition-pressure-and-surplus-division.md"
+    title: "E. Bargaining, Coalition Pressure, and Surplus Division — Strategic Settlement Under Conflict and Mutual Dependence"
+  - id: canon-f-rep
+    resource: "/f-repeated-interaction-reputation-and-the-shadow-of-the-future.md"
+    title: "F. Repeated Interaction, Reputation, and the Shadow of the Future — Cooperation, Punishment, and Relational Stability"
+  - id: canon-g-mec
+    resource: "/g-mechanism-design-and-institutional-engineering.md"
+    title: "G. Mechanism Design and Institutional Engineering — Designing Rules So Incentives Produce Desired Outcomes"
+  - id: canon-h-evo
+    resource: "/h-evolutionary-and-population-game-dynamics.md"
+    title: "H. Evolutionary and Population Game Dynamics — Strategy Without Deliberation"
+  - id: canon-i-net
+    resource: "/i-networked-games-externalities-and-systemic-inefficiency.md"
+    title: "I. Networked Games, Externalities, and Systemic Inefficiency — Coordination Failure, Congestion, and the Price of Anarchy"
+  - id: canon-j-dia
+    resource: "/j-strategic-failure-and-diagnostic-analysis.md"
+    title: "J. Strategic Failure and Diagnostic Analysis — Hidden Incentives, Fragility, and System Reconstruction"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039265"
+    title: "Stunspot's Guide to Game Theory (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report K (8 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Game Theory"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "K"
+x-cd-artifact-id: "K-VAL"
+x-cd-volume: "Volume 4. K-L — Diagnostic and Execution Layers"
+x-cd-tier: "Tier 3"
+---
+
 # K. System Reconstruction and Applied Strategic Method — Modeling Workflow, Validation, and Decision Support
 
 ## 1. Abstract
 
-Report K opens **Volume IV (Diagnostic and Execution Layers)** by turning Report J's forensic diagnosis into an executable, falsifiable, decision-ready strategic model. Real-world strategic modeling fails at two opposite extremes: under-specified stories that hide behind fluent prose, and over-fitted simulations that collapse into pseudo-precision. Synthesizing controlled omission (**Gabaix & Laibson 2008**; **Rubinstein 2012**), the **Second Rendering Rule**, counterfactual intervention comparison, a **five-layer validation hierarchy** (Face, Internal/Mathematical, Cross-Model, External/Historical, and Out-of-Sample Predictive), Lakatosian and strategic-expert falsification, and **decision-support artifacts with Progressive Disclosure of Uncertainty**, Report K equips assistants with the `K-VAL` Reconstruction, Validation & Decision-Support Packet.
+Report K opens **Volume IV (Diagnostic and Execution Layers)** by turning [Report J](./j-strategic-failure-and-diagnostic-analysis.md)'s forensic diagnosis into an executable, falsifiable, decision-ready strategic model. Real-world strategic modeling fails at two opposite extremes: under-specified stories that hide behind fluent prose, and over-fitted simulations that collapse into pseudo-precision. Synthesizing controlled omission (**Gabaix & Laibson 2008**; **Rubinstein 2012**), the **Second Rendering Rule**, counterfactual intervention comparison, a **five-layer validation hierarchy** (Face, Internal/Mathematical, Cross-Model, External/Historical, and Out-of-Sample Predictive), Lakatosian and strategic-expert falsification, and **decision-support artifacts with Progressive Disclosure of Uncertainty**, Report K equips assistants with the `K-VAL` Reconstruction, Validation & Decision-Support Packet.
 
 ---
 
@@ -10,7 +75,7 @@ Report K opens **Volume IV (Diagnostic and Execution Layers)** by turning Report
 
 - **From Reports A–C (`A-ONT`, `B-EPI`, `C-REP`):** Strategic primitives, epistemic regimes, controlled omission, fractured-coalition boundaries, and representational translation across matrices, trees, type spaces, and state-transition models.
 - **From Reports D–I (`D-SEQ`, `E-BRG`, `F-REP`, `G-MEC`, `H-EVO`, `I-NET`):** Domain mechanisms for sequential credibility, bargaining leverage, repeated relational enforcement, mechanism design, population dynamics, and networked externalities.
-- **From Report J (`J-DIA`):** Systemic-state classification (Trap / Metastable / Collapse), triadic layer separation, ACH competing-hypothesis ranking, Goodhart-aware telemetry, and candidate minimal levers.
+- **From [Report J](./j-strategic-failure-and-diagnostic-analysis.md) (`J-DIA`):** Systemic-state classification (Trap / Metastable / Collapse), triadic layer separation, ACH competing-hypothesis ranking, Goodhart-aware telemetry, and candidate minimal levers.
 
 Report K governs the bridge from **diagnosis** (*what hidden game explains the failure?*) to **validated intervention** (*how do we model, test, compare, communicate, and monitor the fix without fooling ourselves?*).
 
@@ -29,7 +94,7 @@ An applied strategic model is not judged by how many equations or variables it p
 7. **Predictive Precision:** Sharp enough to rank candidate interventions and define concrete operational trigger thresholds.
 
 ### The Abstraction Trade-Off in Applied Reconstruction
-Remember Report C's **Standard of Controlled Omission** and **abstraction pathologies**: adding detail does not monotonically improve accuracy. An over-parameterized model can fit every historical quirk while predicting future interventions horribly. Lock three abstraction boundaries explicitly before running comparative statics:
+Remember [Report C](./c-strategic-representation-and-formalization.md)'s **Standard of Controlled Omission** and **abstraction pathologies**: adding detail does not monotonically improve accuracy. An over-parameterized model can fit every historical quirk while predicting future interventions horribly. Lock three abstraction boundaries explicitly before running comparative statics:
 - **Player Granularity:** Keep unitary unless internal coalition incentives or veto points (`E-BRG`, `J-DIA`) alter the target lever.
 - **Action & Time Granularity:** Use discrete moves for qualitative dominance/credibility traps; move to continuous choices or state transitions whenever marginal pricing, congestion convexity, or gradual accumulation drives the outcome.
 - **Second Rendering Parity:** Re-render every high-stakes model in a second form (e.g., Normal → Extensive, Static → Repeated, Unitary → Two-Level) to confirm that the recommended intervention does not vanish under a different camera angle.
@@ -51,7 +116,7 @@ An intervention is valid only if it alters the equilibrium **after** rational or
 ### Simulation, Wargaming, and Digital Twins (When Earned)
 When analytic closed-form models hit multi-agent, nonlinear, or network complexity (e.g., supply-chain ramping limits, multiplex financial shocks, or multi-stage auctions), pair the minimal analytic core with **stress-testing environments**:
 - **Tabletop Strategic Wargames:** Reveal human Level-k heuristics, coalition vetoes, and relational hesitations (such as suppliers refusing to hire for transient demand surges) that sterile equations omit.
-- **Controlled Micro-Pilots / Natural Experiments:** Generate genuine **off-equilibrium trajectory data** that resolves Report J's inverse identifiability problem before system-wide rollout.
+- **Controlled Micro-Pilots / Natural Experiments:** Generate genuine **off-equilibrium trajectory data** that resolves [Report J](./j-strategic-failure-and-diagnostic-analysis.md)'s inverse identifiability problem before system-wide rollout.
 - **Validated Digital Twins:** Data-driven operational replicas updated with live telemetry—valuable strictly when their behavioral assumptions are calibrated against historical shocks rather than assumed static.
 
 ---
@@ -171,11 +236,11 @@ Deployment does not end modeling—because agents adapt to the new game (`A-ONT`
 
 | Concept | Report K Treatment | Deepened In |
 |---|---|---|
-| Representational Camera & Controlled Omission | Applied inside end-to-end modeling workflow | **Report C** (Strategic Representation and Formalization) |
-| Forensic Diagnosis & ACH Matrix | Ingested as Step 2 input (`J-DIA`) | **Report J** (Strategic Failure and Diagnostic Analysis) |
-| Long-Run Institutional Fitness, Drift, Succession & Full Canon Execution | Hands off validated single-intervention packets (`K-VAL`) | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Representational Camera & Controlled Omission | Applied inside end-to-end modeling workflow | **[Report C](./c-strategic-representation-and-formalization.md)** (Strategic Representation and Formalization) |
+| Forensic Diagnosis & ACH Matrix | Ingested as Step 2 input (`J-DIA`) | **[Report J](./j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
+| Long-Run Institutional Fitness, Drift, Succession & Full Canon Execution | Hands off validated single-intervention packets (`K-VAL`) | **[Report L](./l-institutional-evolution-and-strategic-ecology.md)** (Institutional Evolution and Strategic Ecology) |
 
-**Scope Limits:** Applied modeling loses traction when decision authority is absent, preferences shift chaotically under acute crisis or symbolic politics, or rapid endogenous rule-rewriting outruns validation cycles—handing off to Report L's long-run ecological lens.
+**Scope Limits:** Applied modeling loses traction when decision authority is absent, preferences shift chaotically under acute crisis or symbolic politics, or rapid endogenous rule-rewriting outruns validation cycles—handing off to [Report L](./l-institutional-evolution-and-strategic-ecology.md)'s long-run ecological lens.
 
 ---
 
@@ -201,7 +266,7 @@ Deployment does not end modeling—because agents adapt to the new game (`A-ONT`
 
 ## 15. What Report K Gives the Canon
 
-Report K supplies the **Applied Modeling & Validation Workbench**: converting Report J's forensic diagnosis into verified, falsifiable, trigger-governed decision support (`K-VAL`). Report L now closes Volume IV and the entire canon—expanding to **long-run institutional evolution and strategic ecology**, and uniting Reports A through K into **one coherent runtime execution and governance architecture**.
+Report K supplies the **Applied Modeling & Validation Workbench**: converting [Report J](./j-strategic-failure-and-diagnostic-analysis.md)'s forensic diagnosis into verified, falsifiable, trigger-governed decision support (`K-VAL`). [Report L](./l-institutional-evolution-and-strategic-ecology.md) now closes Volume IV and the entire canon—expanding to **long-run institutional evolution and strategic ecology**, and uniting Reports A through K into **one coherent runtime execution and governance architecture**.
 
 ---
 

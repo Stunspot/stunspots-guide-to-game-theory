@@ -1,3 +1,71 @@
+---
+type: Playbook
+title: "L. Institutional Evolution and Strategic Ecology — Long-Run Adaptation, Succession, and Civilizational Stability"
+description: "Unifies institutional ecology (institutions-as-equilibria, Ostrom principles, drift, layering, counterpositioning, 7-class Prognosis Lens) with the canon's three-tier runtime artifact registry (A-ONT through L-ECO) and selective routing matrix."
+tags:
+  - game-theory
+  - strategic-systems
+  - institutional-evolution
+  - strategic-ecology
+  - ostrom
+  - runtime-routing
+  - l-eco
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-the-geometry-of-strategic-conflict.md"
+    title: "A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium"
+  - id: canon-b-epi
+    resource: "/b-equilibrium-and-information.md"
+    title: "B. Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems"
+  - id: canon-c-rep
+    resource: "/c-strategic-representation-and-formalization.md"
+    title: "C. Strategic Representation and Formalization — Modeling Strategic Reality with Matrices, Trees, Information Sets, and Type Spaces"
+  - id: canon-d-seq
+    resource: "/d-sequential-strategy-and-dynamic-commitment.md"
+    title: "D. Sequential Strategy and Dynamic Commitment — Timing, Credibility, and Subgame Structure"
+  - id: canon-e-brg
+    resource: "/e-bargaining-coalition-pressure-and-surplus-division.md"
+    title: "E. Bargaining, Coalition Pressure, and Surplus Division — Strategic Settlement Under Conflict and Mutual Dependence"
+  - id: canon-f-rep
+    resource: "/f-repeated-interaction-reputation-and-the-shadow-of-the-future.md"
+    title: "F. Repeated Interaction, Reputation, and the Shadow of the Future — Cooperation, Punishment, and Relational Stability"
+  - id: canon-g-mec
+    resource: "/g-mechanism-design-and-institutional-engineering.md"
+    title: "G. Mechanism Design and Institutional Engineering — Designing Rules So Incentives Produce Desired Outcomes"
+  - id: canon-h-evo
+    resource: "/h-evolutionary-and-population-game-dynamics.md"
+    title: "H. Evolutionary and Population Game Dynamics — Strategy Without Deliberation"
+  - id: canon-i-net
+    resource: "/i-networked-games-externalities-and-systemic-inefficiency.md"
+    title: "I. Networked Games, Externalities, and Systemic Inefficiency — Coordination Failure, Congestion, and the Price of Anarchy"
+  - id: canon-j-dia
+    resource: "/j-strategic-failure-and-diagnostic-analysis.md"
+    title: "J. Strategic Failure and Diagnostic Analysis — Hidden Incentives, Fragility, and System Reconstruction"
+  - id: canon-k-val
+    resource: "/k-system-reconstruction-and-applied-strategic-method.md"
+    title: "K. System Reconstruction and Applied Strategic Method — Modeling Workflow, Validation, and Decision Support"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039265"
+    title: "Stunspot's Guide to Game Theory (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report L (14 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Game Theory"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "L"
+x-cd-artifact-id: "L-ECO"
+x-cd-volume: "Volume 4. K-L — Diagnostic and Execution Layers"
+x-cd-tier: "Tier 2-3"
+---
+
 # L. Institutional Evolution and Strategic Ecology — Long-Run Adaptation, Succession, and Civilizational Stability
 
 ## 1. Abstract
@@ -14,7 +82,7 @@ Across eleven preceding reports, the canon constructed a complete strategic tool
 - **Volume III (H–J):** Population dynamics (`H-EVO`), network externalities and cascades (`I-NET`), and inverse forensic diagnosis (`J-DIA`).
 - **Volume IV Opening (K):** Applied reconstruction, five-layer validation, and trigger-governed decision support (`K-VAL`).
 
-Without a long-run ecological lens, a brilliant intervention built in Report K can still be quietly eroded by **institutional drift, veto layering, incumbent capture, or technological substrate shifts**. And without a unified execution layer, an assistant loading this canon risks either **ignoring the machinery altogether** (collapsing back into generic motive-talk) or **dumping twelve reports of strategic bureaucracy onto a simple question**. Report L solves both problems at once.
+Without a long-run ecological lens, a brilliant intervention built in [Report K](./k-system-reconstruction-and-applied-strategic-method.md) can still be quietly eroded by **institutional drift, veto layering, incumbent capture, or technological substrate shifts**. And without a unified execution layer, an assistant loading this canon risks either **ignoring the machinery altogether** (collapsing back into generic motive-talk) or **dumping twelve reports of strategic bureaucracy onto a simple question**. Report L solves both problems at once.
 
 ---
 
@@ -70,7 +138,7 @@ Institutional survival is not synonymous with rigidity. Distinguish five respons
 ### Path Dependence, Lock-In, and Competitive Succession
 Suboptimal institutions routinely outlive superior blueprints through **increasing returns and path dependence** (**Arthur 1989**; **Pierson 2000**): installed-base switching costs, network externalities (`I-NET`), collective legitimacy narratives, and entrenched veto coalitions (`E-BRG`).
 
-When displacement finally occurs, challengers seldom beat incumbents head-on with identical economics. They win via **Counterpositioning** (**Helmer 2016**): adopting a superior institutional or business model that incumbents **rationally refuse to imitate** because copying it would cannibalize their existing high-margin revenues or fracture their Level-II coalition (as in Kodak's film-vs.-digital trap, Report J). Platform challengers commonly sequence succession through *selective piggybacking* on incumbent rails → *parallel bundling* → *selective coopetition* → *ecosystem displacement*.
+When displacement finally occurs, challengers seldom beat incumbents head-on with identical economics. They win via **Counterpositioning** (**Helmer 2016**): adopting a superior institutional or business model that incumbents **rationally refuse to imitate** because copying it would cannibalize their existing high-margin revenues or fracture their Level-II coalition (as in Kodak's film-vs.-digital trap, [Report J](./j-strategic-failure-and-diagnostic-analysis.md)). Platform challengers commonly sequence succession through *selective piggybacking* on incumbent rails → *parallel bundling* → *selective coopetition* → *ecosystem displacement*.
 
 ### Substrate Shifts, Legitimacy, and Quiet Hollowing
 - **Substrate Shifts (Human Bureaucracy → Algorithmic Governance):** Institutions can fail with zero internal scandal simply because the **informational substrate** underneath them changes. Software-defined platforms, real-time digital twins, and automated enforcement compress transaction costs and standardize execution—yet introduce **opacity, automated scale-error, Goodhart metric collapse, and blurred accountability** unless governance mechanisms evolve alongside the technical stack.
@@ -115,17 +183,17 @@ Report L binds all twelve reports of *Stunspot's Guide to Game Theory* into **on
 
 | Canon ID | Operational Artifact | Owning Report | Runtime Tier | Core Failure Mode Prevented |
 |---|---|---|---|---|
-| `A-ONT` | **Strategic Field & Payoff Frame** | Report A | Tier 1 (Always-On) | Atomistic error, motive-talk, ordinal/cardinal math errors, multiplicity blindness |
-| `B-EPI` | **Information & Belief Regime Tag** | Report B | Tier 1 (Always-On) | CKR→Nash confusion, private-signal coordination illusions, broken signals, unchecked off-path beliefs |
-| `C-REP` | **Representational Camera & Second-Rendering Audit** | Report C | Tier 1 (Always-On) | Collapsed timing, Unitary Actor Fallacy, Nature-overloading, silent imperfect recall |
-| `D-SEQ` | **Sequential Credibility & Commitment Audit** | Report D | Tier 2 (Domain Lens) | Incredible bluffs, blanket first-mover myths, present-bias naivete, over-binding rigidity |
-| `E-BRG` | **Bargaining Surplus & Leverage Profile** | Report E | Tier 2 (Domain Lens) | Inside/outside option conflation (OOP), Level-II ratification traps, empty-core neglect, holdout/hold-up swap |
-| `F-REP` | **Repeated-Interaction & Relational Stability Card** | Report F | Tier 2 (Domain Lens) | Endgame unraveling, noise echo spirals, Friedman/minmax confusion, renegotiation collapse |
-| `G-MEC` | **Mechanism Design Specification Sheet** | Report G | Tier 2 (Domain Lens) | Blind VCG prescription, impossibility violations, knife-edge BIC, Sybil & workflow blindness |
-| `H-EVO` | **Population & Evolutionary Dynamics Profile** | Report H | Tier 2 (Domain Lens) | One-shot PD `1/3`-Law errors, well-mixed blindness, missing RPS cycles & risk-dominant lock-in |
-| `I-NET` | **Network Externality & Cascade Diagnostic** | Report I | Tier 2 (Domain Lens) | Braess capacity traps, PoA/PoS conflation, single-layer fire-sale blindness, spectral blowups |
-| `J-DIA` | **Strategic Failure & Competing-Hypotheses Dossier** | Report J | Tier 3 (Forensic Gate) | Narrative substitution, identifiability overclaiming, symptom whack-a-mole, Goodhart blindness |
-| `K-VAL` | **Reconstruction, Validation & Decision-Support Packet** | Report K | Tier 3 (Decision Gate) | Unverified math, pseudo-precision, single-point forecast illusions, post-launch drift |
+| `A-ONT` | **Strategic Field & Payoff Frame** | [Report A](./a-the-geometry-of-strategic-conflict.md) | Tier 1 (Always-On) | Atomistic error, motive-talk, ordinal/cardinal math errors, multiplicity blindness |
+| `B-EPI` | **Information & Belief Regime Tag** | [Report B](./b-equilibrium-and-information.md) | Tier 1 (Always-On) | CKR→Nash confusion, private-signal coordination illusions, broken signals, unchecked off-path beliefs |
+| `C-REP` | **Representational Camera & Second-Rendering Audit** | [Report C](./c-strategic-representation-and-formalization.md) | Tier 1 (Always-On) | Collapsed timing, Unitary Actor Fallacy, Nature-overloading, silent imperfect recall |
+| `D-SEQ` | **Sequential Credibility & Commitment Audit** | [Report D](./d-sequential-strategy-and-dynamic-commitment.md) | Tier 2 (Domain Lens) | Incredible bluffs, blanket first-mover myths, present-bias naivete, over-binding rigidity |
+| `E-BRG` | **Bargaining Surplus & Leverage Profile** | [Report E](./e-bargaining-coalition-pressure-and-surplus-division.md) | Tier 2 (Domain Lens) | Inside/outside option conflation (OOP), Level-II ratification traps, empty-core neglect, holdout/hold-up swap |
+| `F-REP` | **Repeated-Interaction & Relational Stability Card** | [Report F](./f-repeated-interaction-reputation-and-the-shadow-of-the-future.md) | Tier 2 (Domain Lens) | Endgame unraveling, noise echo spirals, Friedman/minmax confusion, renegotiation collapse |
+| `G-MEC` | **Mechanism Design Specification Sheet** | [Report G](./g-mechanism-design-and-institutional-engineering.md) | Tier 2 (Domain Lens) | Blind VCG prescription, impossibility violations, knife-edge BIC, Sybil & workflow blindness |
+| `H-EVO` | **Population & Evolutionary Dynamics Profile** | [Report H](./h-evolutionary-and-population-game-dynamics.md) | Tier 2 (Domain Lens) | One-shot PD `1/3`-Law errors, well-mixed blindness, missing RPS cycles & risk-dominant lock-in |
+| `I-NET` | **Network Externality & Cascade Diagnostic** | [Report I](./i-networked-games-externalities-and-systemic-inefficiency.md) | Tier 2 (Domain Lens) | Braess capacity traps, PoA/PoS conflation, single-layer fire-sale blindness, spectral blowups |
+| `J-DIA` | **Strategic Failure & Competing-Hypotheses Dossier** | [Report J](./j-strategic-failure-and-diagnostic-analysis.md) | Tier 3 (Forensic Gate) | Narrative substitution, identifiability overclaiming, symptom whack-a-mole, Goodhart blindness |
+| `K-VAL` | **Reconstruction, Validation & Decision-Support Packet** | [Report K](./k-system-reconstruction-and-applied-strategic-method.md) | Tier 3 (Decision Gate) | Unverified math, pseudo-precision, single-point forecast illusions, post-launch drift |
 | `L-ECO` | **Institutional Fitness & Ecology Prognosis Card** | Report L | Tier 2–3 (Long-Run Lens) | Mistaking lock-in for health, ignoring drift/layering/counterpositioning, substrate blindness |
 
 **Anti-Bureaucracy Rule:** Never force an assistant to emit all twelve cards on a query. Hold Tier 1 backstage, activate **only the 1–3 Tier 2/3 lenses justified by live structural signals**, and write crisp, natural decision prose unless the user asks for full formal records.

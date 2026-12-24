@@ -1,3 +1,53 @@
+---
+type: Reference
+title: "I. Networked Games, Externalities, and Systemic Inefficiency — Coordination Failure, Congestion, and the Price of Anarchy"
+description: "Analyzes strategy across structured graphs via congestion potentials, Pigou and Braess paradoxes, Price of Anarchy vs. Price of Stability, Katz-Bonacich peer games, threshold cascades, and multiplex financial contagion."
+tags:
+  - game-theory
+  - strategic-systems
+  - network-games
+  - externalities
+  - price-of-anarchy
+  - contagion
+  - i-net
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-the-geometry-of-strategic-conflict.md"
+    title: "A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium"
+  - id: canon-c-rep
+    resource: "/c-strategic-representation-and-formalization.md"
+    title: "C. Strategic Representation and Formalization — Modeling Strategic Reality with Matrices, Trees, Information Sets, and Type Spaces"
+  - id: canon-f-rep
+    resource: "/f-repeated-interaction-reputation-and-the-shadow-of-the-future.md"
+    title: "F. Repeated Interaction, Reputation, and the Shadow of the Future — Cooperation, Punishment, and Relational Stability"
+  - id: canon-g-mec
+    resource: "/g-mechanism-design-and-institutional-engineering.md"
+    title: "G. Mechanism Design and Institutional Engineering — Designing Rules So Incentives Produce Desired Outcomes"
+  - id: canon-h-evo
+    resource: "/h-evolutionary-and-population-game-dynamics.md"
+    title: "H. Evolutionary and Population Game Dynamics — Strategy Without Deliberation"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039265"
+    title: "Stunspot's Guide to Game Theory (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report I (22 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Game Theory"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "I"
+x-cd-artifact-id: "I-NET"
+x-cd-volume: "Volume 3. H-J — Constraint and Specialization Layers"
+x-cd-tier: "Tier 2"
+---
+
 # I. Networked Games, Externalities, and Systemic Inefficiency — Coordination Failure, Congestion, and the Price of Anarchy
 
 ## 1. Abstract
@@ -10,7 +60,7 @@ In real economic, technical, and social systems, agents rarely interact in an an
 
 - **From Reports A & C (`A-ONT`, `C-REP`):** Best responses, Nash traps, and representation choice (why an undirected solvency graph misses directed liquidity runs or overlapping-portfolio fire sales).
 - **From Reports F & G (`F-REP`, `G-MEC`):** Repeated relational restraint, matching-market thickness/congestion, and Pigouvian/pricing levers.
-- **From Report H (`H-EVO`):** Structured-population assortment (`b / c > k`) and population tipping points.
+- **From [Report H](./h-evolutionary-and-population-game-dynamics.md) (`H-EVO`):** Structured-population assortment (`b / c > k`) and population tipping points.
 
 Report I asks: *How does the topology of interdependence—graph edges, congestion curves, hubs, and multiplex layers—turn locally rational choices into catastrophic systemic inefficiency or explosive cascades?*
 
@@ -117,7 +167,7 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 
 ## 7. Supply-Chain Bottlenecks and Algorithmic Network Governance
 
-- **Strategic Bottlenecks in Supply Chains:** Physical supply networks are coupled strategic games, not passive pipes. Upstream suppliers often refuse to expand capacity rapidly during transient demand surges because they anticipate future layoff and idle-capex losses (**shadow of the future** from Report F)—imposing a structural ramping speed limit that cash alone cannot dissolve without long-term take-or-pay commitments or shared risk buffers.
+- **Strategic Bottlenecks in Supply Chains:** Physical supply networks are coupled strategic games, not passive pipes. Upstream suppliers often refuse to expand capacity rapidly during transient demand surges because they anticipate future layoff and idle-capex losses (**shadow of the future** from [Report F](./f-repeated-interaction-reputation-and-the-shadow-of-the-future.md))—imposing a structural ramping speed limit that cash alone cannot dissolve without long-term take-or-pay commitments or shared risk buffers.
 - **Hub Amplification & Algorithmic Collectives:** In networked platforms populated by adaptive pricing or recommendation algorithms, central hubs act as synchronization focal points: changes to a single high-centrality agent's policy propagate across the entire graph. Governing multi-agent networks requires **external architectural controls** (audit ledgers, rate limits, congestion pricing, Sybil-resistant identity) rather than hoping local prompts prevent emergent collusion or cascades.
 
 ---
@@ -183,10 +233,10 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 
 | Concept | Report I Treatment | Deepened In |
 |---|---|---|
-| Evolutionary Clustering & Finite Moran Fixation | Cross-reference to `b/c > k` | **Report H** (Evolutionary and Population Game Dynamics) |
-| Inverse Inference of Hidden Graphs ("Dark Hubs") & Failure Forensics | Topology-as-amplifier foundation | **Report J** (Strategic Failure and Diagnostic Analysis) |
-| Digital-Twin Stress-Testing & Model Validation | Supply-chain & network simulation preview | **Report K** (System Reconstruction and Applied Strategic Method) |
-| Institutional Ecosystems, Platform Lock-In & Succession | Network-effects foundation | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Evolutionary Clustering & Finite Moran Fixation | Cross-reference to `b/c > k` | **[Report H](./h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Inverse Inference of Hidden Graphs ("Dark Hubs") & Failure Forensics | Topology-as-amplifier foundation | **[Report J](./j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
+| Digital-Twin Stress-Testing & Model Validation | Supply-chain & network simulation preview | **[Report K](./k-system-reconstruction-and-applied-strategic-method.md)** (System Reconstruction and Applied Strategic Method) |
+| Institutional Ecosystems, Platform Lock-In & Succession | Network-effects foundation | **[Report L](./l-institutional-evolution-and-strategic-ecology.md)** (Institutional Evolution and Strategic Ecology) |
 
 ---
 
@@ -212,7 +262,7 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 
 ## 15. What Report I Gives the Canon
 
-Report I provides the **Topological & Externality Engine**: quantifying exactly how graph structure, congestion convexity, peer spillovers, and multiplex contagion degrade or stabilize decentralized systems. Report J closes Volume III by turning the entire canon backward into **forensic failure diagnosis**.
+Report I provides the **Topological & Externality Engine**: quantifying exactly how graph structure, congestion convexity, peer spillovers, and multiplex contagion degrade or stabilize decentralized systems. [Report J](./j-strategic-failure-and-diagnostic-analysis.md) closes Volume III by turning the entire canon backward into **forensic failure diagnosis**.
 
 ---
 

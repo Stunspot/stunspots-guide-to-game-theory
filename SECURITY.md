@@ -1,6 +1,6 @@
 # Security Policy
 
-This repository contains Markdown knowledge materials for **Stunspot's Guide to Game Theory**, not executable software.
+This repository distributes Markdown knowledge materials (and a maintainer build/verification script, `scripts/build_and_verify.py`) for **Stunspot's Guide to Game Theory**, not hosted runtime software.
 
 ## Report Sensitive Issues
 
@@ -18,7 +18,7 @@ For ordinary typos, broken links, citation notes, or clarity improvements, use G
 
 In scope:
 
-- Repository files.
+- Repository files and maintainer build/verification script (`scripts/build_and_verify.py`).
 - Published Markdown corpus materials.
 - GitHub Pages navigation files.
 - Manifest, citation, and metadata files.

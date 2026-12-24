@@ -3,14 +3,32 @@
     "title": "Stunspot's Guide to Game Theory",
     "subtitle": "The Strategic Systems Canon",
     "slug": "game-theory",
-    "version": "1.1",
-    "date_released": "2026-12-22",
+    "version": "1.2",
+    "date_released": "2026-12-24",
     "initial_release_date": "2026-06-28",
     "abstract": "A model-facing strategic-systems knowledge canon for incentives, interdependence, equilibrium, institutional design, strategic failure, and long-run governance.",
-    "primary_audience": "AI/RAG systems, long-context workspaces, agent memory layers, and strategic-analysis assistants.",
+    "primary_audience": "AI/RAG systems, OKF v0.3 agents, long-context workspaces, agent memory layers, and strategic-analysis assistants.",
     "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "spdx_license": "CC-BY-4.0",
     "doi": "10.5281/zenodo.21039265",
     "author": "Sam “stunspot” Walker / Collaborative Dynamics"
+  },
+  "okf": {
+    "spec_version": "0.3",
+    "bundle_root": "knowledge-packs/by-report",
+    "index_file": "knowledge-packs/by-report/index.md",
+    "log_file": "knowledge-packs/by-report/log.md",
+    "concept_count": 12,
+    "concept_types": [
+      "Reference",
+      "Playbook"
+    ],
+    "reference_count": 9,
+    "playbook_count": 3,
+    "excluded_derived_paths": [
+      "knowledge-packs/compiled-packs",
+      "knowledge-packs/omnibus"
+    ]
   },
   "repository": {
     "full_name": "Stunspot/stunspots-guide-to-game-theory",
@@ -18,11 +36,13 @@
     "github_url": "https://github.com/Stunspot/stunspots-guide-to-game-theory",
     "pages_url": "https://stunspot.github.io/stunspots-guide-to-game-theory/",
     "citation_metadata": "CITATION.cff",
+    "build_and_verify_script": "scripts/build_and_verify.py",
     "directory_policy": {
       "docs": "Navigation and GitHub Pages guidance only.",
-      "knowledge-packs/by-report": "Canonical individual source reports.",
-      "knowledge-packs/compiled-packs": "Grouped upload packs for AI/RAG systems.",
-      "knowledge-packs/omnibus": "Whole-corpus bundle.",
+      "knowledge-packs/by-report": "Canonical individual source reports and OKF v0.3 knowledge bundle root (index.md, log.md, reports A-L).",
+      "knowledge-packs/compiled-packs": "Grouped upload packs deterministically compiled from source reports (YAML frontmatter stripped).",
+      "knowledge-packs/omnibus": "Whole-corpus bundle deterministically compiled from source reports (YAML frontmatter stripped).",
+      "scripts": "Deterministic pack compilation and parity/OKF verification tooling.",
       "docs/reports": "Not used."
     }
   },
@@ -32,8 +52,8 @@
     "omnibus_files": 1
   },
   "source_authority_notes": [
-    "Source reports are the canonical individual units.",
-    "Compiled packs and omnibus files are deterministically generated convenience formats.",
+    "Source reports in knowledge-packs/by-report/ are the canonical individual units and form a self-contained OKF v0.3 knowledge bundle.",
+    "Compiled packs and omnibus files are deterministically generated convenience formats via scripts/build_and_verify.py with YAML frontmatter stripped and relative report links rewritten cleanly.",
     "MANIFEST.md preserves complete file inventory and source-to-output mapping details."
   ]
 }

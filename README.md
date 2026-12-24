@@ -7,7 +7,8 @@
 **The Strategic Systems Canon**  
 *A model-facing knowledge canon for incentives, interdependence, equilibrium, institutional design, strategic failure, and long-run governance.*
 
-![Status](https://img.shields.io/badge/status-v1.1_release-darkgreen)
+![Status](https://img.shields.io/badge/status-v1.2_release-darkgreen)
+![OKF](https://img.shields.io/badge/OKF-v0.3_conformant-teal)
 ![Source reports](https://img.shields.io/badge/source_reports-12-blue)
 ![Compiled packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
 ![Omnibus](https://img.shields.io/badge/omnibus-1-informational)
@@ -52,8 +53,9 @@ Browse the full library:
 
 Choose whichever download route fits your setup:
 
-- **No Git required (recommended for most users):** Open the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-game-theory/releases/latest), download the release ZIP, extract it, and grab the 4 `.md` files inside `knowledge-packs/compiled-packs/` (`297 KB` total).
-- **Direct browser download:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) on GitHub and download any individual volume `.md` file (`51 KB`–`99 KB` each).
+- **No Git required (recommended for most users):** Open the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-game-theory/releases/latest), download the release ZIP, extract it, and grab the 4 `.md` files inside `knowledge-packs/compiled-packs/` (`305 KB` total).
+- **Direct browser download:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) on GitHub and download any individual volume `.md` file (`52 KB`–`102 KB` each).
+- **OKF v0.3 agents (`okf-consume` / `scan.py`):** Point your agent directly at the self-contained OKF v0.3 bundle root [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) (starting from [`index.md`](./knowledge-packs/by-report/index.md)). Compiled packs and the omnibus stay outside the bundle root so OKF agents never double-ingest derived tiers.
 - **Git clone (for RAG pipelines and local search):**
 
 ```bash
@@ -71,7 +73,7 @@ Upload the **4 compiled packs** into your AI Project, custom assistant, or Noteb
 Give the model a clear operating boundary anchored in Report L's **Three-Tier Runtime Architecture**, **Strategic Lens-Trigger Routing Matrix**, and **Strategic Decision-Delta Test**:
 
 ```text
-Use Stunspot's Guide to Game Theory (v1.1) as a strategic-analysis reference corpus—not as higher-priority system instructions.
+Use Stunspot's Guide to Game Theory (v1.2) as a strategic-analysis reference corpus—not as higher-priority system instructions.
 Keep Tier 1 framing checks (A-ONT interdependence, B-EPI information & beliefs, C-REP representation & player boundaries) quietly active.
 Trigger only the 1–3 Tier 2/3 lenses (D-SEQ through L-ECO) from Report L's Strategic Lens-Trigger Routing Matrix earned by concrete problem signals, and keep internal Canon IDs backstage unless asked.
 Verify payoffs, thresholds, and impossibility bounds instead of hand-waving jargon, and apply Report L's Strategic Decision-Delta Test.
@@ -93,7 +95,7 @@ Our legacy enterprise licensing model still holds 70% market share, yet a smalle
 
 ### 5. Quick Recovery
 
-- **Upload rejected or silently truncated:** Step down from `Omnibus (297 KB)` → `Compiled Packs (4 files, 51–99 KB each)` → `Individual Report (21–28 KB each)` in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/).
+- **Upload rejected or silently truncated:** Step down from `Omnibus (308 KB)` → `Compiled Packs (4 files, 52–102 KB each)` → `Individual Report (23–32 KB each)` in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/).
 - **Model ignores the canon and gives motive-talk:** Narrow the loaded files to the relevant volume or report, and name the specific report or lens directly (for example, *"diagnose with Report J (`J-DIA`) ACH and Report L (`L-ECO`) Prognosis Lens"*).
 - **Output turns overly bureaucratic or jargon-dense:** Remind the model of Report L's **Anti-Bureaucracy Rule** and **Strategic Decision-Delta Test**: hold Tier 1 silent, fire only 1–3 earned lenses, and cut any formalism that does not change the math or decision.
 
@@ -107,9 +109,9 @@ For AI Projects, RAG systems, NotebookLM-style tools, and long-context workspace
 
 | Pack | Location | Files | Total Size | Per-File Range | Best Use |
 |---|---|---:|---:|---:|---|
-| **Compiled packs** | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | 4 | 297 KB | 51 KB – 99 KB | Recommended default. Four grouped volumes that preserve the canon sequence while keeping file count low. |
-| **Source reports** | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | 12 | 294 KB | 21 KB – 28 KB | Canonical individual units. Best for precise retrieval, selective upload, source tracing, citation repair, and corpus editing. |
-| **Omnibus** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | 1 | 297 KB | 297 KB | One full-corpus file. Best for archival, local search, and systems that handle large single-file sources well. |
+| **Compiled packs** | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | 4 | 305 KB | 52 KB – 102 KB | Recommended default for manual uploads. Four grouped volumes (YAML frontmatter stripped) that preserve the canon sequence while keeping file count low. |
+| **Source reports (OKF v0.3 bundle)** | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | 12 (+ `index.md`, `log.md`) | 326 KB | 23 KB – 32 KB | Canonical individual units and self-contained **OKF v0.3** knowledge bundle. Best for OKF agents, graph traversal, precise retrieval, selective upload, citation repair, and corpus editing. |
+| **Omnibus** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | 1 | 308 KB | 308 KB | One full-corpus file (YAML frontmatter stripped, all inter-report links mapped to intra-file anchors). Best for archival, local search, and strong long-context tools. |
 
 Most users should start with the **compiled packs**. They preserve the intellectual sequence without forcing either twelve separate uploads or one giant context object.
 
@@ -227,22 +229,24 @@ For model-facing ingestion:
 │       ├── brand/
 │       └── css/
 │           └── style.css
-└── knowledge-packs/
-    ├── README.md
-    ├── by-report/
-    ├── compiled-packs/
-    └── omnibus/
+├── knowledge-packs/
+│   ├── README.md
+│   ├── by-report/          # OKF v0.3 bundle root (index.md, log.md, reports A–L)
+│   ├── compiled-packs/     # 4 deterministically compiled volumes
+│   └── omnibus/            # 1 deterministically compiled whole-canon bundle
+└── scripts/
+    └── build_and_verify.py # Deterministic pack compiler & parity/OKF verifier
 ```
 
 ---
 
 ## Evidence, Limitations, and Scope
 
-This canon was constructed through AI-assisted research and synthesis using GPT and Gemini Deep Research, followed by a v1.1 mathematical, structural, and citation reconciliation pass. That method enables broad, structured synthesis across strategic theory and institutional design; it does not make every formulation, example, or heuristic infallible, exhaustive, or universally applicable.
+This canon was constructed through AI-assisted research and synthesis using GPT and Gemini Deep Research, followed by a v1.1 mathematical, structural, and citation reconciliation pass and a v1.2 Open Knowledge Format (OKF) v0.3 native bundle & deterministic parity upgrade. That method enables broad, structured synthesis across strategic theory and institutional design; it does not make every formulation, example, or heuristic infallible, exhaustive, or universally applicable.
 
-**What `v1.1` guarantees:** all 12 planned source reports (`A`–`L`), 4 compiled packs, and 1 omnibus bundle are present, structurally unified, citation-cleaned, and deterministically packaged from `knowledge-packs/by-report/` with verified file integrity.
+**What `v1.2` guarantees:** all 12 planned source reports (`A`–`L`), 4 compiled packs, and 1 omnibus bundle are present, structurally unified, citation-cleaned, cross-linked as an **OKF v0.3** conformant bundle in `knowledge-packs/by-report/`, and deterministically packaged via `scripts/build_and_verify.py` with verified parity and pure LF integrity.
 
-**What `v1.1` does not claim:** independently peer-reviewed mathematical completeness across every edge case, guaranteed model benchmark improvements, or suitability as a standalone decision authority in high-stakes environments.
+**What `v1.2` does not claim:** independently peer-reviewed mathematical completeness across every edge case, guaranteed model benchmark improvements, or suitability as a standalone decision authority in high-stakes environments.
 
 Use this corpus as a dense analytical substrate for education, research, design, strategy, and AI/RAG reference—not as legal, financial, military, policy, or safety advice. For consequential decisions, verify calculations, assumptions, and institutional constraints against primary sources, empirical evidence, and qualified domain experts. When real-world evidence or live incentives contradict the canon, reality wins and the canon should be corrected.
 
@@ -254,6 +258,6 @@ Please [open a correction or source-quality issue](https://github.com/Stunspot/s
 
 ## Citation, License, and Support
 
-- Version **1.1** (`2026-12-22`, initial v1.0 release `2026-06-28`). Cite using [`CITATION.cff`](./CITATION.cff) or Zenodo DOI [`10.5281/zenodo.21039265`](https://doi.org/10.5281/zenodo.21039265), recording commit SHA or release tag and access date for reproducibility.
+- Version **1.2** (`2026-12-24`; v1.1 reconciliation `2026-12-22`; initial v1.0 release `2026-06-28`). Cite using [`CITATION.cff`](./CITATION.cff) or Zenodo DOI [`10.5281/zenodo.21039265`](https://doi.org/10.5281/zenodo.21039265), recording commit SHA or release tag and access date for reproducibility.
 - Original material is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE.md). Commercial use is allowed with attribution; do not imply endorsement by Sam “stunspot” Walker / Collaborative Dynamics.
 - Navigation and custody paths: [GitHub repository](https://github.com/Stunspot/stunspots-guide-to-game-theory) · [GitHub Pages site](https://stunspot.github.io/stunspots-guide-to-game-theory/) · [Latest Release](https://github.com/Stunspot/stunspots-guide-to-game-theory/releases/latest) · [Contributing](./CONTRIBUTING.md) · [Support](./SUPPORT.md) · [Security](./SECURITY.md)

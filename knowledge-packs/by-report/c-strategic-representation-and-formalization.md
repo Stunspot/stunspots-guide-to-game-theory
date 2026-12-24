@@ -1,3 +1,44 @@
+---
+type: Reference
+title: "C. Strategic Representation and Formalization — Modeling Strategic Reality with Matrices, Trees, Information Sets, and Type Spaces"
+description: "Establishes formalization craft under controlled omission across normal, extensive, Bayesian, and state-transition forms, perfect recall (Kuhn's Theorem), player boundaries, and the Second Rendering Rule."
+tags:
+  - game-theory
+  - strategic-systems
+  - formalization
+  - modeling
+  - representation
+  - perfect-recall
+  - c-rep
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-the-geometry-of-strategic-conflict.md"
+    title: "A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium"
+  - id: canon-b-epi
+    resource: "/b-equilibrium-and-information.md"
+    title: "B. Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039265"
+    title: "Stunspot's Guide to Game Theory (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report C (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Game Theory"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "C"
+x-cd-artifact-id: "C-REP"
+x-cd-volume: "Volume 1. A-C — Foundations of Strategic Reality"
+x-cd-tier: "Tier 1"
+---
+
 # C. Strategic Representation and Formalization — Modeling Strategic Reality with Matrices, Trees, Information Sets, and Type Spaces
 
 ## 1. Abstract
@@ -8,8 +49,8 @@ Formalization in strategic analysis is not a clerical notation wrapper added aft
 
 ## 2. Inherited Foundations
 
-- **From Report A (`A-ONT`):** Players, actions vs. complete contingent strategies, ordinal vs. cardinal vNM utility, best-response correspondences, dominance, and equilibrium registers.
-- **From Report B (`B-EPI`):** Information axes (perfect/imperfect, complete/incomplete, symmetric/asymmetric, public/private), information sets, belief hierarchies, Harsanyi type spaces, and equilibrium refinements.
+- **From [Report A](./a-the-geometry-of-strategic-conflict.md) (`A-ONT`):** Players, actions vs. complete contingent strategies, ordinal vs. cardinal vNM utility, best-response correspondences, dominance, and equilibrium registers.
+- **From [Report B](./b-equilibrium-and-information.md) (`B-EPI`):** Information axes (perfect/imperfect, complete/incomplete, symmetric/asymmetric, public/private), information sets, belief hierarchies, Harsanyi type spaces, and equilibrium refinements.
 
 Report C translates these primitives into **representational judgment**: encoding real strategic conflicts cleanly without erasing timing, agency, observability, or hidden types.
 
@@ -169,17 +210,17 @@ The single highest-leverage habit in modelcraft is the **Second Rendering Rule**
 
 | Concept | Report C Treatment | Deepened In |
 |---|---|---|
-| Subgame Perfection, Backward Induction & Commitment Devices | Extensive-form foundation | **Report D** (Sequential Strategy and Dynamic Commitment) |
-| Two-Level Coalitions & Bargaining Protocols | Fractured-actor preview | **Report E** (Bargaining, Coalition Pressure, and Surplus Division) |
-| Direct Mechanisms, Message Spaces & Rule Engineering | Institutions-as-rules distinction | **Report G** (Mechanism Design and Institutional Engineering) |
-| Network Graphs & Adjacency Matrices | Multi-agent topology preview | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
-| Full Five-Layer Validation & Applied Reconstruction | Second-Rendering discipline | **Report K** (System Reconstruction and Applied Strategic Method) |
+| Subgame Perfection, Backward Induction & Commitment Devices | Extensive-form foundation | **[Report D](./d-sequential-strategy-and-dynamic-commitment.md)** (Sequential Strategy and Dynamic Commitment) |
+| Two-Level Coalitions & Bargaining Protocols | Fractured-actor preview | **[Report E](./e-bargaining-coalition-pressure-and-surplus-division.md)** (Bargaining, Coalition Pressure, and Surplus Division) |
+| Direct Mechanisms, Message Spaces & Rule Engineering | Institutions-as-rules distinction | **[Report G](./g-mechanism-design-and-institutional-engineering.md)** (Mechanism Design and Institutional Engineering) |
+| Network Graphs & Adjacency Matrices | Multi-agent topology preview | **[Report I](./i-networked-games-externalities-and-systemic-inefficiency.md)** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Full Five-Layer Validation & Applied Reconstruction | Second-Rendering discipline | **[Report K](./k-system-reconstruction-and-applied-strategic-method.md)** (System Reconstruction and Applied Strategic Method) |
 
 ---
 
 ## 13. Source Conflict Map
 
-- **Fable / Conceptual Minimalism vs. High-Fidelity Simulation:** Ariel Rubinstein and David Kreps emphasize parsimonious formal fables that isolate one clean causal mechanism; computational and operations-research modelers push toward rich agent-based or digital-twin simulations. **Canon Integration:** Start with the minimal formal fable (Report C) to identify the causal core and equilibrium geometry, then scale up to multi-agent simulation or digital twins (Report K) only once the structural mechanisms are understood—never substitute black-box simulation complexity for analytical clarity.
+- **Fable / Conceptual Minimalism vs. High-Fidelity Simulation:** Ariel Rubinstein and David Kreps emphasize parsimonious formal fables that isolate one clean causal mechanism; computational and operations-research modelers push toward rich agent-based or digital-twin simulations. **Canon Integration:** Start with the minimal formal fable (Report C) to identify the causal core and equilibrium geometry, then scale up to multi-agent simulation or digital twins ([Report K](./k-system-reconstruction-and-applied-strategic-method.md)) only once the structural mechanisms are understood—never substitute black-box simulation complexity for analytical clarity.
 - **Discrete Toy Models vs. Continuous Game Formulations:** Discrete `2 × 2` games maximize pedagogical clarity but can obscure smooth reaction curves and continuous-time cooperation dynamics. **Canon Integration:** Use discrete forms to expose dominance and credibility traps, and move to continuous action/state spaces whenever marginal trade-offs (pricing, capacity, effort, congestion) carry the load.
 
 ---
@@ -199,7 +240,7 @@ The single highest-leverage habit in modelcraft is the **Second Rendering Rule**
 
 ## 15. What Report C Gives the Canon
 
-Report C closes **Volume I (Foundations of Strategic Reality)** by converting the ontology of Report A and the epistemic structures of Report B into disciplined **modelcraft**. With primitives, beliefs, and formalization locked in, Volume II (Reports D–G) moves into the major operating domains of time, bargaining, repetition, and institutional engineering.
+Report C closes **Volume I (Foundations of Strategic Reality)** by converting the ontology of [Report A](./a-the-geometry-of-strategic-conflict.md) and the epistemic structures of [Report B](./b-equilibrium-and-information.md) into disciplined **modelcraft**. With primitives, beliefs, and formalization locked in, Volume II (Reports D–G) moves into the major operating domains of time, bargaining, repetition, and institutional engineering.
 
 ---
 

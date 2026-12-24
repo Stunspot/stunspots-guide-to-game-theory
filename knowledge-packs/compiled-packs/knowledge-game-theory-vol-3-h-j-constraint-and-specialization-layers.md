@@ -143,7 +143,7 @@ Sparse, clustered neighborhoods sustain cooperation far more easily than dense a
 ## 9. Organizational Routines and Multi-Agent Reinforcement Learning (MARL)
 
 - **Organizational Routines as Replicators (Nelson & Winter 1982):** Firms are not unitary calculators; they are bundles of habitual **routines**—standard operating procedures acting as organizational "genes." Routines stabilize internal truces and encode tacit skill, while market competition selects among firms carrying different routine bundles and drives trial-and-error search when performance falls below aspiration.
-- **MARL as Evolutionary Dynamics (Bloembergen et al. 2015):** Multi-agent reinforcement learners (Q-learning, policy gradient, fictitious self-play) update policies iteratively from local rewards without explicit belief hierarchies. Their learning dynamics map directly onto evolutionary dynamics—meaning MARL collectives can converge to Nash equilibria, fall into Bad-RPS cycles, lock into risk-dominant traps, or autonomously discover tacit collusion (Report F).
+- **MARL as Evolutionary Dynamics (Bloembergen et al. 2015):** Multi-agent reinforcement learners (Q-learning, policy gradient, fictitious self-play) update policies iteratively from local rewards without explicit belief hierarchies. Their learning dynamics map directly onto evolutionary dynamics—meaning MARL collectives can converge to Nash equilibria, fall into Bad-RPS cycles, lock into risk-dominant traps, or autonomously discover tacit collusion ([Report F](../by-report/f-repeated-interaction-reputation-and-the-shadow-of-the-future.md)).
 
 ---
 
@@ -208,9 +208,9 @@ Sparse, clustered neighborhoods sustain cooperation far more easily than dense a
 
 | Concept | Report H Treatment | Deepened In |
 |---|---|---|
-| Network Graphs, Congestion, Cascades & Spectral Eigenvalues | Assortment & clustering preview (`b/c > k`) | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
-| Diagnosing Locked-In Traps & Organizational Routine Inertia | Routine evolution baseline | **Report J** (Strategic Failure and Diagnostic Analysis) |
-| Multi-Level Selection Among Institutions & Governance Regimes | Strategy-level evolution | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Network Graphs, Congestion, Cascades & Spectral Eigenvalues | Assortment & clustering preview (`b/c > k`) | **[Report I](#i-networked-games-externalities-and-systemic-inefficiency--coordination-failure-congestion-and-the-price-of-anarchy)** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Diagnosing Locked-In Traps & Organizational Routine Inertia | Routine evolution baseline | **[Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)** (Strategic Failure and Diagnostic Analysis) |
+| Multi-Level Selection Among Institutions & Governance Regimes | Strategy-level evolution | **[Report L](../by-report/l-institutional-evolution-and-strategic-ecology.md)** (Institutional Evolution and Strategic Ecology) |
 
 ---
 
@@ -236,7 +236,7 @@ Sparse, clustered neighborhoods sustain cooperation far more easily than dense a
 
 ## 17. What Report H Gives the Canon
 
-Report H adds the **Spontaneous-Order Engine** to the canon: explaining how norms, organizational routines, signaling codes, and algorithmic behaviors stabilize, cycle, or tip across populations without central design. Report I now opens the explicit geometry of **networks, externalities, congestion, cascades, and the Price of Anarchy**.
+Report H adds the **Spontaneous-Order Engine** to the canon: explaining how norms, organizational routines, signaling codes, and algorithmic behaviors stabilize, cycle, or tip across populations without central design. [Report I](#i-networked-games-externalities-and-systemic-inefficiency--coordination-failure-congestion-and-the-price-of-anarchy) now opens the explicit geometry of **networks, externalities, congestion, cascades, and the Price of Anarchy**.
 
 ---
 
@@ -275,7 +275,7 @@ In real economic, technical, and social systems, agents rarely interact in an an
 
 - **From Reports A & C (`A-ONT`, `C-REP`):** Best responses, Nash traps, and representation choice (why an undirected solvency graph misses directed liquidity runs or overlapping-portfolio fire sales).
 - **From Reports F & G (`F-REP`, `G-MEC`):** Repeated relational restraint, matching-market thickness/congestion, and Pigouvian/pricing levers.
-- **From Report H (`H-EVO`):** Structured-population assortment (`b / c > k`) and population tipping points.
+- **From [Report H](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation) (`H-EVO`):** Structured-population assortment (`b / c > k`) and population tipping points.
 
 Report I asks: *How does the topology of interdependence—graph edges, congestion curves, hubs, and multiplex layers—turn locally rational choices into catastrophic systemic inefficiency or explosive cascades?*
 
@@ -382,7 +382,7 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 
 ## 7. Supply-Chain Bottlenecks and Algorithmic Network Governance
 
-- **Strategic Bottlenecks in Supply Chains:** Physical supply networks are coupled strategic games, not passive pipes. Upstream suppliers often refuse to expand capacity rapidly during transient demand surges because they anticipate future layoff and idle-capex losses (**shadow of the future** from Report F)—imposing a structural ramping speed limit that cash alone cannot dissolve without long-term take-or-pay commitments or shared risk buffers.
+- **Strategic Bottlenecks in Supply Chains:** Physical supply networks are coupled strategic games, not passive pipes. Upstream suppliers often refuse to expand capacity rapidly during transient demand surges because they anticipate future layoff and idle-capex losses (**shadow of the future** from [Report F](../by-report/f-repeated-interaction-reputation-and-the-shadow-of-the-future.md))—imposing a structural ramping speed limit that cash alone cannot dissolve without long-term take-or-pay commitments or shared risk buffers.
 - **Hub Amplification & Algorithmic Collectives:** In networked platforms populated by adaptive pricing or recommendation algorithms, central hubs act as synchronization focal points: changes to a single high-centrality agent's policy propagate across the entire graph. Governing multi-agent networks requires **external architectural controls** (audit ledgers, rate limits, congestion pricing, Sybil-resistant identity) rather than hoping local prompts prevent emergent collusion or cascades.
 
 ---
@@ -448,10 +448,10 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 
 | Concept | Report I Treatment | Deepened In |
 |---|---|---|
-| Evolutionary Clustering & Finite Moran Fixation | Cross-reference to `b/c > k` | **Report H** (Evolutionary and Population Game Dynamics) |
-| Inverse Inference of Hidden Graphs ("Dark Hubs") & Failure Forensics | Topology-as-amplifier foundation | **Report J** (Strategic Failure and Diagnostic Analysis) |
-| Digital-Twin Stress-Testing & Model Validation | Supply-chain & network simulation preview | **Report K** (System Reconstruction and Applied Strategic Method) |
-| Institutional Ecosystems, Platform Lock-In & Succession | Network-effects foundation | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Evolutionary Clustering & Finite Moran Fixation | Cross-reference to `b/c > k` | **[Report H](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation)** (Evolutionary and Population Game Dynamics) |
+| Inverse Inference of Hidden Graphs ("Dark Hubs") & Failure Forensics | Topology-as-amplifier foundation | **[Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)** (Strategic Failure and Diagnostic Analysis) |
+| Digital-Twin Stress-Testing & Model Validation | Supply-chain & network simulation preview | **[Report K](../by-report/k-system-reconstruction-and-applied-strategic-method.md)** (System Reconstruction and Applied Strategic Method) |
+| Institutional Ecosystems, Platform Lock-In & Succession | Network-effects foundation | **[Report L](../by-report/l-institutional-evolution-and-strategic-ecology.md)** (Institutional Evolution and Strategic Ecology) |
 
 ---
 
@@ -477,7 +477,7 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 
 ## 15. What Report I Gives the Canon
 
-Report I provides the **Topological & Externality Engine**: quantifying exactly how graph structure, congestion convexity, peer spillovers, and multiplex contagion degrade or stabilize decentralized systems. Report J closes Volume III by turning the entire canon backward into **forensic failure diagnosis**.
+Report I provides the **Topological & Externality Engine**: quantifying exactly how graph structure, congestion convexity, peer spillovers, and multiplex contagion degrade or stabilize decentralized systems. [Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction) closes Volume III by turning the entire canon backward into **forensic failure diagnosis**.
 
 ---
 
@@ -683,7 +683,7 @@ When a visible model fails to explain observed wreckage, probe six recurring bli
 9. Check **Network Topology** for Braess traps, free-riding, hubs, or multiplex contagion.
 10. Build the **ACH Matrix**, eliminating hypotheses via disconfirming evidence and logging gaps.
 11. State **Identifiability Limits** and any discriminating observation needed.
-12. Propose the **Minimal Strategic Lever** for modeling and validation in Report K.
+12. Propose the **Minimal Strategic Lever** for modeling and validation in [Report K](../by-report/k-system-reconstruction-and-applied-strategic-method.md).
 
 ---
 
@@ -691,15 +691,15 @@ When a visible model fails to explain observed wreckage, probe six recurring bli
 
 | Concept | Report J Treatment | Deepened In |
 |---|---|---|
-| Formal Model Selection, Validation & Decision Support | Hands off diagnosed hidden game & minimal lever | **Report K** (System Reconstruction and Applied Strategic Method) |
-| Long-Run Institutional Drift, Hollowing & Succession | Static / episodic failure diagnosis | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Formal Model Selection, Validation & Decision Support | Hands off diagnosed hidden game & minimal lever | **[Report K](../by-report/k-system-reconstruction-and-applied-strategic-method.md)** (System Reconstruction and Applied Strategic Method) |
+| Long-Run Institutional Drift, Hollowing & Succession | Static / episodic failure diagnosis | **[Report L](../by-report/l-institutional-evolution-and-strategic-ecology.md)** (Institutional Evolution and Strategic Ecology) |
 
 ---
 
 ## 15. Source Conflict Map
 
 - **Rational-Reconstruction Lens vs. Cognitive/Organizational Error:** Inverse game theory starts from the methodological wager that persistent bad outcomes are best responses to hidden incentives; organizational psychologists counter that real failures often stem from genuine blunders, bounded cognition, or communication accidents. **Canon Integration:** Put *both* hidden-incentive hypotheses and operational/bounded-cognition hypotheses inside the same ACH matrix—let disconfirming evidence decide rather than assuming omniscience or incompetence by fiat.
-- **Equilibrium-Only Inversion vs. Trajectory-Based Inversion:** Static equilibrium inversion suffers severe non-identifiability; observing off-equilibrium adaptation after shocks or policy pilots sharpens preference recovery dramatically. **Canon Integration:** Whenever stakes justify it, pair passive diagnostic audits with small controlled pilots or historical shock comparisons (Report K).
+- **Equilibrium-Only Inversion vs. Trajectory-Based Inversion:** Static equilibrium inversion suffers severe non-identifiability; observing off-equilibrium adaptation after shocks or policy pilots sharpens preference recovery dramatically. **Canon Integration:** Whenever stakes justify it, pair passive diagnostic audits with small controlled pilots or historical shock comparisons ([Report K](../by-report/k-system-reconstruction-and-applied-strategic-method.md)).
 
 ---
 

@@ -17,9 +17,9 @@ Report D opens **Volume II (Major Operating Domains)** by introducing **time** a
 
 ## 2. Inherited Foundations
 
-- **From Report A (`A-ONT`):** Players, complete contingent strategies, cardinal utility, best responses, and static Nash equilibrium.
-- **From Report B (`B-EPI`):** Information sets, incomplete information, Perfect Bayesian Equilibrium (PBE), and Sequential Equilibrium.
-- **From Report C (`C-REP`):** Extensive-form game trees, perfect recall, and the Second Rendering Rule (why collapsing a tree into a matrix hides credibility).
+- **From [Report A](../by-report/a-the-geometry-of-strategic-conflict.md) (`A-ONT`):** Players, complete contingent strategies, cardinal utility, best responses, and static Nash equilibrium.
+- **From [Report B](../by-report/b-equilibrium-and-information.md) (`B-EPI`):** Information sets, incomplete information, Perfect Bayesian Equilibrium (PBE), and Sequential Equilibrium.
+- **From [Report C](../by-report/c-strategic-representation-and-formalization.md) (`C-REP`):** Extensive-form game trees, perfect recall, and the Second Rendering Rule (why collapsing a tree into a matrix hides credibility).
 
 Report D asks the central dynamic question: *How does moving along a timeline create power, expose bluffs, and allow players to bind future selves and rivals before future subgames arrive?*
 
@@ -38,7 +38,7 @@ In finite games of perfect information, SPE is found by **backward induction**�
 a*_i(h) ∈ argmax_{a ∈ A_i(h)} u_i(a, σ*_-i | h)
 ```
 
-Returning to Report A's Entry Deterrence payoffs (`Stay Out = (0, 5)`, `(Enter, Accommodate) = (2, 2)`, `(Enter, Fight) = (-1, -1)`):
+Returning to [Report A](../by-report/a-the-geometry-of-strategic-conflict.md)'s Entry Deterrence payoffs (`Stay Out = (0, 5)`, `(Enter, Accommodate) = (2, 2)`, `(Enter, Fight) = (-1, -1)`):
 - In the **post-entry subgame**, the Incumbent chooses between `Accommodate (2)` and `Fight (-1)`. Sequential rationality forces `Accommodate`.
 - Rolling `Accommodate → (2, 2)` back to the root, the Entrant compares `Enter (2)` vs. `Stay Out (0)` and chooses `Enter`.
 - **Unique SPE:** `(Enter, Accommodate)`. The static Nash equilibrium `(Stay Out, Fight)` collapses because `Fight` is non-credible once entry occurs.
@@ -123,7 +123,7 @@ Private willpower and cheap promises rarely survive severe temptation. Durable c
 - **Domestic Audience Costs (Fearon 1994):** Making a public ultimatum exposes a political leader to electoral or coalition punishment if they back down—raising the cost of retreat and making deterrence more credible than private backchannel warnings (subject to genuine debate over whether domestic audiences punish inconsistency or policy failure; see Section 13).
 - **Contract-Enforcement Institutions (CEIs):** Sequential exchange (deliver today, pay tomorrow) is a one-sided trust game where the second mover is tempted to renege. Courts, escrow agents, and collateral rewrite post-delivery payoffs so performance becomes the **unique subgame-perfect equilibrium**—converting a fragile trust dilemma into reliable market exchange (note: this creates a unique-SPE cooperation game, not a multi-equilibrium coordination game).
 - **Delegated Technocratic Rules:** Independent central banks, constitutional supermajorities, and automatic fiscal/escrow triggers tie the hands of future policymakers against short-term political time inconsistency (**Kydland & Prescott 1977**).
-- **Reputation as Dynamic Commitment:** In finite multi-stage games such as Selten's **Chain Store Paradox**, even a tiny probability `ε` that an incumbent is a committed tough type makes fighting early entrants sequentially rational to build posterior reputation `μ` (**Kreps & Wilson 1982**; **Milgrom & Roberts 1982**—parallel to **Kreps, Milgrom, Roberts & Wilson 1982** on finitely repeated Prisoner's Dilemma, deepened in Report F).
+- **Reputation as Dynamic Commitment:** In finite multi-stage games such as Selten's **Chain Store Paradox**, even a tiny probability `ε` that an incumbent is a committed tough type makes fighting early entrants sequentially rational to build posterior reputation `μ` (**Kreps & Wilson 1982**; **Milgrom & Roberts 1982**—parallel to **Kreps, Milgrom, Roberts & Wilson 1982** on finitely repeated Prisoner's Dilemma, deepened in [Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability)).
 
 ---
 
@@ -132,7 +132,7 @@ Private willpower and cheap promises rarely survive severe temptation. Durable c
 Backward induction is a sharp benchmark, not a universal law of human psychology:
 - **The Centipede Game & Limited Backward Induction:** Two players alternate choosing *Continue* (growing a pot) or *Take* (claiming the larger share and ending play). Pure backward induction predicts *Take* on move 1; in laboratories, human subjects continue for several rounds (**McKelvey & Palfrey 1992**). Even tiny uncertainty about whether an opponent has altruistic preferences or shallow lookahead makes continuing rational.
 - **Level-k and Cognitive Hierarchy Theory (Nagel 1995; Camerer, Ho & Chong 2004):** Real players vary in reasoning depth (`Level-0` instinctive/salient anchor; `Level-1` best-responds to `Level-0`; `Level-2` best-responds to a mixture of `L0` and `L1`). Empirical estimates across beauty-contest and strategic games typically center around mean depth `τ ≈ 1.5–2.5`, far below infinite induction.
-- **Computational Complexity Bounds:** Backward induction on an *explicitly enumerated* finite perfect-information tree runs in **linear time** in the size of the tree. Computational intractability arises when trees are **succinctly / implicitly defined** with exponential depth (generalized sequential board games are **PSPACE-hard/complete**) or involve imperfect information and chance, forcing real agents and algorithms to rely on heuristics, pruning, and learning dynamics (Report H).
+- **Computational Complexity Bounds:** Backward induction on an *explicitly enumerated* finite perfect-information tree runs in **linear time** in the size of the tree. Computational intractability arises when trees are **succinctly / implicitly defined** with exponential depth (generalized sequential board games are **PSPACE-hard/complete**) or involve imperfect information and chance, forcing real agents and algorithms to rely on heuristics, pruning, and learning dynamics ([Report H](../by-report/h-evolutionary-and-population-game-dynamics.md)).
 
 ---
 
@@ -197,11 +197,11 @@ Backward induction is a sharp benchmark, not a universal law of human psychology
 
 | Concept | Report D Treatment | Deepened In |
 |---|---|---|
-| Alternating-Offer Bargaining, Patience & Outside Options | Sequential timing foundation | **Report E** (Bargaining, Coalition Pressure, and Surplus Division) |
-| Indefinitely Repeated Games, Reputation Renewal & Penal Codes | Chain-store preview | **Report F** (Repeated Interaction, Reputation, and the Shadow of the Future) |
-| Designing Contractual Rules, Escrows & Screening Menus | CEI commitment foundation | **Report G** (Mechanism Design and Institutional Engineering) |
-| Evolutionary Sunk-Cost Persistence & Heuristic Learning | Behavioral boundary | **Report H** (Evolutionary and Population Game Dynamics) |
-| Diagnosing Commitment Traps & Endgame Collapse | Credibility diagnostics | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Alternating-Offer Bargaining, Patience & Outside Options | Sequential timing foundation | **[Report E](#e-bargaining-coalition-pressure-and-surplus-division--strategic-settlement-under-conflict-and-mutual-dependence)** (Bargaining, Coalition Pressure, and Surplus Division) |
+| Indefinitely Repeated Games, Reputation Renewal & Penal Codes | Chain-store preview | **[Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability)** (Repeated Interaction, Reputation, and the Shadow of the Future) |
+| Designing Contractual Rules, Escrows & Screening Menus | CEI commitment foundation | **[Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes)** (Mechanism Design and Institutional Engineering) |
+| Evolutionary Sunk-Cost Persistence & Heuristic Learning | Behavioral boundary | **[Report H](../by-report/h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Diagnosing Commitment Traps & Endgame Collapse | Credibility diagnostics | **[Report J](../by-report/j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
 
 ---
 
@@ -227,7 +227,7 @@ Backward induction is a sharp benchmark, not a universal law of human psychology
 
 ## 16. What Report D Gives the Canon
 
-Report D gives the canon **temporal sharpness**: the discipline to distinguish bluffs from commitments, first-mover leverage from second-mover reactivity, and willpower from externalized rules. Report E now applies this sequential machinery directly to **bargaining, coalitions, and surplus division**.
+Report D gives the canon **temporal sharpness**: the discipline to distinguish bluffs from commitments, first-mover leverage from second-mover reactivity, and willpower from externalized rules. [Report E](#e-bargaining-coalition-pressure-and-surplus-division--strategic-settlement-under-conflict-and-mutual-dependence) now applies this sequential machinery directly to **bargaining, coalitions, and surplus division**.
 
 ---
 
@@ -261,10 +261,10 @@ Bargaining occupies the exact intersection of cooperation and conflict: parties 
 
 ## 2. Inherited Foundations
 
-- **From Report A (`A-ONT`):** Cardinal vNM utility (positive affine invariance), Pareto frontier vs. Nash equilibrium, and strategic interdependence.
-- **From Report B (`B-EPI`):** Incomplete information about reservation values, signaling, and screening under asymmetric types.
-- **From Report C (`C-REP`):** Fractured coalitions vs. unitary actors and representation of institutional ratification rules.
-- **From Report D (`D-SEQ`):** Subgame Perfect Equilibrium (SPE), backward induction, first-mover commitment, and credible vs. non-credible threats.
+- **From [Report A](../by-report/a-the-geometry-of-strategic-conflict.md) (`A-ONT`):** Cardinal vNM utility (positive affine invariance), Pareto frontier vs. Nash equilibrium, and strategic interdependence.
+- **From [Report B](../by-report/b-equilibrium-and-information.md) (`B-EPI`):** Incomplete information about reservation values, signaling, and screening under asymmetric types.
+- **From [Report C](../by-report/c-strategic-representation-and-formalization.md) (`C-REP`):** Fractured coalitions vs. unitary actors and representation of institutional ratification rules.
+- **From [Report D](#d-sequential-strategy-and-dynamic-commitment--timing-credibility-and-subgame-structure) (`D-SEQ`):** Subgame Perfect Equilibrium (SPE), backward induction, first-mover commitment, and credible vs. non-credible threats.
 
 Report E governs how **the cost of no deal**, **relative patience**, **exit credibility**, and **coalition veto structure** jointly dictate the division of cooperative surplus.
 
@@ -434,10 +434,10 @@ Why do rational actors endure costly strikes, lawsuits, deadlocks, or wars when 
 
 | Concept | Report E Treatment | Deepened In |
 |---|---|---|
-| Indefinite Relational Contracts & Reputational Enforcement | Bargaining agreement stability preview | **Report F** (Repeated Interaction, Reputation, and the Shadow of the Future) |
-| Bilateral Trade Impossibility (Myerson–Satterthwaite) & Auctions | Incomplete-info bargaining boundary | **Report G** (Mechanism Design and Institutional Engineering) |
-| Evolutionary Emergence of `50/50` Fairness Focal Points | Behavioral bargaining note | **Report H** (Evolutionary and Population Game Dynamics) |
-| Diagnosing Hidden Veto Players & Ratification Traps | Two-Level Game foundation | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Indefinite Relational Contracts & Reputational Enforcement | Bargaining agreement stability preview | **[Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability)** (Repeated Interaction, Reputation, and the Shadow of the Future) |
+| Bilateral Trade Impossibility (Myerson–Satterthwaite) & Auctions | Incomplete-info bargaining boundary | **[Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes)** (Mechanism Design and Institutional Engineering) |
+| Evolutionary Emergence of `50/50` Fairness Focal Points | Behavioral bargaining note | **[Report H](../by-report/h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Diagnosing Hidden Veto Players & Ratification Traps | Two-Level Game foundation | **[Report J](../by-report/j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
 
 ---
 
@@ -462,7 +462,7 @@ Why do rational actors endure costly strikes, lawsuits, deadlocks, or wars when 
 
 ## 17. What Report E Gives the Canon
 
-Report E provides the **Architecture of Settlement**: exact formulas for patience and fallback leverage, coalitional blocking discipline (Core, Shapley, Two-Level win-sets), and a diagnostic taxonomy of bargaining failure. Report F now extends interaction across **indefinitely repeated play, monitoring regimes, reputation, and relational contracts**.
+Report E provides the **Architecture of Settlement**: exact formulas for patience and fallback leverage, coalitional blocking discipline (Core, Shapley, Two-Level win-sets), and a diagnostic taxonomy of bargaining failure. [Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability) now extends interaction across **indefinitely repeated play, monitoring regimes, reputation, and relational contracts**.
 
 ---
 
@@ -496,10 +496,10 @@ One-shot strategic conflicts trap rational players in mutual defection; repeated
 
 ## 2. Inherited Foundations
 
-- **From Report A (`A-ONT`):** One-shot Prisoner's Dilemma (`T > R > P > S`), dominant-strategy Nash traps, and cardinal utility.
-- **From Report B (`B-EPI`):** Public vs. private signals, incomplete-information types, and Bayesian belief updating.
-- **From Report D (`D-SEQ`):** Subgame Perfect Equilibrium (SPE), backward induction, and credible vs. non-credible punishment.
-- **From Report E (`E-BRG`):** Inside vs. outside options and surplus-sharing stability.
+- **From [Report A](../by-report/a-the-geometry-of-strategic-conflict.md) (`A-ONT`):** One-shot Prisoner's Dilemma (`T > R > P > S`), dominant-strategy Nash traps, and cardinal utility.
+- **From [Report B](../by-report/b-equilibrium-and-information.md) (`B-EPI`):** Public vs. private signals, incomplete-information types, and Bayesian belief updating.
+- **From [Report D](#d-sequential-strategy-and-dynamic-commitment--timing-credibility-and-subgame-structure) (`D-SEQ`):** Subgame Perfect Equilibrium (SPE), backward induction, and credible vs. non-credible punishment.
+- **From [Report E](#e-bargaining-coalition-pressure-and-surplus-division--strategic-settlement-under-conflict-and-mutual-dependence) (`E-BRG`):** Inside vs. outside options and surplus-sharing stability.
 
 Report F answers how cooperation, restraint, and unwritten relational norms self-enforce **without external courts**—and exactly why they unravel when horizons shorten, monitoring blurs, or noise sparks retaliation spirals.
 
@@ -518,7 +518,7 @@ The **discount factor `δ ∈ (0, 1)`** encodes two distinct forces simultaneous
 2. **Continuation Probability:** The probability `p_cont` that the relationship survives into the next period (combining both: `δ_eff = p_cont / (1 + r)`).
 
 ### Verified Cooperation Threshold in the Infinitely Repeated Prisoner's Dilemma
-Using Report A's canonical PD payoffs (`T = 5` Temptation, `R = 3` Reward, `P = 1` Punishment, `S = 0` Sucker) under **Grim Trigger** (cooperate until any defection occurs, then play `D` forever):
+Using [Report A](../by-report/a-the-geometry-of-strategic-conflict.md)'s canonical PD payoffs (`T = 5` Temptation, `R = 3` Reward, `P = 1` Punishment, `S = 0` Sucker) under **Grim Trigger** (cooperate until any defection occurs, then play `D` forever):
 - **Value of Perpetual Cooperation:** `V_C = R / (1 - δ)`.
 - **Value of One-Shot Deviation Followed by Permanent `(D, D)`:** `V_D = T + δ · P / (1 - δ)`.
 - **Self-Enforcement Condition (`V_C ≥ V_D`):**
@@ -664,10 +664,10 @@ Organizations run on **relational contracts**—informal, self-enforcing agreeme
 
 | Concept | Report F Treatment | Deepened In |
 |---|---|---|
-| Formal Mechanisms, Escrows & Braided Contracts | Relational vs. formal boundary | **Report G** (Mechanism Design and Institutional Engineering) |
-| Population-Level TFT/WSLS Evolution & Network Reciprocity | Bilateral repeated-strategy anchor | **Report H** (Evolutionary and Population Game Dynamics) |
-| Networked Algorithmic Collusion & Supply-Chain Shadows | Bilateral & oligopoly monitoring | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
-| Diagnosing Endgame Collapse & Post-Award Leakage | Pathologies of repeated play | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Formal Mechanisms, Escrows & Braided Contracts | Relational vs. formal boundary | **[Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes)** (Mechanism Design and Institutional Engineering) |
+| Population-Level TFT/WSLS Evolution & Network Reciprocity | Bilateral repeated-strategy anchor | **[Report H](../by-report/h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Networked Algorithmic Collusion & Supply-Chain Shadows | Bilateral & oligopoly monitoring | **[Report I](../by-report/i-networked-games-externalities-and-systemic-inefficiency.md)** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Diagnosing Endgame Collapse & Post-Award Leakage | Pathologies of repeated play | **[Report J](../by-report/j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
 
 ---
 
@@ -693,7 +693,7 @@ Organizations run on **relational contracts**—informal, self-enforcing agreeme
 
 ## 16. What Report F Gives the Canon
 
-Report F supplies the **Temporal Enforcement Engine**: exact patience thresholds, monitoring-regime architecture, reputation dynamics, and relational contract discipline. Report G now pivots from analyzing given repeated rules to **actively engineering institutions via Mechanism Design**.
+Report F supplies the **Temporal Enforcement Engine**: exact patience thresholds, monitoring-regime architecture, reputation dynamics, and relational contract discipline. [Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes) now pivots from analyzing given repeated rules to **actively engineering institutions via Mechanism Design**.
 
 ---
 
@@ -733,7 +733,7 @@ Report G closes **Volume II** by inverting game theory from passive analysis int
 ## 2. Inherited Foundations
 
 - **From Reports A & C (`A-ONT`, `C-REP`):** Strategic primitives, Nash traps, and elevating institutions out of payoff constants into explicit rules and players.
-- **From Report B (`B-EPI`):** Incomplete-information types, Bayesian Nash Equilibrium, single-crossing, signaling, and screening.
+- **From [Report B](../by-report/b-equilibrium-and-information.md) (`B-EPI`):** Incomplete-information types, Bayesian Nash Equilibrium, single-crossing, signaling, and screening.
 - **From Reports D–F (`D-SEQ`, `E-BRG`, `F-REP`):** Credible commitment, outside options (Individual Rationality), and repeated relational enforcement.
 
 Report G formalizes the canon's core engineering premise: **persistent institutional dysfunction is usually a mechanism-design bug, not a character defect**—stop exhorting agents to act against their best responses and redesign the rule-set instead.
@@ -924,10 +924,10 @@ Formal mechanisms live inside legal, administrative, and social reality. Five pr
 
 | Concept | Report G Treatment | Deepened In |
 |---|---|---|
-| Spontaneous Order Without a Central Designer | Top-down engineered contrast | **Report H** (Evolutionary and Population Game Dynamics) |
-| Congestion Pricing, Price of Anarchy & Network Externalities | Allocation & matching toolkit | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
-| Diagnosing Workflow Mismatch & Metric Corruption | Pre-flight failure audit | **Report J** (Strategic Failure and Diagnostic Analysis) |
-| Institutional Drift, Layering & Long-Run Ecological Fitness | Static mechanism architecture | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Spontaneous Order Without a Central Designer | Top-down engineered contrast | **[Report H](../by-report/h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Congestion Pricing, Price of Anarchy & Network Externalities | Allocation & matching toolkit | **[Report I](../by-report/i-networked-games-externalities-and-systemic-inefficiency.md)** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Diagnosing Workflow Mismatch & Metric Corruption | Pre-flight failure audit | **[Report J](../by-report/j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
+| Institutional Drift, Layering & Long-Run Ecological Fitness | Static mechanism architecture | **[Report L](../by-report/l-institutional-evolution-and-strategic-ecology.md)** (Institutional Evolution and Strategic Ecology) |
 
 ---
 
