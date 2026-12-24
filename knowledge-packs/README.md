@@ -2,15 +2,21 @@
 
 ## Recommended Default
 
-Use the compiled packs unless you have a specific reason not to.
+- **For AI Projects, NotebookLM, and general upload workflows:** Use the **compiled packs** (`4` files, `305 KB` total).
+- **For OKF v0.3 agents (`okf-consume` / `scan.py`) and fine-grained RAG:** Point directly to the **OKF v0.3 knowledge bundle root** at [`./by-report/`](./by-report/) (starting from [`./by-report/index.md`](./by-report/index.md)).
 
 ## Pack Types
 
-| Pack | Files | Best Use |
-|---|---:|---|
-| Source reports | 12 | Precise retrieval, selective upload, citation, editing. |
-| Compiled packs | 4 | Recommended default: grouped four-volume coverage with lower file count. |
-| Omnibus | 1 | One-file import, local archive, or strong long-context/RAG systems. |
+| Pack | Files | Total Size | Best Use |
+|---|---:|---:|---|
+| Source reports (OKF v0.3 bundle) | 12 (+ `index.md`, `log.md`) | 326 KB | OKF v0.3 agent traversal, precise retrieval, selective upload, citation, editing. |
+| Compiled packs | 4 | 305 KB | Recommended default upload format: grouped four-volume coverage with lower file count (YAML frontmatter stripped). |
+| Omnibus | 1 | 308 KB | One-file import, local archive, or strong long-context/RAG systems (YAML frontmatter stripped). |
+
+## OKF v0.3 Bundle Metadata
+
+- [OKF v0.3 Bundle Index (`index.md`)](./by-report/index.md) — bundle metadata (`okf_version: "0.3"`, `license: CC-BY-4.0`) and progressive-disclosure four-volume catalog.
+- [OKF Bundle Update Log (`log.md`)](./by-report/log.md) — newest-first chronological update log.
 
 ## Source Reports
 

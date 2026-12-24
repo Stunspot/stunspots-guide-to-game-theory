@@ -7,7 +7,7 @@ description: "Four-volume report sequence (A–L) and unified Strategic Canon Ar
 
 **The Strategic Systems Canon** maps game theory as a practical systems language: how agents act when their outcomes depend on one another, how those interactions stabilize or fail, and how rules can be engineered so private incentives produce more useful collective outcomes.
 
-This page explains the report sequence and artifact spine. It is not a separate report corpus. The canonical source files live in `knowledge-packs/by-report/`.
+This page explains the report sequence and artifact spine. It is not a separate report corpus. The canonical source files—packaged as an **OKF v0.3** knowledge bundle with [`index.md`](https://github.com/Stunspot/stunspots-guide-to-game-theory/blob/main/knowledge-packs/by-report/index.md) and [`log.md`](https://github.com/Stunspot/stunspots-guide-to-game-theory/blob/main/knowledge-packs/by-report/log.md)—live in `knowledge-packs/by-report/`.
 
 ---
 

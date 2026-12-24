@@ -1,3 +1,56 @@
+---
+type: Reference
+title: "H. Evolutionary and Population Game Dynamics — Strategy Without Deliberation"
+description: "Relaxes hyper-rationality into population dynamics via ESS, Hawk-Dove, replicator flow, Rock-Paper-Scissors dynamical regimes, stochastic stability, finite Moran drift (1/3-Law), network reciprocity, organizational routines, and MARL."
+tags:
+  - game-theory
+  - strategic-systems
+  - evolutionary-games
+  - replicator-dynamics
+  - ess
+  - population-dynamics
+  - h-evo
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-the-geometry-of-strategic-conflict.md"
+    title: "A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium"
+  - id: canon-b-epi
+    resource: "/b-equilibrium-and-information.md"
+    title: "B. Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems"
+  - id: canon-d-seq
+    resource: "/d-sequential-strategy-and-dynamic-commitment.md"
+    title: "D. Sequential Strategy and Dynamic Commitment — Timing, Credibility, and Subgame Structure"
+  - id: canon-e-brg
+    resource: "/e-bargaining-coalition-pressure-and-surplus-division.md"
+    title: "E. Bargaining, Coalition Pressure, and Surplus Division — Strategic Settlement Under Conflict and Mutual Dependence"
+  - id: canon-f-rep
+    resource: "/f-repeated-interaction-reputation-and-the-shadow-of-the-future.md"
+    title: "F. Repeated Interaction, Reputation, and the Shadow of the Future — Cooperation, Punishment, and Relational Stability"
+  - id: canon-g-mec
+    resource: "/g-mechanism-design-and-institutional-engineering.md"
+    title: "G. Mechanism Design and Institutional Engineering — Designing Rules So Incentives Produce Desired Outcomes"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039265"
+    title: "Stunspot's Guide to Game Theory (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report H (18 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Game Theory"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "H"
+x-cd-artifact-id: "H-EVO"
+x-cd-volume: "Volume 3. H-J — Constraint and Specialization Layers"
+x-cd-tier: "Tier 2"
+---
+
 # H. Evolutionary and Population Game Dynamics — Strategy Without Deliberation
 
 ## 1. Abstract
@@ -135,7 +188,7 @@ Sparse, clustered neighborhoods sustain cooperation far more easily than dense a
 ## 9. Organizational Routines and Multi-Agent Reinforcement Learning (MARL)
 
 - **Organizational Routines as Replicators (Nelson & Winter 1982):** Firms are not unitary calculators; they are bundles of habitual **routines**—standard operating procedures acting as organizational "genes." Routines stabilize internal truces and encode tacit skill, while market competition selects among firms carrying different routine bundles and drives trial-and-error search when performance falls below aspiration.
-- **MARL as Evolutionary Dynamics (Bloembergen et al. 2015):** Multi-agent reinforcement learners (Q-learning, policy gradient, fictitious self-play) update policies iteratively from local rewards without explicit belief hierarchies. Their learning dynamics map directly onto evolutionary dynamics—meaning MARL collectives can converge to Nash equilibria, fall into Bad-RPS cycles, lock into risk-dominant traps, or autonomously discover tacit collusion (Report F).
+- **MARL as Evolutionary Dynamics (Bloembergen et al. 2015):** Multi-agent reinforcement learners (Q-learning, policy gradient, fictitious self-play) update policies iteratively from local rewards without explicit belief hierarchies. Their learning dynamics map directly onto evolutionary dynamics—meaning MARL collectives can converge to Nash equilibria, fall into Bad-RPS cycles, lock into risk-dominant traps, or autonomously discover tacit collusion ([Report F](./f-repeated-interaction-reputation-and-the-shadow-of-the-future.md)).
 
 ---
 
@@ -200,9 +253,9 @@ Sparse, clustered neighborhoods sustain cooperation far more easily than dense a
 
 | Concept | Report H Treatment | Deepened In |
 |---|---|---|
-| Network Graphs, Congestion, Cascades & Spectral Eigenvalues | Assortment & clustering preview (`b/c > k`) | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
-| Diagnosing Locked-In Traps & Organizational Routine Inertia | Routine evolution baseline | **Report J** (Strategic Failure and Diagnostic Analysis) |
-| Multi-Level Selection Among Institutions & Governance Regimes | Strategy-level evolution | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Network Graphs, Congestion, Cascades & Spectral Eigenvalues | Assortment & clustering preview (`b/c > k`) | **[Report I](./i-networked-games-externalities-and-systemic-inefficiency.md)** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Diagnosing Locked-In Traps & Organizational Routine Inertia | Routine evolution baseline | **[Report J](./j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
+| Multi-Level Selection Among Institutions & Governance Regimes | Strategy-level evolution | **[Report L](./l-institutional-evolution-and-strategic-ecology.md)** (Institutional Evolution and Strategic Ecology) |
 
 ---
 
@@ -228,7 +281,7 @@ Sparse, clustered neighborhoods sustain cooperation far more easily than dense a
 
 ## 17. What Report H Gives the Canon
 
-Report H adds the **Spontaneous-Order Engine** to the canon: explaining how norms, organizational routines, signaling codes, and algorithmic behaviors stabilize, cycle, or tip across populations without central design. Report I now opens the explicit geometry of **networks, externalities, congestion, cascades, and the Price of Anarchy**.
+Report H adds the **Spontaneous-Order Engine** to the canon: explaining how norms, organizational routines, signaling codes, and algorithmic behaviors stabilize, cycle, or tip across populations without central design. [Report I](./i-networked-games-externalities-and-systemic-inefficiency.md) now opens the explicit geometry of **networks, externalities, congestion, cascades, and the Price of Anarchy**.
 
 ---
 

@@ -1,3 +1,50 @@
+---
+type: Reference
+title: "F. Repeated Interaction, Reputation, and the Shadow of the Future — Cooperation, Punishment, and Relational Stability"
+description: "Maps how continuation value sustains cooperation across discount thresholds, Friedman and Fudenberg-Maskin Folk Theorems, optimal penal codes, renegotiation-proofness, monitoring regimes, reputation, and relational contracts."
+tags:
+  - game-theory
+  - strategic-systems
+  - repeated-games
+  - folk-theorem
+  - reputation
+  - relational-contracts
+  - f-rep
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-the-geometry-of-strategic-conflict.md"
+    title: "A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium"
+  - id: canon-b-epi
+    resource: "/b-equilibrium-and-information.md"
+    title: "B. Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems"
+  - id: canon-d-seq
+    resource: "/d-sequential-strategy-and-dynamic-commitment.md"
+    title: "D. Sequential Strategy and Dynamic Commitment — Timing, Credibility, and Subgame Structure"
+  - id: canon-e-brg
+    resource: "/e-bargaining-coalition-pressure-and-surplus-division.md"
+    title: "E. Bargaining, Coalition Pressure, and Surplus Division — Strategic Settlement Under Conflict and Mutual Dependence"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039265"
+    title: "Stunspot's Guide to Game Theory (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report F (20 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Game Theory"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "F"
+x-cd-artifact-id: "F-REP"
+x-cd-volume: "Volume 2. D-G — Major Operating Domains"
+x-cd-tier: "Tier 2"
+---
+
 # F. Repeated Interaction, Reputation, and the Shadow of the Future — Cooperation, Punishment, and Relational Stability
 
 ## 1. Abstract
@@ -8,10 +55,10 @@ One-shot strategic conflicts trap rational players in mutual defection; repeated
 
 ## 2. Inherited Foundations
 
-- **From Report A (`A-ONT`):** One-shot Prisoner's Dilemma (`T > R > P > S`), dominant-strategy Nash traps, and cardinal utility.
-- **From Report B (`B-EPI`):** Public vs. private signals, incomplete-information types, and Bayesian belief updating.
-- **From Report D (`D-SEQ`):** Subgame Perfect Equilibrium (SPE), backward induction, and credible vs. non-credible punishment.
-- **From Report E (`E-BRG`):** Inside vs. outside options and surplus-sharing stability.
+- **From [Report A](./a-the-geometry-of-strategic-conflict.md) (`A-ONT`):** One-shot Prisoner's Dilemma (`T > R > P > S`), dominant-strategy Nash traps, and cardinal utility.
+- **From [Report B](./b-equilibrium-and-information.md) (`B-EPI`):** Public vs. private signals, incomplete-information types, and Bayesian belief updating.
+- **From [Report D](./d-sequential-strategy-and-dynamic-commitment.md) (`D-SEQ`):** Subgame Perfect Equilibrium (SPE), backward induction, and credible vs. non-credible punishment.
+- **From [Report E](./e-bargaining-coalition-pressure-and-surplus-division.md) (`E-BRG`):** Inside vs. outside options and surplus-sharing stability.
 
 Report F answers how cooperation, restraint, and unwritten relational norms self-enforce **without external courts**—and exactly why they unravel when horizons shorten, monitoring blurs, or noise sparks retaliation spirals.
 
@@ -30,7 +77,7 @@ The **discount factor `δ ∈ (0, 1)`** encodes two distinct forces simultaneous
 2. **Continuation Probability:** The probability `p_cont` that the relationship survives into the next period (combining both: `δ_eff = p_cont / (1 + r)`).
 
 ### Verified Cooperation Threshold in the Infinitely Repeated Prisoner's Dilemma
-Using Report A's canonical PD payoffs (`T = 5` Temptation, `R = 3` Reward, `P = 1` Punishment, `S = 0` Sucker) under **Grim Trigger** (cooperate until any defection occurs, then play `D` forever):
+Using [Report A](./a-the-geometry-of-strategic-conflict.md)'s canonical PD payoffs (`T = 5` Temptation, `R = 3` Reward, `P = 1` Punishment, `S = 0` Sucker) under **Grim Trigger** (cooperate until any defection occurs, then play `D` forever):
 - **Value of Perpetual Cooperation:** `V_C = R / (1 - δ)`.
 - **Value of One-Shot Deviation Followed by Permanent `(D, D)`:** `V_D = T + δ · P / (1 - δ)`.
 - **Self-Enforcement Condition (`V_C ≥ V_D`):**
@@ -176,10 +223,10 @@ Organizations run on **relational contracts**—informal, self-enforcing agreeme
 
 | Concept | Report F Treatment | Deepened In |
 |---|---|---|
-| Formal Mechanisms, Escrows & Braided Contracts | Relational vs. formal boundary | **Report G** (Mechanism Design and Institutional Engineering) |
-| Population-Level TFT/WSLS Evolution & Network Reciprocity | Bilateral repeated-strategy anchor | **Report H** (Evolutionary and Population Game Dynamics) |
-| Networked Algorithmic Collusion & Supply-Chain Shadows | Bilateral & oligopoly monitoring | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
-| Diagnosing Endgame Collapse & Post-Award Leakage | Pathologies of repeated play | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Formal Mechanisms, Escrows & Braided Contracts | Relational vs. formal boundary | **[Report G](./g-mechanism-design-and-institutional-engineering.md)** (Mechanism Design and Institutional Engineering) |
+| Population-Level TFT/WSLS Evolution & Network Reciprocity | Bilateral repeated-strategy anchor | **[Report H](./h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Networked Algorithmic Collusion & Supply-Chain Shadows | Bilateral & oligopoly monitoring | **[Report I](./i-networked-games-externalities-and-systemic-inefficiency.md)** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Diagnosing Endgame Collapse & Post-Award Leakage | Pathologies of repeated play | **[Report J](./j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
 
 ---
 
@@ -205,7 +252,7 @@ Organizations run on **relational contracts**—informal, self-enforcing agreeme
 
 ## 16. What Report F Gives the Canon
 
-Report F supplies the **Temporal Enforcement Engine**: exact patience thresholds, monitoring-regime architecture, reputation dynamics, and relational contract discipline. Report G now pivots from analyzing given repeated rules to **actively engineering institutions via Mechanism Design**.
+Report F supplies the **Temporal Enforcement Engine**: exact patience thresholds, monitoring-regime architecture, reputation dynamics, and relational contract discipline. [Report G](./g-mechanism-design-and-institutional-engineering.md) now pivots from analyzing given repeated rules to **actively engineering institutions via Mechanism Design**.
 
 ---
 

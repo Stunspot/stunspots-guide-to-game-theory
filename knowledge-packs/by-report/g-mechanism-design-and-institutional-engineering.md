@@ -1,3 +1,56 @@
+---
+type: Reference
+title: "G. Mechanism Design and Institutional Engineering — Designing Rules So Incentives Produce Desired Outcomes"
+description: "Inverts game theory into institutional engineering via the Revelation Principle, Myerson's Lemma, impossibility boundaries, VCG caveats, optimal auctions, stable matching, Wilson robustness, braiding, and Sybil resistance."
+tags:
+  - game-theory
+  - strategic-systems
+  - mechanism-design
+  - auctions
+  - matching-markets
+  - institutional-engineering
+  - g-mec
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-the-geometry-of-strategic-conflict.md"
+    title: "A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium"
+  - id: canon-b-epi
+    resource: "/b-equilibrium-and-information.md"
+    title: "B. Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems"
+  - id: canon-c-rep
+    resource: "/c-strategic-representation-and-formalization.md"
+    title: "C. Strategic Representation and Formalization — Modeling Strategic Reality with Matrices, Trees, Information Sets, and Type Spaces"
+  - id: canon-d-seq
+    resource: "/d-sequential-strategy-and-dynamic-commitment.md"
+    title: "D. Sequential Strategy and Dynamic Commitment — Timing, Credibility, and Subgame Structure"
+  - id: canon-e-brg
+    resource: "/e-bargaining-coalition-pressure-and-surplus-division.md"
+    title: "E. Bargaining, Coalition Pressure, and Surplus Division — Strategic Settlement Under Conflict and Mutual Dependence"
+  - id: canon-f-rep
+    resource: "/f-repeated-interaction-reputation-and-the-shadow-of-the-future.md"
+    title: "F. Repeated Interaction, Reputation, and the Shadow of the Future — Cooperation, Punishment, and Relational Stability"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039265"
+    title: "Stunspot's Guide to Game Theory (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report G (24 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Game Theory"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "G"
+x-cd-artifact-id: "G-MEC"
+x-cd-volume: "Volume 2. D-G — Major Operating Domains"
+x-cd-tier: "Tier 2"
+---
+
 # G. Mechanism Design and Institutional Engineering — Designing Rules So Incentives Produce Desired Outcomes
 
 ## 1. Abstract
@@ -9,7 +62,7 @@ Report G closes **Volume II** by inverting game theory from passive analysis int
 ## 2. Inherited Foundations
 
 - **From Reports A & C (`A-ONT`, `C-REP`):** Strategic primitives, Nash traps, and elevating institutions out of payoff constants into explicit rules and players.
-- **From Report B (`B-EPI`):** Incomplete-information types, Bayesian Nash Equilibrium, single-crossing, signaling, and screening.
+- **From [Report B](./b-equilibrium-and-information.md) (`B-EPI`):** Incomplete-information types, Bayesian Nash Equilibrium, single-crossing, signaling, and screening.
 - **From Reports D–F (`D-SEQ`, `E-BRG`, `F-REP`):** Credible commitment, outside options (Individual Rationality), and repeated relational enforcement.
 
 Report G formalizes the canon's core engineering premise: **persistent institutional dysfunction is usually a mechanism-design bug, not a character defect**—stop exhorting agents to act against their best responses and redesign the rule-set instead.
@@ -200,10 +253,10 @@ Formal mechanisms live inside legal, administrative, and social reality. Five pr
 
 | Concept | Report G Treatment | Deepened In |
 |---|---|---|
-| Spontaneous Order Without a Central Designer | Top-down engineered contrast | **Report H** (Evolutionary and Population Game Dynamics) |
-| Congestion Pricing, Price of Anarchy & Network Externalities | Allocation & matching toolkit | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
-| Diagnosing Workflow Mismatch & Metric Corruption | Pre-flight failure audit | **Report J** (Strategic Failure and Diagnostic Analysis) |
-| Institutional Drift, Layering & Long-Run Ecological Fitness | Static mechanism architecture | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Spontaneous Order Without a Central Designer | Top-down engineered contrast | **[Report H](./h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Congestion Pricing, Price of Anarchy & Network Externalities | Allocation & matching toolkit | **[Report I](./i-networked-games-externalities-and-systemic-inefficiency.md)** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Diagnosing Workflow Mismatch & Metric Corruption | Pre-flight failure audit | **[Report J](./j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
+| Institutional Drift, Layering & Long-Run Ecological Fitness | Static mechanism architecture | **[Report L](./l-institutional-evolution-and-strategic-ecology.md)** (Institutional Evolution and Strategic Ecology) |
 
 ---
 

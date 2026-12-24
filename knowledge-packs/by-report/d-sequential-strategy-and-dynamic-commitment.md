@@ -1,3 +1,47 @@
+---
+type: Reference
+title: "D. Sequential Strategy and Dynamic Commitment — Timing, Credibility, and Subgame Structure"
+description: "Introduces time as a strategic resource via backward induction, subgame perfection, credible threats and promises, self-binding, strategic substitutes vs. complements timing, brinkmanship, and dynamic inconsistency."
+tags:
+  - game-theory
+  - strategic-systems
+  - sequential-games
+  - commitment
+  - subgame-perfection
+  - credibility
+  - d-seq
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-the-geometry-of-strategic-conflict.md"
+    title: "A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium"
+  - id: canon-b-epi
+    resource: "/b-equilibrium-and-information.md"
+    title: "B. Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems"
+  - id: canon-c-rep
+    resource: "/c-strategic-representation-and-formalization.md"
+    title: "C. Strategic Representation and Formalization — Modeling Strategic Reality with Matrices, Trees, Information Sets, and Type Spaces"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039265"
+    title: "Stunspot's Guide to Game Theory (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report D (15 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Game Theory"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "D"
+x-cd-artifact-id: "D-SEQ"
+x-cd-volume: "Volume 2. D-G — Major Operating Domains"
+x-cd-tier: "Tier 2"
+---
+
 # D. Sequential Strategy and Dynamic Commitment — Timing, Credibility, and Subgame Structure
 
 ## 1. Abstract
@@ -8,9 +52,9 @@ Report D opens **Volume II (Major Operating Domains)** by introducing **time** a
 
 ## 2. Inherited Foundations
 
-- **From Report A (`A-ONT`):** Players, complete contingent strategies, cardinal utility, best responses, and static Nash equilibrium.
-- **From Report B (`B-EPI`):** Information sets, incomplete information, Perfect Bayesian Equilibrium (PBE), and Sequential Equilibrium.
-- **From Report C (`C-REP`):** Extensive-form game trees, perfect recall, and the Second Rendering Rule (why collapsing a tree into a matrix hides credibility).
+- **From [Report A](./a-the-geometry-of-strategic-conflict.md) (`A-ONT`):** Players, complete contingent strategies, cardinal utility, best responses, and static Nash equilibrium.
+- **From [Report B](./b-equilibrium-and-information.md) (`B-EPI`):** Information sets, incomplete information, Perfect Bayesian Equilibrium (PBE), and Sequential Equilibrium.
+- **From [Report C](./c-strategic-representation-and-formalization.md) (`C-REP`):** Extensive-form game trees, perfect recall, and the Second Rendering Rule (why collapsing a tree into a matrix hides credibility).
 
 Report D asks the central dynamic question: *How does moving along a timeline create power, expose bluffs, and allow players to bind future selves and rivals before future subgames arrive?*
 
@@ -29,7 +73,7 @@ In finite games of perfect information, SPE is found by **backward induction**�
 a*_i(h) ∈ argmax_{a ∈ A_i(h)} u_i(a, σ*_-i | h)
 ```
 
-Returning to Report A's Entry Deterrence payoffs (`Stay Out = (0, 5)`, `(Enter, Accommodate) = (2, 2)`, `(Enter, Fight) = (-1, -1)`):
+Returning to [Report A](./a-the-geometry-of-strategic-conflict.md)'s Entry Deterrence payoffs (`Stay Out = (0, 5)`, `(Enter, Accommodate) = (2, 2)`, `(Enter, Fight) = (-1, -1)`):
 - In the **post-entry subgame**, the Incumbent chooses between `Accommodate (2)` and `Fight (-1)`. Sequential rationality forces `Accommodate`.
 - Rolling `Accommodate → (2, 2)` back to the root, the Entrant compares `Enter (2)` vs. `Stay Out (0)` and chooses `Enter`.
 - **Unique SPE:** `(Enter, Accommodate)`. The static Nash equilibrium `(Stay Out, Fight)` collapses because `Fight` is non-credible once entry occurs.
@@ -114,7 +158,7 @@ Private willpower and cheap promises rarely survive severe temptation. Durable c
 - **Domestic Audience Costs (Fearon 1994):** Making a public ultimatum exposes a political leader to electoral or coalition punishment if they back down—raising the cost of retreat and making deterrence more credible than private backchannel warnings (subject to genuine debate over whether domestic audiences punish inconsistency or policy failure; see Section 13).
 - **Contract-Enforcement Institutions (CEIs):** Sequential exchange (deliver today, pay tomorrow) is a one-sided trust game where the second mover is tempted to renege. Courts, escrow agents, and collateral rewrite post-delivery payoffs so performance becomes the **unique subgame-perfect equilibrium**—converting a fragile trust dilemma into reliable market exchange (note: this creates a unique-SPE cooperation game, not a multi-equilibrium coordination game).
 - **Delegated Technocratic Rules:** Independent central banks, constitutional supermajorities, and automatic fiscal/escrow triggers tie the hands of future policymakers against short-term political time inconsistency (**Kydland & Prescott 1977**).
-- **Reputation as Dynamic Commitment:** In finite multi-stage games such as Selten's **Chain Store Paradox**, even a tiny probability `ε` that an incumbent is a committed tough type makes fighting early entrants sequentially rational to build posterior reputation `μ` (**Kreps & Wilson 1982**; **Milgrom & Roberts 1982**—parallel to **Kreps, Milgrom, Roberts & Wilson 1982** on finitely repeated Prisoner's Dilemma, deepened in Report F).
+- **Reputation as Dynamic Commitment:** In finite multi-stage games such as Selten's **Chain Store Paradox**, even a tiny probability `ε` that an incumbent is a committed tough type makes fighting early entrants sequentially rational to build posterior reputation `μ` (**Kreps & Wilson 1982**; **Milgrom & Roberts 1982**—parallel to **Kreps, Milgrom, Roberts & Wilson 1982** on finitely repeated Prisoner's Dilemma, deepened in [Report F](./f-repeated-interaction-reputation-and-the-shadow-of-the-future.md)).
 
 ---
 
@@ -123,7 +167,7 @@ Private willpower and cheap promises rarely survive severe temptation. Durable c
 Backward induction is a sharp benchmark, not a universal law of human psychology:
 - **The Centipede Game & Limited Backward Induction:** Two players alternate choosing *Continue* (growing a pot) or *Take* (claiming the larger share and ending play). Pure backward induction predicts *Take* on move 1; in laboratories, human subjects continue for several rounds (**McKelvey & Palfrey 1992**). Even tiny uncertainty about whether an opponent has altruistic preferences or shallow lookahead makes continuing rational.
 - **Level-k and Cognitive Hierarchy Theory (Nagel 1995; Camerer, Ho & Chong 2004):** Real players vary in reasoning depth (`Level-0` instinctive/salient anchor; `Level-1` best-responds to `Level-0`; `Level-2` best-responds to a mixture of `L0` and `L1`). Empirical estimates across beauty-contest and strategic games typically center around mean depth `τ ≈ 1.5–2.5`, far below infinite induction.
-- **Computational Complexity Bounds:** Backward induction on an *explicitly enumerated* finite perfect-information tree runs in **linear time** in the size of the tree. Computational intractability arises when trees are **succinctly / implicitly defined** with exponential depth (generalized sequential board games are **PSPACE-hard/complete**) or involve imperfect information and chance, forcing real agents and algorithms to rely on heuristics, pruning, and learning dynamics (Report H).
+- **Computational Complexity Bounds:** Backward induction on an *explicitly enumerated* finite perfect-information tree runs in **linear time** in the size of the tree. Computational intractability arises when trees are **succinctly / implicitly defined** with exponential depth (generalized sequential board games are **PSPACE-hard/complete**) or involve imperfect information and chance, forcing real agents and algorithms to rely on heuristics, pruning, and learning dynamics ([Report H](./h-evolutionary-and-population-game-dynamics.md)).
 
 ---
 
@@ -188,11 +232,11 @@ Backward induction is a sharp benchmark, not a universal law of human psychology
 
 | Concept | Report D Treatment | Deepened In |
 |---|---|---|
-| Alternating-Offer Bargaining, Patience & Outside Options | Sequential timing foundation | **Report E** (Bargaining, Coalition Pressure, and Surplus Division) |
-| Indefinitely Repeated Games, Reputation Renewal & Penal Codes | Chain-store preview | **Report F** (Repeated Interaction, Reputation, and the Shadow of the Future) |
-| Designing Contractual Rules, Escrows & Screening Menus | CEI commitment foundation | **Report G** (Mechanism Design and Institutional Engineering) |
-| Evolutionary Sunk-Cost Persistence & Heuristic Learning | Behavioral boundary | **Report H** (Evolutionary and Population Game Dynamics) |
-| Diagnosing Commitment Traps & Endgame Collapse | Credibility diagnostics | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Alternating-Offer Bargaining, Patience & Outside Options | Sequential timing foundation | **[Report E](./e-bargaining-coalition-pressure-and-surplus-division.md)** (Bargaining, Coalition Pressure, and Surplus Division) |
+| Indefinitely Repeated Games, Reputation Renewal & Penal Codes | Chain-store preview | **[Report F](./f-repeated-interaction-reputation-and-the-shadow-of-the-future.md)** (Repeated Interaction, Reputation, and the Shadow of the Future) |
+| Designing Contractual Rules, Escrows & Screening Menus | CEI commitment foundation | **[Report G](./g-mechanism-design-and-institutional-engineering.md)** (Mechanism Design and Institutional Engineering) |
+| Evolutionary Sunk-Cost Persistence & Heuristic Learning | Behavioral boundary | **[Report H](./h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Diagnosing Commitment Traps & Endgame Collapse | Credibility diagnostics | **[Report J](./j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
 
 ---
 
@@ -218,7 +262,7 @@ Backward induction is a sharp benchmark, not a universal law of human psychology
 
 ## 16. What Report D Gives the Canon
 
-Report D gives the canon **temporal sharpness**: the discipline to distinguish bluffs from commitments, first-mover leverage from second-mover reactivity, and willpower from externalized rules. Report E now applies this sequential machinery directly to **bargaining, coalitions, and surplus division**.
+Report D gives the canon **temporal sharpness**: the discipline to distinguish bluffs from commitments, first-mover leverage from second-mover reactivity, and willpower from externalized rules. [Report E](./e-bargaining-coalition-pressure-and-surplus-division.md) now applies this sequential machinery directly to **bargaining, coalitions, and surplus division**.
 
 ---
 

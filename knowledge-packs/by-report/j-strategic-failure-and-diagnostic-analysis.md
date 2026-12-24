@@ -1,3 +1,65 @@
+---
+type: Playbook
+title: "J. Strategic Failure and Diagnostic Analysis — Hidden Incentives, Fragility, and System Reconstruction"
+description: "Executes forensic inversion from observed dysfunction to hidden games via Traps vs. Metastable Cliffs vs. Collapse, Symptom/Transmission/Root separation, inverse identifiability, ACH disconfirmation, and Goodhart shadow metrics."
+tags:
+  - game-theory
+  - strategic-systems
+  - diagnostics
+  - failure-analysis
+  - ach
+  - goodhart
+  - j-dia
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-the-geometry-of-strategic-conflict.md"
+    title: "A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium"
+  - id: canon-b-epi
+    resource: "/b-equilibrium-and-information.md"
+    title: "B. Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems"
+  - id: canon-c-rep
+    resource: "/c-strategic-representation-and-formalization.md"
+    title: "C. Strategic Representation and Formalization — Modeling Strategic Reality with Matrices, Trees, Information Sets, and Type Spaces"
+  - id: canon-d-seq
+    resource: "/d-sequential-strategy-and-dynamic-commitment.md"
+    title: "D. Sequential Strategy and Dynamic Commitment — Timing, Credibility, and Subgame Structure"
+  - id: canon-e-brg
+    resource: "/e-bargaining-coalition-pressure-and-surplus-division.md"
+    title: "E. Bargaining, Coalition Pressure, and Surplus Division — Strategic Settlement Under Conflict and Mutual Dependence"
+  - id: canon-f-rep
+    resource: "/f-repeated-interaction-reputation-and-the-shadow-of-the-future.md"
+    title: "F. Repeated Interaction, Reputation, and the Shadow of the Future — Cooperation, Punishment, and Relational Stability"
+  - id: canon-g-mec
+    resource: "/g-mechanism-design-and-institutional-engineering.md"
+    title: "G. Mechanism Design and Institutional Engineering — Designing Rules So Incentives Produce Desired Outcomes"
+  - id: canon-h-evo
+    resource: "/h-evolutionary-and-population-game-dynamics.md"
+    title: "H. Evolutionary and Population Game Dynamics — Strategy Without Deliberation"
+  - id: canon-i-net
+    resource: "/i-networked-games-externalities-and-systemic-inefficiency.md"
+    title: "I. Networked Games, Externalities, and Systemic Inefficiency — Coordination Failure, Congestion, and the Price of Anarchy"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039265"
+    title: "Stunspot's Guide to Game Theory (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report J (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Game Theory"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "J"
+x-cd-artifact-id: "J-DIA"
+x-cd-volume: "Volume 3. H-J — Constraint and Specialization Layers"
+x-cd-tier: "Tier 3"
+---
+
 # J. Strategic Failure and Diagnostic Analysis — Hidden Incentives, Fragility, and System Reconstruction
 
 ## 1. Abstract
@@ -173,7 +235,7 @@ When a visible model fails to explain observed wreckage, probe six recurring bli
 9. Check **Network Topology** for Braess traps, free-riding, hubs, or multiplex contagion.
 10. Build the **ACH Matrix**, eliminating hypotheses via disconfirming evidence and logging gaps.
 11. State **Identifiability Limits** and any discriminating observation needed.
-12. Propose the **Minimal Strategic Lever** for modeling and validation in Report K.
+12. Propose the **Minimal Strategic Lever** for modeling and validation in [Report K](./k-system-reconstruction-and-applied-strategic-method.md).
 
 ---
 
@@ -181,15 +243,15 @@ When a visible model fails to explain observed wreckage, probe six recurring bli
 
 | Concept | Report J Treatment | Deepened In |
 |---|---|---|
-| Formal Model Selection, Validation & Decision Support | Hands off diagnosed hidden game & minimal lever | **Report K** (System Reconstruction and Applied Strategic Method) |
-| Long-Run Institutional Drift, Hollowing & Succession | Static / episodic failure diagnosis | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Formal Model Selection, Validation & Decision Support | Hands off diagnosed hidden game & minimal lever | **[Report K](./k-system-reconstruction-and-applied-strategic-method.md)** (System Reconstruction and Applied Strategic Method) |
+| Long-Run Institutional Drift, Hollowing & Succession | Static / episodic failure diagnosis | **[Report L](./l-institutional-evolution-and-strategic-ecology.md)** (Institutional Evolution and Strategic Ecology) |
 
 ---
 
 ## 15. Source Conflict Map
 
 - **Rational-Reconstruction Lens vs. Cognitive/Organizational Error:** Inverse game theory starts from the methodological wager that persistent bad outcomes are best responses to hidden incentives; organizational psychologists counter that real failures often stem from genuine blunders, bounded cognition, or communication accidents. **Canon Integration:** Put *both* hidden-incentive hypotheses and operational/bounded-cognition hypotheses inside the same ACH matrix—let disconfirming evidence decide rather than assuming omniscience or incompetence by fiat.
-- **Equilibrium-Only Inversion vs. Trajectory-Based Inversion:** Static equilibrium inversion suffers severe non-identifiability; observing off-equilibrium adaptation after shocks or policy pilots sharpens preference recovery dramatically. **Canon Integration:** Whenever stakes justify it, pair passive diagnostic audits with small controlled pilots or historical shock comparisons (Report K).
+- **Equilibrium-Only Inversion vs. Trajectory-Based Inversion:** Static equilibrium inversion suffers severe non-identifiability; observing off-equilibrium adaptation after shocks or policy pilots sharpens preference recovery dramatically. **Canon Integration:** Whenever stakes justify it, pair passive diagnostic audits with small controlled pilots or historical shock comparisons ([Report K](./k-system-reconstruction-and-applied-strategic-method.md)).
 
 ---
 

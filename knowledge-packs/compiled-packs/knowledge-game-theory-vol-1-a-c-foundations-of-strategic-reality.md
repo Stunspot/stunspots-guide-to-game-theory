@@ -87,7 +87,7 @@ Across the canon, game theory operates in **four distinct analytical registers**
 | **Predictive** | *What will agents actually do?* | Forecast calibrated with behavioral/learning limits | Mistaking idealized NE for guaranteed human play |
 | **Diagnostic / Interpretive** | *What hidden game makes this mess stable?* | Identification of Nash traps and incentive geometry | Post-hoc rationalization by inventing arbitrary utilities |
 | **Normative / Advisory** | *What should this player do against rational rivals?* | Best-response strategy, dominance check, commitment move | Assuming rivals are hyper-rational when they are Level-k |
-| **Design / Governance** | *What rules make the desired outcome self-enforcing?* | Mechanism/rule architecture (deepened in Report G) | Moralizing behavior instead of altering incentives |
+| **Design / Governance** | *What rules make the desired outcome self-enforcing?* | Mechanism/rule architecture (deepened in [Report G](../by-report/g-mechanism-design-and-institutional-engineering.md)) | Moralizing behavior instead of altering incentives |
 
 ---
 
@@ -215,14 +215,14 @@ Every strategic analyst should hold four baseline `2 × 2` payoff geometries in 
 
 | Concept | Report A Treatment | Deepened In |
 |---|---|---|
-| Beliefs, Common Knowledge, Incomplete Information | Ontological preview | **Report B** (Equilibrium and Information) |
-| Matrices, Trees, Information Sets, Type Spaces | Anchor `2 × 2` examples | **Report C** (Strategic Representation and Formalization) |
-| Timing, Subgame Perfection, Credible Commitments | Entry-deterrence preview | **Report D** (Sequential Strategy and Dynamic Commitment) |
-| Surplus Division, Coalitions, Core & Shapley | Non-cooperative boundary | **Report E** (Bargaining, Coalition Pressure, and Surplus Division) |
-| Repeated PD, Discounting & Folk Theorem | One-shot PD baseline | **Report F** (Repeated Interaction, Reputation, and the Shadow of the Future) |
-| Designing Rules & Incentive Compatibility | Design register introduction | **Report G** (Mechanism Design and Institutional Engineering) |
-| Selection Without Deliberation | Rational-player baseline | **Report H** (Evolutionary and Population Game Dynamics) |
-| Inverse Diagnosis of Persistent Traps | Diagnostic register foundation | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Beliefs, Common Knowledge, Incomplete Information | Ontological preview | **[Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems)** (Equilibrium and Information) |
+| Matrices, Trees, Information Sets, Type Spaces | Anchor `2 × 2` examples | **[Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces)** (Strategic Representation and Formalization) |
+| Timing, Subgame Perfection, Credible Commitments | Entry-deterrence preview | **[Report D](../by-report/d-sequential-strategy-and-dynamic-commitment.md)** (Sequential Strategy and Dynamic Commitment) |
+| Surplus Division, Coalitions, Core & Shapley | Non-cooperative boundary | **[Report E](../by-report/e-bargaining-coalition-pressure-and-surplus-division.md)** (Bargaining, Coalition Pressure, and Surplus Division) |
+| Repeated PD, Discounting & Folk Theorem | One-shot PD baseline | **[Report F](../by-report/f-repeated-interaction-reputation-and-the-shadow-of-the-future.md)** (Repeated Interaction, Reputation, and the Shadow of the Future) |
+| Designing Rules & Incentive Compatibility | Design register introduction | **[Report G](../by-report/g-mechanism-design-and-institutional-engineering.md)** (Mechanism Design and Institutional Engineering) |
+| Selection Without Deliberation | Rational-player baseline | **[Report H](../by-report/h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Inverse Diagnosis of Persistent Traps | Diagnostic register foundation | **[Report J](../by-report/j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
 
 **Scope Limits:** Where cognitive bounds are extreme, preferences shift rapidly mid-interaction through trauma or identity contagion, or players continually rewrite the rules themselves, static one-shot equilibrium becomes thin and must hand off to behavioral, evolutionary, or institutional-ecology lenses (Reports D, H, K, and L).
 
@@ -231,7 +231,7 @@ Every strategic analyst should hold four baseline `2 × 2` payoff geometries in 
 ## 13. Source Conflict Map
 
 - **Rational-Choice Idealization vs. Behavioral Realism:** Classical non-cooperative theory assumes hyper-rational expected-utility maximizers; behavioral game theory (Camerer, Kahneman, Tversky) documents framing effects, loss aversion, social preferences, and shallow Level-k depth. **Canon Integration:** Keep classical equilibrium as the structural benchmark that exposes incentive geometry, then layer behavioral depth and cognitive bounds explicitly when predicting live human play (Reports D, H, and K).
-- **Non-Cooperative Methodological Individualism vs. Cooperative Coalition Primitives:** Cooperative theory models binding coalition agreements directly; non-cooperative theory demands micro-foundations showing why agreements self-enforce. **Canon Integration:** Use non-cooperative self-enforcement as the default test of durability, and bridge to cooperative benchmarks (Nash Bargaining, Core, Shapley Value) via the Nash Program in Report E.
+- **Non-Cooperative Methodological Individualism vs. Cooperative Coalition Primitives:** Cooperative theory models binding coalition agreements directly; non-cooperative theory demands micro-foundations showing why agreements self-enforce. **Canon Integration:** Use non-cooperative self-enforcement as the default test of durability, and bridge to cooperative benchmarks (Nash Bargaining, Core, Shapley Value) via the Nash Program in [Report E](../by-report/e-bargaining-coalition-pressure-and-surplus-division.md).
 
 ---
 
@@ -250,7 +250,7 @@ Every strategic analyst should hold four baseline `2 × 2` payoff geometries in 
 
 ## 15. What Report A Gives the Canon
 
-Report A provides the **Strategic Constitution**: the invariant vocabulary of players, strategies, cardinal utility, dominance, best responses, equilibrium senses, and analytical registers. Every later report inherits this geometry—first adding beliefs and hidden information in Report B, then formalizing representations in Report C.
+Report A provides the **Strategic Constitution**: the invariant vocabulary of players, strategies, cardinal utility, dominance, best responses, equilibrium senses, and analytical registers. Every later report inherits this geometry—first adding beliefs and hidden information in [Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems), then formalizing representations in [Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces).
 
 ---
 
@@ -272,13 +272,13 @@ Report A provides the **Strategic Constitution**: the invariant vocabulary of pl
 
 ## 1. Abstract
 
-Report B deepens the foundational ontology of Report A by treating **equilibrium and information as one coupled system**. In transparent, complete-information environments, equilibrium is a clean fixed point; in real strategic life, stability depends on what players observe, what they infer about hidden types, how deeply their belief hierarchies synchronize, and how off-path surprises are interpreted. Covering information partitions, higher-order beliefs, Aumann's Agreement Theorem, the Electronic Mail Game, Harsanyi's Bayesian transformation, Perfect Bayesian and Sequential Equilibria, signaling, screening, the Intuitive Criterion, Global Games, and epistemic foundations, Report B equips models with the `B-EPI` Information & Belief Regime Tag.
+Report B deepens the foundational ontology of [Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium) by treating **equilibrium and information as one coupled system**. In transparent, complete-information environments, equilibrium is a clean fixed point; in real strategic life, stability depends on what players observe, what they infer about hidden types, how deeply their belief hierarchies synchronize, and how off-path surprises are interpreted. Covering information partitions, higher-order beliefs, Aumann's Agreement Theorem, the Electronic Mail Game, Harsanyi's Bayesian transformation, Perfect Bayesian and Sequential Equilibria, signaling, screening, the Intuitive Criterion, Global Games, and epistemic foundations, Report B equips models with the `B-EPI` Information & Belief Regime Tag.
 
 ---
 
 ## 2. Inherited Foundations
 
-From **Report A (`A-ONT`)**, this report inherits players, actions vs. complete contingent strategies, cardinal vNM utility, best-response correspondences, and Nash equilibrium as a candidate rest-state of mutual strategic fit.
+From **[Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium) (`A-ONT`)**, this report inherits players, actions vs. complete contingent strategies, cardinal vNM utility, best-response correspondences, and Nash equilibrium as a candidate rest-state of mutual strategic fit.
 
 Report B adds the epistemic layer: **equilibrium without information is sterile** (ignoring the inferential labor required to compute best responses), while **information without equilibrium is unanchored** (data means nothing until you know how strategic agents generate, conceal, and interpret signals).
 
@@ -460,17 +460,17 @@ In `2 × 2` coordination games with binary actions, as private noise vanishes (`
 
 | Concept | Report B Treatment | Deepened In |
 |---|---|---|
-| Drawing Trees, Information Sets & Type Spaces | Conceptual definitions | **Report C** (Strategic Representation and Formalization) |
-| Subgame Perfection, Credibility & Reputation Loops | Solution-concept hierarchy | **Report D** (Sequential Strategy) & **Report F** (Repeated Interaction) |
-| Auction Design, Screening Menus & Wilson Doctrine | IPV First-Price & Rothschild–Stiglitz anchors | **Report G** (Mechanism Design and Institutional Engineering) |
-| Learning Dynamics Replacing Hyper-Rational Epistemics | Computational complexity critique | **Report H** (Evolutionary and Population Game Dynamics) |
-| Contaminated Telemetry & Diagnostic Inversion | Signal noise vs. equilibrium inference | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Drawing Trees, Information Sets & Type Spaces | Conceptual definitions | **[Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces)** (Strategic Representation and Formalization) |
+| Subgame Perfection, Credibility & Reputation Loops | Solution-concept hierarchy | **[Report D](../by-report/d-sequential-strategy-and-dynamic-commitment.md)** (Sequential Strategy) & **[Report F](../by-report/f-repeated-interaction-reputation-and-the-shadow-of-the-future.md)** (Repeated Interaction) |
+| Auction Design, Screening Menus & Wilson Doctrine | IPV First-Price & Rothschild–Stiglitz anchors | **[Report G](../by-report/g-mechanism-design-and-institutional-engineering.md)** (Mechanism Design and Institutional Engineering) |
+| Learning Dynamics Replacing Hyper-Rational Epistemics | Computational complexity critique | **[Report H](../by-report/h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Contaminated Telemetry & Diagnostic Inversion | Signal noise vs. equilibrium inference | **[Report J](../by-report/j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
 
 ---
 
 ## 14. Source Conflict Map
 
-- **Equilibrium Refinement Program vs. Empirical Belief Measurement:** Classical theorists refined PBE through Sequential, Intuitive, D1, and Divinity criteria to prune multiplicity; critics note that refinements can yield conflicting predictions across slight game perturbations. **Canon Integration:** Use Sequential Equilibrium and the Intuitive Criterion to kill obviously absurd off-path threats, then resolve remaining multiplicity via empirical belief data, focal points, or institutional rules (Report K).
+- **Equilibrium Refinement Program vs. Empirical Belief Measurement:** Classical theorists refined PBE through Sequential, Intuitive, D1, and Divinity criteria to prune multiplicity; critics note that refinements can yield conflicting predictions across slight game perturbations. **Canon Integration:** Use Sequential Equilibrium and the Intuitive Criterion to kill obviously absurd off-path threats, then resolve remaining multiplicity via empirical belief data, focal points, or institutional rules ([Report K](../by-report/k-system-reconstruction-and-applied-strategic-method.md)).
 - **Common Prior Assumption (CPA) vs. Heterogeneous Priors:** Harsanyi's doctrine argues that rational agents with identical initial information should share priors; behavioral and epistemic critics (Gul, Morris) argue that genuinely differing world models produce real disagreement and speculative trade. **Canon Integration:** Treat CPA as a sharp diagnostic lens (asking *what private data could justify this disagreement?*) while explicitly relaxing CPA when ideological, cultural, or model-specification divergence drives real conflict.
 
 ---
@@ -490,7 +490,7 @@ In `2 × 2` coordination games with binary actions, as private noise vanishes (`
 
 ## 16. What Report B Gives the Canon
 
-Report B builds the **Epistemic Engine** of the canon: distinguishing complete from incomplete information, common knowledge from finite mutual knowledge, signaling from screening, and credible off-path beliefs from arbitrary bluffs. Report C now turns these primitives into disciplined formal modeling craft.
+Report B builds the **Epistemic Engine** of the canon: distinguishing complete from incomplete information, common knowledge from finite mutual knowledge, signaling from screening, and credible off-path beliefs from arbitrary bluffs. [Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces) now turns these primitives into disciplined formal modeling craft.
 
 ---
 
@@ -527,8 +527,8 @@ Formalization in strategic analysis is not a clerical notation wrapper added aft
 
 ## 2. Inherited Foundations
 
-- **From Report A (`A-ONT`):** Players, actions vs. complete contingent strategies, ordinal vs. cardinal vNM utility, best-response correspondences, dominance, and equilibrium registers.
-- **From Report B (`B-EPI`):** Information axes (perfect/imperfect, complete/incomplete, symmetric/asymmetric, public/private), information sets, belief hierarchies, Harsanyi type spaces, and equilibrium refinements.
+- **From [Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium) (`A-ONT`):** Players, actions vs. complete contingent strategies, ordinal vs. cardinal vNM utility, best-response correspondences, dominance, and equilibrium registers.
+- **From [Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems) (`B-EPI`):** Information axes (perfect/imperfect, complete/incomplete, symmetric/asymmetric, public/private), information sets, belief hierarchies, Harsanyi type spaces, and equilibrium refinements.
 
 Report C translates these primitives into **representational judgment**: encoding real strategic conflicts cleanly without erasing timing, agency, observability, or hidden types.
 
@@ -688,17 +688,17 @@ The single highest-leverage habit in modelcraft is the **Second Rendering Rule**
 
 | Concept | Report C Treatment | Deepened In |
 |---|---|---|
-| Subgame Perfection, Backward Induction & Commitment Devices | Extensive-form foundation | **Report D** (Sequential Strategy and Dynamic Commitment) |
-| Two-Level Coalitions & Bargaining Protocols | Fractured-actor preview | **Report E** (Bargaining, Coalition Pressure, and Surplus Division) |
-| Direct Mechanisms, Message Spaces & Rule Engineering | Institutions-as-rules distinction | **Report G** (Mechanism Design and Institutional Engineering) |
-| Network Graphs & Adjacency Matrices | Multi-agent topology preview | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
-| Full Five-Layer Validation & Applied Reconstruction | Second-Rendering discipline | **Report K** (System Reconstruction and Applied Strategic Method) |
+| Subgame Perfection, Backward Induction & Commitment Devices | Extensive-form foundation | **[Report D](../by-report/d-sequential-strategy-and-dynamic-commitment.md)** (Sequential Strategy and Dynamic Commitment) |
+| Two-Level Coalitions & Bargaining Protocols | Fractured-actor preview | **[Report E](../by-report/e-bargaining-coalition-pressure-and-surplus-division.md)** (Bargaining, Coalition Pressure, and Surplus Division) |
+| Direct Mechanisms, Message Spaces & Rule Engineering | Institutions-as-rules distinction | **[Report G](../by-report/g-mechanism-design-and-institutional-engineering.md)** (Mechanism Design and Institutional Engineering) |
+| Network Graphs & Adjacency Matrices | Multi-agent topology preview | **[Report I](../by-report/i-networked-games-externalities-and-systemic-inefficiency.md)** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Full Five-Layer Validation & Applied Reconstruction | Second-Rendering discipline | **[Report K](../by-report/k-system-reconstruction-and-applied-strategic-method.md)** (System Reconstruction and Applied Strategic Method) |
 
 ---
 
 ## 13. Source Conflict Map
 
-- **Fable / Conceptual Minimalism vs. High-Fidelity Simulation:** Ariel Rubinstein and David Kreps emphasize parsimonious formal fables that isolate one clean causal mechanism; computational and operations-research modelers push toward rich agent-based or digital-twin simulations. **Canon Integration:** Start with the minimal formal fable (Report C) to identify the causal core and equilibrium geometry, then scale up to multi-agent simulation or digital twins (Report K) only once the structural mechanisms are understood—never substitute black-box simulation complexity for analytical clarity.
+- **Fable / Conceptual Minimalism vs. High-Fidelity Simulation:** Ariel Rubinstein and David Kreps emphasize parsimonious formal fables that isolate one clean causal mechanism; computational and operations-research modelers push toward rich agent-based or digital-twin simulations. **Canon Integration:** Start with the minimal formal fable (Report C) to identify the causal core and equilibrium geometry, then scale up to multi-agent simulation or digital twins ([Report K](../by-report/k-system-reconstruction-and-applied-strategic-method.md)) only once the structural mechanisms are understood—never substitute black-box simulation complexity for analytical clarity.
 - **Discrete Toy Models vs. Continuous Game Formulations:** Discrete `2 × 2` games maximize pedagogical clarity but can obscure smooth reaction curves and continuous-time cooperation dynamics. **Canon Integration:** Use discrete forms to expose dominance and credibility traps, and move to continuous action/state spaces whenever marginal trade-offs (pricing, capacity, effort, congestion) carry the load.
 
 ---
@@ -718,7 +718,7 @@ The single highest-leverage habit in modelcraft is the **Second Rendering Rule**
 
 ## 15. What Report C Gives the Canon
 
-Report C closes **Volume I (Foundations of Strategic Reality)** by converting the ontology of Report A and the epistemic structures of Report B into disciplined **modelcraft**. With primitives, beliefs, and formalization locked in, Volume II (Reports D–G) moves into the major operating domains of time, bargaining, repetition, and institutional engineering.
+Report C closes **Volume I (Foundations of Strategic Reality)** by converting the ontology of [Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium) and the epistemic structures of [Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems) into disciplined **modelcraft**. With primitives, beliefs, and formalization locked in, Volume II (Reports D–G) moves into the major operating domains of time, bargaining, repetition, and institutional engineering.
 
 ---
 

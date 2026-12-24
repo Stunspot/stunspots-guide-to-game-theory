@@ -1,3 +1,38 @@
+---
+type: Reference
+title: "A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium"
+description: "Establishes the ontological primitives of strategic interdependence: players, actions vs. strategies, ordinal vs. cardinal utility, dominance, best responses, four senses of equilibrium, and verified 2x2 canonical geometries."
+tags:
+  - game-theory
+  - strategic-systems
+  - ontology
+  - equilibrium
+  - dominance
+  - utility
+  - a-ont
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039265"
+    title: "Stunspot's Guide to Game Theory (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report A (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Game Theory"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "A"
+x-cd-artifact-id: "A-ONT"
+x-cd-volume: "Volume 1. A-C — Foundations of Strategic Reality"
+x-cd-tier: "Tier 1"
+---
+
 # A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium
 
 ## 1. Abstract
@@ -79,7 +114,7 @@ Across the canon, game theory operates in **four distinct analytical registers**
 | **Predictive** | *What will agents actually do?* | Forecast calibrated with behavioral/learning limits | Mistaking idealized NE for guaranteed human play |
 | **Diagnostic / Interpretive** | *What hidden game makes this mess stable?* | Identification of Nash traps and incentive geometry | Post-hoc rationalization by inventing arbitrary utilities |
 | **Normative / Advisory** | *What should this player do against rational rivals?* | Best-response strategy, dominance check, commitment move | Assuming rivals are hyper-rational when they are Level-k |
-| **Design / Governance** | *What rules make the desired outcome self-enforcing?* | Mechanism/rule architecture (deepened in Report G) | Moralizing behavior instead of altering incentives |
+| **Design / Governance** | *What rules make the desired outcome self-enforcing?* | Mechanism/rule architecture (deepened in [Report G](./g-mechanism-design-and-institutional-engineering.md)) | Moralizing behavior instead of altering incentives |
 
 ---
 
@@ -207,14 +242,14 @@ Every strategic analyst should hold four baseline `2 × 2` payoff geometries in 
 
 | Concept | Report A Treatment | Deepened In |
 |---|---|---|
-| Beliefs, Common Knowledge, Incomplete Information | Ontological preview | **Report B** (Equilibrium and Information) |
-| Matrices, Trees, Information Sets, Type Spaces | Anchor `2 × 2` examples | **Report C** (Strategic Representation and Formalization) |
-| Timing, Subgame Perfection, Credible Commitments | Entry-deterrence preview | **Report D** (Sequential Strategy and Dynamic Commitment) |
-| Surplus Division, Coalitions, Core & Shapley | Non-cooperative boundary | **Report E** (Bargaining, Coalition Pressure, and Surplus Division) |
-| Repeated PD, Discounting & Folk Theorem | One-shot PD baseline | **Report F** (Repeated Interaction, Reputation, and the Shadow of the Future) |
-| Designing Rules & Incentive Compatibility | Design register introduction | **Report G** (Mechanism Design and Institutional Engineering) |
-| Selection Without Deliberation | Rational-player baseline | **Report H** (Evolutionary and Population Game Dynamics) |
-| Inverse Diagnosis of Persistent Traps | Diagnostic register foundation | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Beliefs, Common Knowledge, Incomplete Information | Ontological preview | **[Report B](./b-equilibrium-and-information.md)** (Equilibrium and Information) |
+| Matrices, Trees, Information Sets, Type Spaces | Anchor `2 × 2` examples | **[Report C](./c-strategic-representation-and-formalization.md)** (Strategic Representation and Formalization) |
+| Timing, Subgame Perfection, Credible Commitments | Entry-deterrence preview | **[Report D](./d-sequential-strategy-and-dynamic-commitment.md)** (Sequential Strategy and Dynamic Commitment) |
+| Surplus Division, Coalitions, Core & Shapley | Non-cooperative boundary | **[Report E](./e-bargaining-coalition-pressure-and-surplus-division.md)** (Bargaining, Coalition Pressure, and Surplus Division) |
+| Repeated PD, Discounting & Folk Theorem | One-shot PD baseline | **[Report F](./f-repeated-interaction-reputation-and-the-shadow-of-the-future.md)** (Repeated Interaction, Reputation, and the Shadow of the Future) |
+| Designing Rules & Incentive Compatibility | Design register introduction | **[Report G](./g-mechanism-design-and-institutional-engineering.md)** (Mechanism Design and Institutional Engineering) |
+| Selection Without Deliberation | Rational-player baseline | **[Report H](./h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Inverse Diagnosis of Persistent Traps | Diagnostic register foundation | **[Report J](./j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
 
 **Scope Limits:** Where cognitive bounds are extreme, preferences shift rapidly mid-interaction through trauma or identity contagion, or players continually rewrite the rules themselves, static one-shot equilibrium becomes thin and must hand off to behavioral, evolutionary, or institutional-ecology lenses (Reports D, H, K, and L).
 
@@ -223,7 +258,7 @@ Every strategic analyst should hold four baseline `2 × 2` payoff geometries in 
 ## 13. Source Conflict Map
 
 - **Rational-Choice Idealization vs. Behavioral Realism:** Classical non-cooperative theory assumes hyper-rational expected-utility maximizers; behavioral game theory (Camerer, Kahneman, Tversky) documents framing effects, loss aversion, social preferences, and shallow Level-k depth. **Canon Integration:** Keep classical equilibrium as the structural benchmark that exposes incentive geometry, then layer behavioral depth and cognitive bounds explicitly when predicting live human play (Reports D, H, and K).
-- **Non-Cooperative Methodological Individualism vs. Cooperative Coalition Primitives:** Cooperative theory models binding coalition agreements directly; non-cooperative theory demands micro-foundations showing why agreements self-enforce. **Canon Integration:** Use non-cooperative self-enforcement as the default test of durability, and bridge to cooperative benchmarks (Nash Bargaining, Core, Shapley Value) via the Nash Program in Report E.
+- **Non-Cooperative Methodological Individualism vs. Cooperative Coalition Primitives:** Cooperative theory models binding coalition agreements directly; non-cooperative theory demands micro-foundations showing why agreements self-enforce. **Canon Integration:** Use non-cooperative self-enforcement as the default test of durability, and bridge to cooperative benchmarks (Nash Bargaining, Core, Shapley Value) via the Nash Program in [Report E](./e-bargaining-coalition-pressure-and-surplus-division.md).
 
 ---
 
@@ -242,7 +277,7 @@ Every strategic analyst should hold four baseline `2 × 2` payoff geometries in 
 
 ## 15. What Report A Gives the Canon
 
-Report A provides the **Strategic Constitution**: the invariant vocabulary of players, strategies, cardinal utility, dominance, best responses, equilibrium senses, and analytical registers. Every later report inherits this geometry—first adding beliefs and hidden information in Report B, then formalizing representations in Report C.
+Report A provides the **Strategic Constitution**: the invariant vocabulary of players, strategies, cardinal utility, dominance, best responses, equilibrium senses, and analytical registers. Every later report inherits this geometry—first adding beliefs and hidden information in [Report B](./b-equilibrium-and-information.md), then formalizing representations in [Report C](./c-strategic-representation-and-formalization.md).
 
 ---
 

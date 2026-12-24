@@ -109,7 +109,7 @@ Across the canon, game theory operates in **four distinct analytical registers**
 | **Predictive** | *What will agents actually do?* | Forecast calibrated with behavioral/learning limits | Mistaking idealized NE for guaranteed human play |
 | **Diagnostic / Interpretive** | *What hidden game makes this mess stable?* | Identification of Nash traps and incentive geometry | Post-hoc rationalization by inventing arbitrary utilities |
 | **Normative / Advisory** | *What should this player do against rational rivals?* | Best-response strategy, dominance check, commitment move | Assuming rivals are hyper-rational when they are Level-k |
-| **Design / Governance** | *What rules make the desired outcome self-enforcing?* | Mechanism/rule architecture (deepened in Report G) | Moralizing behavior instead of altering incentives |
+| **Design / Governance** | *What rules make the desired outcome self-enforcing?* | Mechanism/rule architecture (deepened in [Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes)) | Moralizing behavior instead of altering incentives |
 
 ---
 
@@ -237,14 +237,14 @@ Every strategic analyst should hold four baseline `2 × 2` payoff geometries in 
 
 | Concept | Report A Treatment | Deepened In |
 |---|---|---|
-| Beliefs, Common Knowledge, Incomplete Information | Ontological preview | **Report B** (Equilibrium and Information) |
-| Matrices, Trees, Information Sets, Type Spaces | Anchor `2 × 2` examples | **Report C** (Strategic Representation and Formalization) |
-| Timing, Subgame Perfection, Credible Commitments | Entry-deterrence preview | **Report D** (Sequential Strategy and Dynamic Commitment) |
-| Surplus Division, Coalitions, Core & Shapley | Non-cooperative boundary | **Report E** (Bargaining, Coalition Pressure, and Surplus Division) |
-| Repeated PD, Discounting & Folk Theorem | One-shot PD baseline | **Report F** (Repeated Interaction, Reputation, and the Shadow of the Future) |
-| Designing Rules & Incentive Compatibility | Design register introduction | **Report G** (Mechanism Design and Institutional Engineering) |
-| Selection Without Deliberation | Rational-player baseline | **Report H** (Evolutionary and Population Game Dynamics) |
-| Inverse Diagnosis of Persistent Traps | Diagnostic register foundation | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Beliefs, Common Knowledge, Incomplete Information | Ontological preview | **[Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems)** (Equilibrium and Information) |
+| Matrices, Trees, Information Sets, Type Spaces | Anchor `2 × 2` examples | **[Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces)** (Strategic Representation and Formalization) |
+| Timing, Subgame Perfection, Credible Commitments | Entry-deterrence preview | **[Report D](#d-sequential-strategy-and-dynamic-commitment--timing-credibility-and-subgame-structure)** (Sequential Strategy and Dynamic Commitment) |
+| Surplus Division, Coalitions, Core & Shapley | Non-cooperative boundary | **[Report E](#e-bargaining-coalition-pressure-and-surplus-division--strategic-settlement-under-conflict-and-mutual-dependence)** (Bargaining, Coalition Pressure, and Surplus Division) |
+| Repeated PD, Discounting & Folk Theorem | One-shot PD baseline | **[Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability)** (Repeated Interaction, Reputation, and the Shadow of the Future) |
+| Designing Rules & Incentive Compatibility | Design register introduction | **[Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes)** (Mechanism Design and Institutional Engineering) |
+| Selection Without Deliberation | Rational-player baseline | **[Report H](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation)** (Evolutionary and Population Game Dynamics) |
+| Inverse Diagnosis of Persistent Traps | Diagnostic register foundation | **[Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)** (Strategic Failure and Diagnostic Analysis) |
 
 **Scope Limits:** Where cognitive bounds are extreme, preferences shift rapidly mid-interaction through trauma or identity contagion, or players continually rewrite the rules themselves, static one-shot equilibrium becomes thin and must hand off to behavioral, evolutionary, or institutional-ecology lenses (Reports D, H, K, and L).
 
@@ -253,7 +253,7 @@ Every strategic analyst should hold four baseline `2 × 2` payoff geometries in 
 ## 13. Source Conflict Map
 
 - **Rational-Choice Idealization vs. Behavioral Realism:** Classical non-cooperative theory assumes hyper-rational expected-utility maximizers; behavioral game theory (Camerer, Kahneman, Tversky) documents framing effects, loss aversion, social preferences, and shallow Level-k depth. **Canon Integration:** Keep classical equilibrium as the structural benchmark that exposes incentive geometry, then layer behavioral depth and cognitive bounds explicitly when predicting live human play (Reports D, H, and K).
-- **Non-Cooperative Methodological Individualism vs. Cooperative Coalition Primitives:** Cooperative theory models binding coalition agreements directly; non-cooperative theory demands micro-foundations showing why agreements self-enforce. **Canon Integration:** Use non-cooperative self-enforcement as the default test of durability, and bridge to cooperative benchmarks (Nash Bargaining, Core, Shapley Value) via the Nash Program in Report E.
+- **Non-Cooperative Methodological Individualism vs. Cooperative Coalition Primitives:** Cooperative theory models binding coalition agreements directly; non-cooperative theory demands micro-foundations showing why agreements self-enforce. **Canon Integration:** Use non-cooperative self-enforcement as the default test of durability, and bridge to cooperative benchmarks (Nash Bargaining, Core, Shapley Value) via the Nash Program in [Report E](#e-bargaining-coalition-pressure-and-surplus-division--strategic-settlement-under-conflict-and-mutual-dependence).
 
 ---
 
@@ -272,7 +272,7 @@ Every strategic analyst should hold four baseline `2 × 2` payoff geometries in 
 
 ## 15. What Report A Gives the Canon
 
-Report A provides the **Strategic Constitution**: the invariant vocabulary of players, strategies, cardinal utility, dominance, best responses, equilibrium senses, and analytical registers. Every later report inherits this geometry—first adding beliefs and hidden information in Report B, then formalizing representations in Report C.
+Report A provides the **Strategic Constitution**: the invariant vocabulary of players, strategies, cardinal utility, dominance, best responses, equilibrium senses, and analytical registers. Every later report inherits this geometry—first adding beliefs and hidden information in [Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems), then formalizing representations in [Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces).
 
 ---
 
@@ -294,13 +294,13 @@ Report A provides the **Strategic Constitution**: the invariant vocabulary of pl
 
 ## 1. Abstract
 
-Report B deepens the foundational ontology of Report A by treating **equilibrium and information as one coupled system**. In transparent, complete-information environments, equilibrium is a clean fixed point; in real strategic life, stability depends on what players observe, what they infer about hidden types, how deeply their belief hierarchies synchronize, and how off-path surprises are interpreted. Covering information partitions, higher-order beliefs, Aumann's Agreement Theorem, the Electronic Mail Game, Harsanyi's Bayesian transformation, Perfect Bayesian and Sequential Equilibria, signaling, screening, the Intuitive Criterion, Global Games, and epistemic foundations, Report B equips models with the `B-EPI` Information & Belief Regime Tag.
+Report B deepens the foundational ontology of [Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium) by treating **equilibrium and information as one coupled system**. In transparent, complete-information environments, equilibrium is a clean fixed point; in real strategic life, stability depends on what players observe, what they infer about hidden types, how deeply their belief hierarchies synchronize, and how off-path surprises are interpreted. Covering information partitions, higher-order beliefs, Aumann's Agreement Theorem, the Electronic Mail Game, Harsanyi's Bayesian transformation, Perfect Bayesian and Sequential Equilibria, signaling, screening, the Intuitive Criterion, Global Games, and epistemic foundations, Report B equips models with the `B-EPI` Information & Belief Regime Tag.
 
 ---
 
 ## 2. Inherited Foundations
 
-From **Report A (`A-ONT`)**, this report inherits players, actions vs. complete contingent strategies, cardinal vNM utility, best-response correspondences, and Nash equilibrium as a candidate rest-state of mutual strategic fit.
+From **[Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium) (`A-ONT`)**, this report inherits players, actions vs. complete contingent strategies, cardinal vNM utility, best-response correspondences, and Nash equilibrium as a candidate rest-state of mutual strategic fit.
 
 Report B adds the epistemic layer: **equilibrium without information is sterile** (ignoring the inferential labor required to compute best responses), while **information without equilibrium is unanchored** (data means nothing until you know how strategic agents generate, conceal, and interpret signals).
 
@@ -482,17 +482,17 @@ In `2 × 2` coordination games with binary actions, as private noise vanishes (`
 
 | Concept | Report B Treatment | Deepened In |
 |---|---|---|
-| Drawing Trees, Information Sets & Type Spaces | Conceptual definitions | **Report C** (Strategic Representation and Formalization) |
-| Subgame Perfection, Credibility & Reputation Loops | Solution-concept hierarchy | **Report D** (Sequential Strategy) & **Report F** (Repeated Interaction) |
-| Auction Design, Screening Menus & Wilson Doctrine | IPV First-Price & Rothschild–Stiglitz anchors | **Report G** (Mechanism Design and Institutional Engineering) |
-| Learning Dynamics Replacing Hyper-Rational Epistemics | Computational complexity critique | **Report H** (Evolutionary and Population Game Dynamics) |
-| Contaminated Telemetry & Diagnostic Inversion | Signal noise vs. equilibrium inference | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Drawing Trees, Information Sets & Type Spaces | Conceptual definitions | **[Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces)** (Strategic Representation and Formalization) |
+| Subgame Perfection, Credibility & Reputation Loops | Solution-concept hierarchy | **[Report D](#d-sequential-strategy-and-dynamic-commitment--timing-credibility-and-subgame-structure)** (Sequential Strategy) & **[Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability)** (Repeated Interaction) |
+| Auction Design, Screening Menus & Wilson Doctrine | IPV First-Price & Rothschild–Stiglitz anchors | **[Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes)** (Mechanism Design and Institutional Engineering) |
+| Learning Dynamics Replacing Hyper-Rational Epistemics | Computational complexity critique | **[Report H](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation)** (Evolutionary and Population Game Dynamics) |
+| Contaminated Telemetry & Diagnostic Inversion | Signal noise vs. equilibrium inference | **[Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)** (Strategic Failure and Diagnostic Analysis) |
 
 ---
 
 ## 14. Source Conflict Map
 
-- **Equilibrium Refinement Program vs. Empirical Belief Measurement:** Classical theorists refined PBE through Sequential, Intuitive, D1, and Divinity criteria to prune multiplicity; critics note that refinements can yield conflicting predictions across slight game perturbations. **Canon Integration:** Use Sequential Equilibrium and the Intuitive Criterion to kill obviously absurd off-path threats, then resolve remaining multiplicity via empirical belief data, focal points, or institutional rules (Report K).
+- **Equilibrium Refinement Program vs. Empirical Belief Measurement:** Classical theorists refined PBE through Sequential, Intuitive, D1, and Divinity criteria to prune multiplicity; critics note that refinements can yield conflicting predictions across slight game perturbations. **Canon Integration:** Use Sequential Equilibrium and the Intuitive Criterion to kill obviously absurd off-path threats, then resolve remaining multiplicity via empirical belief data, focal points, or institutional rules ([Report K](#k-system-reconstruction-and-applied-strategic-method--modeling-workflow-validation-and-decision-support)).
 - **Common Prior Assumption (CPA) vs. Heterogeneous Priors:** Harsanyi's doctrine argues that rational agents with identical initial information should share priors; behavioral and epistemic critics (Gul, Morris) argue that genuinely differing world models produce real disagreement and speculative trade. **Canon Integration:** Treat CPA as a sharp diagnostic lens (asking *what private data could justify this disagreement?*) while explicitly relaxing CPA when ideological, cultural, or model-specification divergence drives real conflict.
 
 ---
@@ -512,7 +512,7 @@ In `2 × 2` coordination games with binary actions, as private noise vanishes (`
 
 ## 16. What Report B Gives the Canon
 
-Report B builds the **Epistemic Engine** of the canon: distinguishing complete from incomplete information, common knowledge from finite mutual knowledge, signaling from screening, and credible off-path beliefs from arbitrary bluffs. Report C now turns these primitives into disciplined formal modeling craft.
+Report B builds the **Epistemic Engine** of the canon: distinguishing complete from incomplete information, common knowledge from finite mutual knowledge, signaling from screening, and credible off-path beliefs from arbitrary bluffs. [Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces) now turns these primitives into disciplined formal modeling craft.
 
 ---
 
@@ -549,8 +549,8 @@ Formalization in strategic analysis is not a clerical notation wrapper added aft
 
 ## 2. Inherited Foundations
 
-- **From Report A (`A-ONT`):** Players, actions vs. complete contingent strategies, ordinal vs. cardinal vNM utility, best-response correspondences, dominance, and equilibrium registers.
-- **From Report B (`B-EPI`):** Information axes (perfect/imperfect, complete/incomplete, symmetric/asymmetric, public/private), information sets, belief hierarchies, Harsanyi type spaces, and equilibrium refinements.
+- **From [Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium) (`A-ONT`):** Players, actions vs. complete contingent strategies, ordinal vs. cardinal vNM utility, best-response correspondences, dominance, and equilibrium registers.
+- **From [Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems) (`B-EPI`):** Information axes (perfect/imperfect, complete/incomplete, symmetric/asymmetric, public/private), information sets, belief hierarchies, Harsanyi type spaces, and equilibrium refinements.
 
 Report C translates these primitives into **representational judgment**: encoding real strategic conflicts cleanly without erasing timing, agency, observability, or hidden types.
 
@@ -710,17 +710,17 @@ The single highest-leverage habit in modelcraft is the **Second Rendering Rule**
 
 | Concept | Report C Treatment | Deepened In |
 |---|---|---|
-| Subgame Perfection, Backward Induction & Commitment Devices | Extensive-form foundation | **Report D** (Sequential Strategy and Dynamic Commitment) |
-| Two-Level Coalitions & Bargaining Protocols | Fractured-actor preview | **Report E** (Bargaining, Coalition Pressure, and Surplus Division) |
-| Direct Mechanisms, Message Spaces & Rule Engineering | Institutions-as-rules distinction | **Report G** (Mechanism Design and Institutional Engineering) |
-| Network Graphs & Adjacency Matrices | Multi-agent topology preview | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
-| Full Five-Layer Validation & Applied Reconstruction | Second-Rendering discipline | **Report K** (System Reconstruction and Applied Strategic Method) |
+| Subgame Perfection, Backward Induction & Commitment Devices | Extensive-form foundation | **[Report D](#d-sequential-strategy-and-dynamic-commitment--timing-credibility-and-subgame-structure)** (Sequential Strategy and Dynamic Commitment) |
+| Two-Level Coalitions & Bargaining Protocols | Fractured-actor preview | **[Report E](#e-bargaining-coalition-pressure-and-surplus-division--strategic-settlement-under-conflict-and-mutual-dependence)** (Bargaining, Coalition Pressure, and Surplus Division) |
+| Direct Mechanisms, Message Spaces & Rule Engineering | Institutions-as-rules distinction | **[Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes)** (Mechanism Design and Institutional Engineering) |
+| Network Graphs & Adjacency Matrices | Multi-agent topology preview | **[Report I](#i-networked-games-externalities-and-systemic-inefficiency--coordination-failure-congestion-and-the-price-of-anarchy)** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Full Five-Layer Validation & Applied Reconstruction | Second-Rendering discipline | **[Report K](#k-system-reconstruction-and-applied-strategic-method--modeling-workflow-validation-and-decision-support)** (System Reconstruction and Applied Strategic Method) |
 
 ---
 
 ## 13. Source Conflict Map
 
-- **Fable / Conceptual Minimalism vs. High-Fidelity Simulation:** Ariel Rubinstein and David Kreps emphasize parsimonious formal fables that isolate one clean causal mechanism; computational and operations-research modelers push toward rich agent-based or digital-twin simulations. **Canon Integration:** Start with the minimal formal fable (Report C) to identify the causal core and equilibrium geometry, then scale up to multi-agent simulation or digital twins (Report K) only once the structural mechanisms are understood—never substitute black-box simulation complexity for analytical clarity.
+- **Fable / Conceptual Minimalism vs. High-Fidelity Simulation:** Ariel Rubinstein and David Kreps emphasize parsimonious formal fables that isolate one clean causal mechanism; computational and operations-research modelers push toward rich agent-based or digital-twin simulations. **Canon Integration:** Start with the minimal formal fable (Report C) to identify the causal core and equilibrium geometry, then scale up to multi-agent simulation or digital twins ([Report K](#k-system-reconstruction-and-applied-strategic-method--modeling-workflow-validation-and-decision-support)) only once the structural mechanisms are understood—never substitute black-box simulation complexity for analytical clarity.
 - **Discrete Toy Models vs. Continuous Game Formulations:** Discrete `2 × 2` games maximize pedagogical clarity but can obscure smooth reaction curves and continuous-time cooperation dynamics. **Canon Integration:** Use discrete forms to expose dominance and credibility traps, and move to continuous action/state spaces whenever marginal trade-offs (pricing, capacity, effort, congestion) carry the load.
 
 ---
@@ -740,7 +740,7 @@ The single highest-leverage habit in modelcraft is the **Second Rendering Rule**
 
 ## 15. What Report C Gives the Canon
 
-Report C closes **Volume I (Foundations of Strategic Reality)** by converting the ontology of Report A and the epistemic structures of Report B into disciplined **modelcraft**. With primitives, beliefs, and formalization locked in, Volume II (Reports D–G) moves into the major operating domains of time, bargaining, repetition, and institutional engineering.
+Report C closes **Volume I (Foundations of Strategic Reality)** by converting the ontology of [Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium) and the epistemic structures of [Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems) into disciplined **modelcraft**. With primitives, beliefs, and formalization locked in, Volume II (Reports D–G) moves into the major operating domains of time, bargaining, repetition, and institutional engineering.
 
 ---
 
@@ -771,9 +771,9 @@ Report D opens **Volume II (Major Operating Domains)** by introducing **time** a
 
 ## 2. Inherited Foundations
 
-- **From Report A (`A-ONT`):** Players, complete contingent strategies, cardinal utility, best responses, and static Nash equilibrium.
-- **From Report B (`B-EPI`):** Information sets, incomplete information, Perfect Bayesian Equilibrium (PBE), and Sequential Equilibrium.
-- **From Report C (`C-REP`):** Extensive-form game trees, perfect recall, and the Second Rendering Rule (why collapsing a tree into a matrix hides credibility).
+- **From [Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium) (`A-ONT`):** Players, complete contingent strategies, cardinal utility, best responses, and static Nash equilibrium.
+- **From [Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems) (`B-EPI`):** Information sets, incomplete information, Perfect Bayesian Equilibrium (PBE), and Sequential Equilibrium.
+- **From [Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces) (`C-REP`):** Extensive-form game trees, perfect recall, and the Second Rendering Rule (why collapsing a tree into a matrix hides credibility).
 
 Report D asks the central dynamic question: *How does moving along a timeline create power, expose bluffs, and allow players to bind future selves and rivals before future subgames arrive?*
 
@@ -792,7 +792,7 @@ In finite games of perfect information, SPE is found by **backward induction**�
 a*_i(h) ∈ argmax_{a ∈ A_i(h)} u_i(a, σ*_-i | h)
 ```
 
-Returning to Report A's Entry Deterrence payoffs (`Stay Out = (0, 5)`, `(Enter, Accommodate) = (2, 2)`, `(Enter, Fight) = (-1, -1)`):
+Returning to [Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium)'s Entry Deterrence payoffs (`Stay Out = (0, 5)`, `(Enter, Accommodate) = (2, 2)`, `(Enter, Fight) = (-1, -1)`):
 - In the **post-entry subgame**, the Incumbent chooses between `Accommodate (2)` and `Fight (-1)`. Sequential rationality forces `Accommodate`.
 - Rolling `Accommodate → (2, 2)` back to the root, the Entrant compares `Enter (2)` vs. `Stay Out (0)` and chooses `Enter`.
 - **Unique SPE:** `(Enter, Accommodate)`. The static Nash equilibrium `(Stay Out, Fight)` collapses because `Fight` is non-credible once entry occurs.
@@ -877,7 +877,7 @@ Private willpower and cheap promises rarely survive severe temptation. Durable c
 - **Domestic Audience Costs (Fearon 1994):** Making a public ultimatum exposes a political leader to electoral or coalition punishment if they back down—raising the cost of retreat and making deterrence more credible than private backchannel warnings (subject to genuine debate over whether domestic audiences punish inconsistency or policy failure; see Section 13).
 - **Contract-Enforcement Institutions (CEIs):** Sequential exchange (deliver today, pay tomorrow) is a one-sided trust game where the second mover is tempted to renege. Courts, escrow agents, and collateral rewrite post-delivery payoffs so performance becomes the **unique subgame-perfect equilibrium**—converting a fragile trust dilemma into reliable market exchange (note: this creates a unique-SPE cooperation game, not a multi-equilibrium coordination game).
 - **Delegated Technocratic Rules:** Independent central banks, constitutional supermajorities, and automatic fiscal/escrow triggers tie the hands of future policymakers against short-term political time inconsistency (**Kydland & Prescott 1977**).
-- **Reputation as Dynamic Commitment:** In finite multi-stage games such as Selten's **Chain Store Paradox**, even a tiny probability `ε` that an incumbent is a committed tough type makes fighting early entrants sequentially rational to build posterior reputation `μ` (**Kreps & Wilson 1982**; **Milgrom & Roberts 1982**—parallel to **Kreps, Milgrom, Roberts & Wilson 1982** on finitely repeated Prisoner's Dilemma, deepened in Report F).
+- **Reputation as Dynamic Commitment:** In finite multi-stage games such as Selten's **Chain Store Paradox**, even a tiny probability `ε` that an incumbent is a committed tough type makes fighting early entrants sequentially rational to build posterior reputation `μ` (**Kreps & Wilson 1982**; **Milgrom & Roberts 1982**—parallel to **Kreps, Milgrom, Roberts & Wilson 1982** on finitely repeated Prisoner's Dilemma, deepened in [Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability)).
 
 ---
 
@@ -886,7 +886,7 @@ Private willpower and cheap promises rarely survive severe temptation. Durable c
 Backward induction is a sharp benchmark, not a universal law of human psychology:
 - **The Centipede Game & Limited Backward Induction:** Two players alternate choosing *Continue* (growing a pot) or *Take* (claiming the larger share and ending play). Pure backward induction predicts *Take* on move 1; in laboratories, human subjects continue for several rounds (**McKelvey & Palfrey 1992**). Even tiny uncertainty about whether an opponent has altruistic preferences or shallow lookahead makes continuing rational.
 - **Level-k and Cognitive Hierarchy Theory (Nagel 1995; Camerer, Ho & Chong 2004):** Real players vary in reasoning depth (`Level-0` instinctive/salient anchor; `Level-1` best-responds to `Level-0`; `Level-2` best-responds to a mixture of `L0` and `L1`). Empirical estimates across beauty-contest and strategic games typically center around mean depth `τ ≈ 1.5–2.5`, far below infinite induction.
-- **Computational Complexity Bounds:** Backward induction on an *explicitly enumerated* finite perfect-information tree runs in **linear time** in the size of the tree. Computational intractability arises when trees are **succinctly / implicitly defined** with exponential depth (generalized sequential board games are **PSPACE-hard/complete**) or involve imperfect information and chance, forcing real agents and algorithms to rely on heuristics, pruning, and learning dynamics (Report H).
+- **Computational Complexity Bounds:** Backward induction on an *explicitly enumerated* finite perfect-information tree runs in **linear time** in the size of the tree. Computational intractability arises when trees are **succinctly / implicitly defined** with exponential depth (generalized sequential board games are **PSPACE-hard/complete**) or involve imperfect information and chance, forcing real agents and algorithms to rely on heuristics, pruning, and learning dynamics ([Report H](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation)).
 
 ---
 
@@ -951,11 +951,11 @@ Backward induction is a sharp benchmark, not a universal law of human psychology
 
 | Concept | Report D Treatment | Deepened In |
 |---|---|---|
-| Alternating-Offer Bargaining, Patience & Outside Options | Sequential timing foundation | **Report E** (Bargaining, Coalition Pressure, and Surplus Division) |
-| Indefinitely Repeated Games, Reputation Renewal & Penal Codes | Chain-store preview | **Report F** (Repeated Interaction, Reputation, and the Shadow of the Future) |
-| Designing Contractual Rules, Escrows & Screening Menus | CEI commitment foundation | **Report G** (Mechanism Design and Institutional Engineering) |
-| Evolutionary Sunk-Cost Persistence & Heuristic Learning | Behavioral boundary | **Report H** (Evolutionary and Population Game Dynamics) |
-| Diagnosing Commitment Traps & Endgame Collapse | Credibility diagnostics | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Alternating-Offer Bargaining, Patience & Outside Options | Sequential timing foundation | **[Report E](#e-bargaining-coalition-pressure-and-surplus-division--strategic-settlement-under-conflict-and-mutual-dependence)** (Bargaining, Coalition Pressure, and Surplus Division) |
+| Indefinitely Repeated Games, Reputation Renewal & Penal Codes | Chain-store preview | **[Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability)** (Repeated Interaction, Reputation, and the Shadow of the Future) |
+| Designing Contractual Rules, Escrows & Screening Menus | CEI commitment foundation | **[Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes)** (Mechanism Design and Institutional Engineering) |
+| Evolutionary Sunk-Cost Persistence & Heuristic Learning | Behavioral boundary | **[Report H](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation)** (Evolutionary and Population Game Dynamics) |
+| Diagnosing Commitment Traps & Endgame Collapse | Credibility diagnostics | **[Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)** (Strategic Failure and Diagnostic Analysis) |
 
 ---
 
@@ -981,7 +981,7 @@ Backward induction is a sharp benchmark, not a universal law of human psychology
 
 ## 16. What Report D Gives the Canon
 
-Report D gives the canon **temporal sharpness**: the discipline to distinguish bluffs from commitments, first-mover leverage from second-mover reactivity, and willpower from externalized rules. Report E now applies this sequential machinery directly to **bargaining, coalitions, and surplus division**.
+Report D gives the canon **temporal sharpness**: the discipline to distinguish bluffs from commitments, first-mover leverage from second-mover reactivity, and willpower from externalized rules. [Report E](#e-bargaining-coalition-pressure-and-surplus-division--strategic-settlement-under-conflict-and-mutual-dependence) now applies this sequential machinery directly to **bargaining, coalitions, and surplus division**.
 
 ---
 
@@ -1015,10 +1015,10 @@ Bargaining occupies the exact intersection of cooperation and conflict: parties 
 
 ## 2. Inherited Foundations
 
-- **From Report A (`A-ONT`):** Cardinal vNM utility (positive affine invariance), Pareto frontier vs. Nash equilibrium, and strategic interdependence.
-- **From Report B (`B-EPI`):** Incomplete information about reservation values, signaling, and screening under asymmetric types.
-- **From Report C (`C-REP`):** Fractured coalitions vs. unitary actors and representation of institutional ratification rules.
-- **From Report D (`D-SEQ`):** Subgame Perfect Equilibrium (SPE), backward induction, first-mover commitment, and credible vs. non-credible threats.
+- **From [Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium) (`A-ONT`):** Cardinal vNM utility (positive affine invariance), Pareto frontier vs. Nash equilibrium, and strategic interdependence.
+- **From [Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems) (`B-EPI`):** Incomplete information about reservation values, signaling, and screening under asymmetric types.
+- **From [Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces) (`C-REP`):** Fractured coalitions vs. unitary actors and representation of institutional ratification rules.
+- **From [Report D](#d-sequential-strategy-and-dynamic-commitment--timing-credibility-and-subgame-structure) (`D-SEQ`):** Subgame Perfect Equilibrium (SPE), backward induction, first-mover commitment, and credible vs. non-credible threats.
 
 Report E governs how **the cost of no deal**, **relative patience**, **exit credibility**, and **coalition veto structure** jointly dictate the division of cooperative surplus.
 
@@ -1188,10 +1188,10 @@ Why do rational actors endure costly strikes, lawsuits, deadlocks, or wars when 
 
 | Concept | Report E Treatment | Deepened In |
 |---|---|---|
-| Indefinite Relational Contracts & Reputational Enforcement | Bargaining agreement stability preview | **Report F** (Repeated Interaction, Reputation, and the Shadow of the Future) |
-| Bilateral Trade Impossibility (Myerson–Satterthwaite) & Auctions | Incomplete-info bargaining boundary | **Report G** (Mechanism Design and Institutional Engineering) |
-| Evolutionary Emergence of `50/50` Fairness Focal Points | Behavioral bargaining note | **Report H** (Evolutionary and Population Game Dynamics) |
-| Diagnosing Hidden Veto Players & Ratification Traps | Two-Level Game foundation | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Indefinite Relational Contracts & Reputational Enforcement | Bargaining agreement stability preview | **[Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability)** (Repeated Interaction, Reputation, and the Shadow of the Future) |
+| Bilateral Trade Impossibility (Myerson–Satterthwaite) & Auctions | Incomplete-info bargaining boundary | **[Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes)** (Mechanism Design and Institutional Engineering) |
+| Evolutionary Emergence of `50/50` Fairness Focal Points | Behavioral bargaining note | **[Report H](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation)** (Evolutionary and Population Game Dynamics) |
+| Diagnosing Hidden Veto Players & Ratification Traps | Two-Level Game foundation | **[Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)** (Strategic Failure and Diagnostic Analysis) |
 
 ---
 
@@ -1216,7 +1216,7 @@ Why do rational actors endure costly strikes, lawsuits, deadlocks, or wars when 
 
 ## 17. What Report E Gives the Canon
 
-Report E provides the **Architecture of Settlement**: exact formulas for patience and fallback leverage, coalitional blocking discipline (Core, Shapley, Two-Level win-sets), and a diagnostic taxonomy of bargaining failure. Report F now extends interaction across **indefinitely repeated play, monitoring regimes, reputation, and relational contracts**.
+Report E provides the **Architecture of Settlement**: exact formulas for patience and fallback leverage, coalitional blocking discipline (Core, Shapley, Two-Level win-sets), and a diagnostic taxonomy of bargaining failure. [Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability) now extends interaction across **indefinitely repeated play, monitoring regimes, reputation, and relational contracts**.
 
 ---
 
@@ -1250,10 +1250,10 @@ One-shot strategic conflicts trap rational players in mutual defection; repeated
 
 ## 2. Inherited Foundations
 
-- **From Report A (`A-ONT`):** One-shot Prisoner's Dilemma (`T > R > P > S`), dominant-strategy Nash traps, and cardinal utility.
-- **From Report B (`B-EPI`):** Public vs. private signals, incomplete-information types, and Bayesian belief updating.
-- **From Report D (`D-SEQ`):** Subgame Perfect Equilibrium (SPE), backward induction, and credible vs. non-credible punishment.
-- **From Report E (`E-BRG`):** Inside vs. outside options and surplus-sharing stability.
+- **From [Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium) (`A-ONT`):** One-shot Prisoner's Dilemma (`T > R > P > S`), dominant-strategy Nash traps, and cardinal utility.
+- **From [Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems) (`B-EPI`):** Public vs. private signals, incomplete-information types, and Bayesian belief updating.
+- **From [Report D](#d-sequential-strategy-and-dynamic-commitment--timing-credibility-and-subgame-structure) (`D-SEQ`):** Subgame Perfect Equilibrium (SPE), backward induction, and credible vs. non-credible punishment.
+- **From [Report E](#e-bargaining-coalition-pressure-and-surplus-division--strategic-settlement-under-conflict-and-mutual-dependence) (`E-BRG`):** Inside vs. outside options and surplus-sharing stability.
 
 Report F answers how cooperation, restraint, and unwritten relational norms self-enforce **without external courts**—and exactly why they unravel when horizons shorten, monitoring blurs, or noise sparks retaliation spirals.
 
@@ -1272,7 +1272,7 @@ The **discount factor `δ ∈ (0, 1)`** encodes two distinct forces simultaneous
 2. **Continuation Probability:** The probability `p_cont` that the relationship survives into the next period (combining both: `δ_eff = p_cont / (1 + r)`).
 
 ### Verified Cooperation Threshold in the Infinitely Repeated Prisoner's Dilemma
-Using Report A's canonical PD payoffs (`T = 5` Temptation, `R = 3` Reward, `P = 1` Punishment, `S = 0` Sucker) under **Grim Trigger** (cooperate until any defection occurs, then play `D` forever):
+Using [Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium)'s canonical PD payoffs (`T = 5` Temptation, `R = 3` Reward, `P = 1` Punishment, `S = 0` Sucker) under **Grim Trigger** (cooperate until any defection occurs, then play `D` forever):
 - **Value of Perpetual Cooperation:** `V_C = R / (1 - δ)`.
 - **Value of One-Shot Deviation Followed by Permanent `(D, D)`:** `V_D = T + δ · P / (1 - δ)`.
 - **Self-Enforcement Condition (`V_C ≥ V_D`):**
@@ -1418,10 +1418,10 @@ Organizations run on **relational contracts**—informal, self-enforcing agreeme
 
 | Concept | Report F Treatment | Deepened In |
 |---|---|---|
-| Formal Mechanisms, Escrows & Braided Contracts | Relational vs. formal boundary | **Report G** (Mechanism Design and Institutional Engineering) |
-| Population-Level TFT/WSLS Evolution & Network Reciprocity | Bilateral repeated-strategy anchor | **Report H** (Evolutionary and Population Game Dynamics) |
-| Networked Algorithmic Collusion & Supply-Chain Shadows | Bilateral & oligopoly monitoring | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
-| Diagnosing Endgame Collapse & Post-Award Leakage | Pathologies of repeated play | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Formal Mechanisms, Escrows & Braided Contracts | Relational vs. formal boundary | **[Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes)** (Mechanism Design and Institutional Engineering) |
+| Population-Level TFT/WSLS Evolution & Network Reciprocity | Bilateral repeated-strategy anchor | **[Report H](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation)** (Evolutionary and Population Game Dynamics) |
+| Networked Algorithmic Collusion & Supply-Chain Shadows | Bilateral & oligopoly monitoring | **[Report I](#i-networked-games-externalities-and-systemic-inefficiency--coordination-failure-congestion-and-the-price-of-anarchy)** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Diagnosing Endgame Collapse & Post-Award Leakage | Pathologies of repeated play | **[Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)** (Strategic Failure and Diagnostic Analysis) |
 
 ---
 
@@ -1447,7 +1447,7 @@ Organizations run on **relational contracts**—informal, self-enforcing agreeme
 
 ## 16. What Report F Gives the Canon
 
-Report F supplies the **Temporal Enforcement Engine**: exact patience thresholds, monitoring-regime architecture, reputation dynamics, and relational contract discipline. Report G now pivots from analyzing given repeated rules to **actively engineering institutions via Mechanism Design**.
+Report F supplies the **Temporal Enforcement Engine**: exact patience thresholds, monitoring-regime architecture, reputation dynamics, and relational contract discipline. [Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes) now pivots from analyzing given repeated rules to **actively engineering institutions via Mechanism Design**.
 
 ---
 
@@ -1487,7 +1487,7 @@ Report G closes **Volume II** by inverting game theory from passive analysis int
 ## 2. Inherited Foundations
 
 - **From Reports A & C (`A-ONT`, `C-REP`):** Strategic primitives, Nash traps, and elevating institutions out of payoff constants into explicit rules and players.
-- **From Report B (`B-EPI`):** Incomplete-information types, Bayesian Nash Equilibrium, single-crossing, signaling, and screening.
+- **From [Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems) (`B-EPI`):** Incomplete-information types, Bayesian Nash Equilibrium, single-crossing, signaling, and screening.
 - **From Reports D–F (`D-SEQ`, `E-BRG`, `F-REP`):** Credible commitment, outside options (Individual Rationality), and repeated relational enforcement.
 
 Report G formalizes the canon's core engineering premise: **persistent institutional dysfunction is usually a mechanism-design bug, not a character defect**—stop exhorting agents to act against their best responses and redesign the rule-set instead.
@@ -1678,10 +1678,10 @@ Formal mechanisms live inside legal, administrative, and social reality. Five pr
 
 | Concept | Report G Treatment | Deepened In |
 |---|---|---|
-| Spontaneous Order Without a Central Designer | Top-down engineered contrast | **Report H** (Evolutionary and Population Game Dynamics) |
-| Congestion Pricing, Price of Anarchy & Network Externalities | Allocation & matching toolkit | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
-| Diagnosing Workflow Mismatch & Metric Corruption | Pre-flight failure audit | **Report J** (Strategic Failure and Diagnostic Analysis) |
-| Institutional Drift, Layering & Long-Run Ecological Fitness | Static mechanism architecture | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Spontaneous Order Without a Central Designer | Top-down engineered contrast | **[Report H](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation)** (Evolutionary and Population Game Dynamics) |
+| Congestion Pricing, Price of Anarchy & Network Externalities | Allocation & matching toolkit | **[Report I](#i-networked-games-externalities-and-systemic-inefficiency--coordination-failure-congestion-and-the-price-of-anarchy)** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Diagnosing Workflow Mismatch & Metric Corruption | Pre-flight failure audit | **[Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)** (Strategic Failure and Diagnostic Analysis) |
+| Institutional Drift, Layering & Long-Run Ecological Fitness | Static mechanism architecture | **[Report L](#l-institutional-evolution-and-strategic-ecology--long-run-adaptation-succession-and-civilizational-stability)** (Institutional Evolution and Strategic Ecology) |
 
 ---
 
@@ -1879,7 +1879,7 @@ Sparse, clustered neighborhoods sustain cooperation far more easily than dense a
 ## 9. Organizational Routines and Multi-Agent Reinforcement Learning (MARL)
 
 - **Organizational Routines as Replicators (Nelson & Winter 1982):** Firms are not unitary calculators; they are bundles of habitual **routines**—standard operating procedures acting as organizational "genes." Routines stabilize internal truces and encode tacit skill, while market competition selects among firms carrying different routine bundles and drives trial-and-error search when performance falls below aspiration.
-- **MARL as Evolutionary Dynamics (Bloembergen et al. 2015):** Multi-agent reinforcement learners (Q-learning, policy gradient, fictitious self-play) update policies iteratively from local rewards without explicit belief hierarchies. Their learning dynamics map directly onto evolutionary dynamics—meaning MARL collectives can converge to Nash equilibria, fall into Bad-RPS cycles, lock into risk-dominant traps, or autonomously discover tacit collusion (Report F).
+- **MARL as Evolutionary Dynamics (Bloembergen et al. 2015):** Multi-agent reinforcement learners (Q-learning, policy gradient, fictitious self-play) update policies iteratively from local rewards without explicit belief hierarchies. Their learning dynamics map directly onto evolutionary dynamics—meaning MARL collectives can converge to Nash equilibria, fall into Bad-RPS cycles, lock into risk-dominant traps, or autonomously discover tacit collusion ([Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability)).
 
 ---
 
@@ -1944,9 +1944,9 @@ Sparse, clustered neighborhoods sustain cooperation far more easily than dense a
 
 | Concept | Report H Treatment | Deepened In |
 |---|---|---|
-| Network Graphs, Congestion, Cascades & Spectral Eigenvalues | Assortment & clustering preview (`b/c > k`) | **Report I** (Networked Games, Externalities, and Systemic Inefficiency) |
-| Diagnosing Locked-In Traps & Organizational Routine Inertia | Routine evolution baseline | **Report J** (Strategic Failure and Diagnostic Analysis) |
-| Multi-Level Selection Among Institutions & Governance Regimes | Strategy-level evolution | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Network Graphs, Congestion, Cascades & Spectral Eigenvalues | Assortment & clustering preview (`b/c > k`) | **[Report I](#i-networked-games-externalities-and-systemic-inefficiency--coordination-failure-congestion-and-the-price-of-anarchy)** (Networked Games, Externalities, and Systemic Inefficiency) |
+| Diagnosing Locked-In Traps & Organizational Routine Inertia | Routine evolution baseline | **[Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)** (Strategic Failure and Diagnostic Analysis) |
+| Multi-Level Selection Among Institutions & Governance Regimes | Strategy-level evolution | **[Report L](#l-institutional-evolution-and-strategic-ecology--long-run-adaptation-succession-and-civilizational-stability)** (Institutional Evolution and Strategic Ecology) |
 
 ---
 
@@ -1972,7 +1972,7 @@ Sparse, clustered neighborhoods sustain cooperation far more easily than dense a
 
 ## 17. What Report H Gives the Canon
 
-Report H adds the **Spontaneous-Order Engine** to the canon: explaining how norms, organizational routines, signaling codes, and algorithmic behaviors stabilize, cycle, or tip across populations without central design. Report I now opens the explicit geometry of **networks, externalities, congestion, cascades, and the Price of Anarchy**.
+Report H adds the **Spontaneous-Order Engine** to the canon: explaining how norms, organizational routines, signaling codes, and algorithmic behaviors stabilize, cycle, or tip across populations without central design. [Report I](#i-networked-games-externalities-and-systemic-inefficiency--coordination-failure-congestion-and-the-price-of-anarchy) now opens the explicit geometry of **networks, externalities, congestion, cascades, and the Price of Anarchy**.
 
 ---
 
@@ -2011,7 +2011,7 @@ In real economic, technical, and social systems, agents rarely interact in an an
 
 - **From Reports A & C (`A-ONT`, `C-REP`):** Best responses, Nash traps, and representation choice (why an undirected solvency graph misses directed liquidity runs or overlapping-portfolio fire sales).
 - **From Reports F & G (`F-REP`, `G-MEC`):** Repeated relational restraint, matching-market thickness/congestion, and Pigouvian/pricing levers.
-- **From Report H (`H-EVO`):** Structured-population assortment (`b / c > k`) and population tipping points.
+- **From [Report H](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation) (`H-EVO`):** Structured-population assortment (`b / c > k`) and population tipping points.
 
 Report I asks: *How does the topology of interdependence—graph edges, congestion curves, hubs, and multiplex layers—turn locally rational choices into catastrophic systemic inefficiency or explosive cascades?*
 
@@ -2118,7 +2118,7 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 
 ## 7. Supply-Chain Bottlenecks and Algorithmic Network Governance
 
-- **Strategic Bottlenecks in Supply Chains:** Physical supply networks are coupled strategic games, not passive pipes. Upstream suppliers often refuse to expand capacity rapidly during transient demand surges because they anticipate future layoff and idle-capex losses (**shadow of the future** from Report F)—imposing a structural ramping speed limit that cash alone cannot dissolve without long-term take-or-pay commitments or shared risk buffers.
+- **Strategic Bottlenecks in Supply Chains:** Physical supply networks are coupled strategic games, not passive pipes. Upstream suppliers often refuse to expand capacity rapidly during transient demand surges because they anticipate future layoff and idle-capex losses (**shadow of the future** from [Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability))—imposing a structural ramping speed limit that cash alone cannot dissolve without long-term take-or-pay commitments or shared risk buffers.
 - **Hub Amplification & Algorithmic Collectives:** In networked platforms populated by adaptive pricing or recommendation algorithms, central hubs act as synchronization focal points: changes to a single high-centrality agent's policy propagate across the entire graph. Governing multi-agent networks requires **external architectural controls** (audit ledgers, rate limits, congestion pricing, Sybil-resistant identity) rather than hoping local prompts prevent emergent collusion or cascades.
 
 ---
@@ -2184,10 +2184,10 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 
 | Concept | Report I Treatment | Deepened In |
 |---|---|---|
-| Evolutionary Clustering & Finite Moran Fixation | Cross-reference to `b/c > k` | **Report H** (Evolutionary and Population Game Dynamics) |
-| Inverse Inference of Hidden Graphs ("Dark Hubs") & Failure Forensics | Topology-as-amplifier foundation | **Report J** (Strategic Failure and Diagnostic Analysis) |
-| Digital-Twin Stress-Testing & Model Validation | Supply-chain & network simulation preview | **Report K** (System Reconstruction and Applied Strategic Method) |
-| Institutional Ecosystems, Platform Lock-In & Succession | Network-effects foundation | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Evolutionary Clustering & Finite Moran Fixation | Cross-reference to `b/c > k` | **[Report H](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation)** (Evolutionary and Population Game Dynamics) |
+| Inverse Inference of Hidden Graphs ("Dark Hubs") & Failure Forensics | Topology-as-amplifier foundation | **[Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)** (Strategic Failure and Diagnostic Analysis) |
+| Digital-Twin Stress-Testing & Model Validation | Supply-chain & network simulation preview | **[Report K](#k-system-reconstruction-and-applied-strategic-method--modeling-workflow-validation-and-decision-support)** (System Reconstruction and Applied Strategic Method) |
+| Institutional Ecosystems, Platform Lock-In & Succession | Network-effects foundation | **[Report L](#l-institutional-evolution-and-strategic-ecology--long-run-adaptation-succession-and-civilizational-stability)** (Institutional Evolution and Strategic Ecology) |
 
 ---
 
@@ -2213,7 +2213,7 @@ In interbank and clearing networks (**Eisenberg & Noe 2001**; **Allen & Gale 200
 
 ## 15. What Report I Gives the Canon
 
-Report I provides the **Topological & Externality Engine**: quantifying exactly how graph structure, congestion convexity, peer spillovers, and multiplex contagion degrade or stabilize decentralized systems. Report J closes Volume III by turning the entire canon backward into **forensic failure diagnosis**.
+Report I provides the **Topological & Externality Engine**: quantifying exactly how graph structure, congestion convexity, peer spillovers, and multiplex contagion degrade or stabilize decentralized systems. [Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction) closes Volume III by turning the entire canon backward into **forensic failure diagnosis**.
 
 ---
 
@@ -2419,7 +2419,7 @@ When a visible model fails to explain observed wreckage, probe six recurring bli
 9. Check **Network Topology** for Braess traps, free-riding, hubs, or multiplex contagion.
 10. Build the **ACH Matrix**, eliminating hypotheses via disconfirming evidence and logging gaps.
 11. State **Identifiability Limits** and any discriminating observation needed.
-12. Propose the **Minimal Strategic Lever** for modeling and validation in Report K.
+12. Propose the **Minimal Strategic Lever** for modeling and validation in [Report K](#k-system-reconstruction-and-applied-strategic-method--modeling-workflow-validation-and-decision-support).
 
 ---
 
@@ -2427,15 +2427,15 @@ When a visible model fails to explain observed wreckage, probe six recurring bli
 
 | Concept | Report J Treatment | Deepened In |
 |---|---|---|
-| Formal Model Selection, Validation & Decision Support | Hands off diagnosed hidden game & minimal lever | **Report K** (System Reconstruction and Applied Strategic Method) |
-| Long-Run Institutional Drift, Hollowing & Succession | Static / episodic failure diagnosis | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Formal Model Selection, Validation & Decision Support | Hands off diagnosed hidden game & minimal lever | **[Report K](#k-system-reconstruction-and-applied-strategic-method--modeling-workflow-validation-and-decision-support)** (System Reconstruction and Applied Strategic Method) |
+| Long-Run Institutional Drift, Hollowing & Succession | Static / episodic failure diagnosis | **[Report L](#l-institutional-evolution-and-strategic-ecology--long-run-adaptation-succession-and-civilizational-stability)** (Institutional Evolution and Strategic Ecology) |
 
 ---
 
 ## 15. Source Conflict Map
 
 - **Rational-Reconstruction Lens vs. Cognitive/Organizational Error:** Inverse game theory starts from the methodological wager that persistent bad outcomes are best responses to hidden incentives; organizational psychologists counter that real failures often stem from genuine blunders, bounded cognition, or communication accidents. **Canon Integration:** Put *both* hidden-incentive hypotheses and operational/bounded-cognition hypotheses inside the same ACH matrix—let disconfirming evidence decide rather than assuming omniscience or incompetence by fiat.
-- **Equilibrium-Only Inversion vs. Trajectory-Based Inversion:** Static equilibrium inversion suffers severe non-identifiability; observing off-equilibrium adaptation after shocks or policy pilots sharpens preference recovery dramatically. **Canon Integration:** Whenever stakes justify it, pair passive diagnostic audits with small controlled pilots or historical shock comparisons (Report K).
+- **Equilibrium-Only Inversion vs. Trajectory-Based Inversion:** Static equilibrium inversion suffers severe non-identifiability; observing off-equilibrium adaptation after shocks or policy pilots sharpens preference recovery dramatically. **Canon Integration:** Whenever stakes justify it, pair passive diagnostic audits with small controlled pilots or historical shock comparisons ([Report K](#k-system-reconstruction-and-applied-strategic-method--modeling-workflow-validation-and-decision-support)).
 
 ---
 
@@ -2478,7 +2478,7 @@ Report J closes **Volume III (Constraint and Specialization Layers)** by turning
 
 ## 1. Abstract
 
-Report K opens **Volume IV (Diagnostic and Execution Layers)** by turning Report J's forensic diagnosis into an executable, falsifiable, decision-ready strategic model. Real-world strategic modeling fails at two opposite extremes: under-specified stories that hide behind fluent prose, and over-fitted simulations that collapse into pseudo-precision. Synthesizing controlled omission (**Gabaix & Laibson 2008**; **Rubinstein 2012**), the **Second Rendering Rule**, counterfactual intervention comparison, a **five-layer validation hierarchy** (Face, Internal/Mathematical, Cross-Model, External/Historical, and Out-of-Sample Predictive), Lakatosian and strategic-expert falsification, and **decision-support artifacts with Progressive Disclosure of Uncertainty**, Report K equips assistants with the `K-VAL` Reconstruction, Validation & Decision-Support Packet.
+Report K opens **Volume IV (Diagnostic and Execution Layers)** by turning [Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)'s forensic diagnosis into an executable, falsifiable, decision-ready strategic model. Real-world strategic modeling fails at two opposite extremes: under-specified stories that hide behind fluent prose, and over-fitted simulations that collapse into pseudo-precision. Synthesizing controlled omission (**Gabaix & Laibson 2008**; **Rubinstein 2012**), the **Second Rendering Rule**, counterfactual intervention comparison, a **five-layer validation hierarchy** (Face, Internal/Mathematical, Cross-Model, External/Historical, and Out-of-Sample Predictive), Lakatosian and strategic-expert falsification, and **decision-support artifacts with Progressive Disclosure of Uncertainty**, Report K equips assistants with the `K-VAL` Reconstruction, Validation & Decision-Support Packet.
 
 ---
 
@@ -2486,7 +2486,7 @@ Report K opens **Volume IV (Diagnostic and Execution Layers)** by turning Report
 
 - **From Reports A–C (`A-ONT`, `B-EPI`, `C-REP`):** Strategic primitives, epistemic regimes, controlled omission, fractured-coalition boundaries, and representational translation across matrices, trees, type spaces, and state-transition models.
 - **From Reports D–I (`D-SEQ`, `E-BRG`, `F-REP`, `G-MEC`, `H-EVO`, `I-NET`):** Domain mechanisms for sequential credibility, bargaining leverage, repeated relational enforcement, mechanism design, population dynamics, and networked externalities.
-- **From Report J (`J-DIA`):** Systemic-state classification (Trap / Metastable / Collapse), triadic layer separation, ACH competing-hypothesis ranking, Goodhart-aware telemetry, and candidate minimal levers.
+- **From [Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction) (`J-DIA`):** Systemic-state classification (Trap / Metastable / Collapse), triadic layer separation, ACH competing-hypothesis ranking, Goodhart-aware telemetry, and candidate minimal levers.
 
 Report K governs the bridge from **diagnosis** (*what hidden game explains the failure?*) to **validated intervention** (*how do we model, test, compare, communicate, and monitor the fix without fooling ourselves?*).
 
@@ -2505,7 +2505,7 @@ An applied strategic model is not judged by how many equations or variables it p
 7. **Predictive Precision:** Sharp enough to rank candidate interventions and define concrete operational trigger thresholds.
 
 ### The Abstraction Trade-Off in Applied Reconstruction
-Remember Report C's **Standard of Controlled Omission** and **abstraction pathologies**: adding detail does not monotonically improve accuracy. An over-parameterized model can fit every historical quirk while predicting future interventions horribly. Lock three abstraction boundaries explicitly before running comparative statics:
+Remember [Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces)'s **Standard of Controlled Omission** and **abstraction pathologies**: adding detail does not monotonically improve accuracy. An over-parameterized model can fit every historical quirk while predicting future interventions horribly. Lock three abstraction boundaries explicitly before running comparative statics:
 - **Player Granularity:** Keep unitary unless internal coalition incentives or veto points (`E-BRG`, `J-DIA`) alter the target lever.
 - **Action & Time Granularity:** Use discrete moves for qualitative dominance/credibility traps; move to continuous choices or state transitions whenever marginal pricing, congestion convexity, or gradual accumulation drives the outcome.
 - **Second Rendering Parity:** Re-render every high-stakes model in a second form (e.g., Normal → Extensive, Static → Repeated, Unitary → Two-Level) to confirm that the recommended intervention does not vanish under a different camera angle.
@@ -2527,7 +2527,7 @@ An intervention is valid only if it alters the equilibrium **after** rational or
 ### Simulation, Wargaming, and Digital Twins (When Earned)
 When analytic closed-form models hit multi-agent, nonlinear, or network complexity (e.g., supply-chain ramping limits, multiplex financial shocks, or multi-stage auctions), pair the minimal analytic core with **stress-testing environments**:
 - **Tabletop Strategic Wargames:** Reveal human Level-k heuristics, coalition vetoes, and relational hesitations (such as suppliers refusing to hire for transient demand surges) that sterile equations omit.
-- **Controlled Micro-Pilots / Natural Experiments:** Generate genuine **off-equilibrium trajectory data** that resolves Report J's inverse identifiability problem before system-wide rollout.
+- **Controlled Micro-Pilots / Natural Experiments:** Generate genuine **off-equilibrium trajectory data** that resolves [Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)'s inverse identifiability problem before system-wide rollout.
 - **Validated Digital Twins:** Data-driven operational replicas updated with live telemetry—valuable strictly when their behavioral assumptions are calibrated against historical shocks rather than assumed static.
 
 ---
@@ -2647,11 +2647,11 @@ Deployment does not end modeling—because agents adapt to the new game (`A-ONT`
 
 | Concept | Report K Treatment | Deepened In |
 |---|---|---|
-| Representational Camera & Controlled Omission | Applied inside end-to-end modeling workflow | **Report C** (Strategic Representation and Formalization) |
-| Forensic Diagnosis & ACH Matrix | Ingested as Step 2 input (`J-DIA`) | **Report J** (Strategic Failure and Diagnostic Analysis) |
-| Long-Run Institutional Fitness, Drift, Succession & Full Canon Execution | Hands off validated single-intervention packets (`K-VAL`) | **Report L** (Institutional Evolution and Strategic Ecology) |
+| Representational Camera & Controlled Omission | Applied inside end-to-end modeling workflow | **[Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces)** (Strategic Representation and Formalization) |
+| Forensic Diagnosis & ACH Matrix | Ingested as Step 2 input (`J-DIA`) | **[Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)** (Strategic Failure and Diagnostic Analysis) |
+| Long-Run Institutional Fitness, Drift, Succession & Full Canon Execution | Hands off validated single-intervention packets (`K-VAL`) | **[Report L](#l-institutional-evolution-and-strategic-ecology--long-run-adaptation-succession-and-civilizational-stability)** (Institutional Evolution and Strategic Ecology) |
 
-**Scope Limits:** Applied modeling loses traction when decision authority is absent, preferences shift chaotically under acute crisis or symbolic politics, or rapid endogenous rule-rewriting outruns validation cycles—handing off to Report L's long-run ecological lens.
+**Scope Limits:** Applied modeling loses traction when decision authority is absent, preferences shift chaotically under acute crisis or symbolic politics, or rapid endogenous rule-rewriting outruns validation cycles—handing off to [Report L](#l-institutional-evolution-and-strategic-ecology--long-run-adaptation-succession-and-civilizational-stability)'s long-run ecological lens.
 
 ---
 
@@ -2677,7 +2677,7 @@ Deployment does not end modeling—because agents adapt to the new game (`A-ONT`
 
 ## 15. What Report K Gives the Canon
 
-Report K supplies the **Applied Modeling & Validation Workbench**: converting Report J's forensic diagnosis into verified, falsifiable, trigger-governed decision support (`K-VAL`). Report L now closes Volume IV and the entire canon—expanding to **long-run institutional evolution and strategic ecology**, and uniting Reports A through K into **one coherent runtime execution and governance architecture**.
+Report K supplies the **Applied Modeling & Validation Workbench**: converting [Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)'s forensic diagnosis into verified, falsifiable, trigger-governed decision support (`K-VAL`). [Report L](#l-institutional-evolution-and-strategic-ecology--long-run-adaptation-succession-and-civilizational-stability) now closes Volume IV and the entire canon—expanding to **long-run institutional evolution and strategic ecology**, and uniting Reports A through K into **one coherent runtime execution and governance architecture**.
 
 ---
 
@@ -2710,7 +2710,7 @@ Across eleven preceding reports, the canon constructed a complete strategic tool
 - **Volume III (H–J):** Population dynamics (`H-EVO`), network externalities and cascades (`I-NET`), and inverse forensic diagnosis (`J-DIA`).
 - **Volume IV Opening (K):** Applied reconstruction, five-layer validation, and trigger-governed decision support (`K-VAL`).
 
-Without a long-run ecological lens, a brilliant intervention built in Report K can still be quietly eroded by **institutional drift, veto layering, incumbent capture, or technological substrate shifts**. And without a unified execution layer, an assistant loading this canon risks either **ignoring the machinery altogether** (collapsing back into generic motive-talk) or **dumping twelve reports of strategic bureaucracy onto a simple question**. Report L solves both problems at once.
+Without a long-run ecological lens, a brilliant intervention built in [Report K](#k-system-reconstruction-and-applied-strategic-method--modeling-workflow-validation-and-decision-support) can still be quietly eroded by **institutional drift, veto layering, incumbent capture, or technological substrate shifts**. And without a unified execution layer, an assistant loading this canon risks either **ignoring the machinery altogether** (collapsing back into generic motive-talk) or **dumping twelve reports of strategic bureaucracy onto a simple question**. Report L solves both problems at once.
 
 ---
 
@@ -2766,7 +2766,7 @@ Institutional survival is not synonymous with rigidity. Distinguish five respons
 ### Path Dependence, Lock-In, and Competitive Succession
 Suboptimal institutions routinely outlive superior blueprints through **increasing returns and path dependence** (**Arthur 1989**; **Pierson 2000**): installed-base switching costs, network externalities (`I-NET`), collective legitimacy narratives, and entrenched veto coalitions (`E-BRG`).
 
-When displacement finally occurs, challengers seldom beat incumbents head-on with identical economics. They win via **Counterpositioning** (**Helmer 2016**): adopting a superior institutional or business model that incumbents **rationally refuse to imitate** because copying it would cannibalize their existing high-margin revenues or fracture their Level-II coalition (as in Kodak's film-vs.-digital trap, Report J). Platform challengers commonly sequence succession through *selective piggybacking* on incumbent rails → *parallel bundling* → *selective coopetition* → *ecosystem displacement*.
+When displacement finally occurs, challengers seldom beat incumbents head-on with identical economics. They win via **Counterpositioning** (**Helmer 2016**): adopting a superior institutional or business model that incumbents **rationally refuse to imitate** because copying it would cannibalize their existing high-margin revenues or fracture their Level-II coalition (as in Kodak's film-vs.-digital trap, [Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction)). Platform challengers commonly sequence succession through *selective piggybacking* on incumbent rails → *parallel bundling* → *selective coopetition* → *ecosystem displacement*.
 
 ### Substrate Shifts, Legitimacy, and Quiet Hollowing
 - **Substrate Shifts (Human Bureaucracy → Algorithmic Governance):** Institutions can fail with zero internal scandal simply because the **informational substrate** underneath them changes. Software-defined platforms, real-time digital twins, and automated enforcement compress transaction costs and standardize execution—yet introduce **opacity, automated scale-error, Goodhart metric collapse, and blurred accountability** unless governance mechanisms evolve alongside the technical stack.
@@ -2811,17 +2811,17 @@ Report L binds all twelve reports of *Stunspot's Guide to Game Theory* into **on
 
 | Canon ID | Operational Artifact | Owning Report | Runtime Tier | Core Failure Mode Prevented |
 |---|---|---|---|---|
-| `A-ONT` | **Strategic Field & Payoff Frame** | Report A | Tier 1 (Always-On) | Atomistic error, motive-talk, ordinal/cardinal math errors, multiplicity blindness |
-| `B-EPI` | **Information & Belief Regime Tag** | Report B | Tier 1 (Always-On) | CKR→Nash confusion, private-signal coordination illusions, broken signals, unchecked off-path beliefs |
-| `C-REP` | **Representational Camera & Second-Rendering Audit** | Report C | Tier 1 (Always-On) | Collapsed timing, Unitary Actor Fallacy, Nature-overloading, silent imperfect recall |
-| `D-SEQ` | **Sequential Credibility & Commitment Audit** | Report D | Tier 2 (Domain Lens) | Incredible bluffs, blanket first-mover myths, present-bias naivete, over-binding rigidity |
-| `E-BRG` | **Bargaining Surplus & Leverage Profile** | Report E | Tier 2 (Domain Lens) | Inside/outside option conflation (OOP), Level-II ratification traps, empty-core neglect, holdout/hold-up swap |
-| `F-REP` | **Repeated-Interaction & Relational Stability Card** | Report F | Tier 2 (Domain Lens) | Endgame unraveling, noise echo spirals, Friedman/minmax confusion, renegotiation collapse |
-| `G-MEC` | **Mechanism Design Specification Sheet** | Report G | Tier 2 (Domain Lens) | Blind VCG prescription, impossibility violations, knife-edge BIC, Sybil & workflow blindness |
-| `H-EVO` | **Population & Evolutionary Dynamics Profile** | Report H | Tier 2 (Domain Lens) | One-shot PD `1/3`-Law errors, well-mixed blindness, missing RPS cycles & risk-dominant lock-in |
-| `I-NET` | **Network Externality & Cascade Diagnostic** | Report I | Tier 2 (Domain Lens) | Braess capacity traps, PoA/PoS conflation, single-layer fire-sale blindness, spectral blowups |
-| `J-DIA` | **Strategic Failure & Competing-Hypotheses Dossier** | Report J | Tier 3 (Forensic Gate) | Narrative substitution, identifiability overclaiming, symptom whack-a-mole, Goodhart blindness |
-| `K-VAL` | **Reconstruction, Validation & Decision-Support Packet** | Report K | Tier 3 (Decision Gate) | Unverified math, pseudo-precision, single-point forecast illusions, post-launch drift |
+| `A-ONT` | **Strategic Field & Payoff Frame** | [Report A](#a-the-geometry-of-strategic-conflict--an-ontology-of-incentives-interdependence-and-equilibrium) | Tier 1 (Always-On) | Atomistic error, motive-talk, ordinal/cardinal math errors, multiplicity blindness |
+| `B-EPI` | **Information & Belief Regime Tag** | [Report B](#b-equilibrium-and-information--stability-beliefs-and-strategic-knowledge-systems) | Tier 1 (Always-On) | CKR→Nash confusion, private-signal coordination illusions, broken signals, unchecked off-path beliefs |
+| `C-REP` | **Representational Camera & Second-Rendering Audit** | [Report C](#c-strategic-representation-and-formalization--modeling-strategic-reality-with-matrices-trees-information-sets-and-type-spaces) | Tier 1 (Always-On) | Collapsed timing, Unitary Actor Fallacy, Nature-overloading, silent imperfect recall |
+| `D-SEQ` | **Sequential Credibility & Commitment Audit** | [Report D](#d-sequential-strategy-and-dynamic-commitment--timing-credibility-and-subgame-structure) | Tier 2 (Domain Lens) | Incredible bluffs, blanket first-mover myths, present-bias naivete, over-binding rigidity |
+| `E-BRG` | **Bargaining Surplus & Leverage Profile** | [Report E](#e-bargaining-coalition-pressure-and-surplus-division--strategic-settlement-under-conflict-and-mutual-dependence) | Tier 2 (Domain Lens) | Inside/outside option conflation (OOP), Level-II ratification traps, empty-core neglect, holdout/hold-up swap |
+| `F-REP` | **Repeated-Interaction & Relational Stability Card** | [Report F](#f-repeated-interaction-reputation-and-the-shadow-of-the-future--cooperation-punishment-and-relational-stability) | Tier 2 (Domain Lens) | Endgame unraveling, noise echo spirals, Friedman/minmax confusion, renegotiation collapse |
+| `G-MEC` | **Mechanism Design Specification Sheet** | [Report G](#g-mechanism-design-and-institutional-engineering--designing-rules-so-incentives-produce-desired-outcomes) | Tier 2 (Domain Lens) | Blind VCG prescription, impossibility violations, knife-edge BIC, Sybil & workflow blindness |
+| `H-EVO` | **Population & Evolutionary Dynamics Profile** | [Report H](#h-evolutionary-and-population-game-dynamics--strategy-without-deliberation) | Tier 2 (Domain Lens) | One-shot PD `1/3`-Law errors, well-mixed blindness, missing RPS cycles & risk-dominant lock-in |
+| `I-NET` | **Network Externality & Cascade Diagnostic** | [Report I](#i-networked-games-externalities-and-systemic-inefficiency--coordination-failure-congestion-and-the-price-of-anarchy) | Tier 2 (Domain Lens) | Braess capacity traps, PoA/PoS conflation, single-layer fire-sale blindness, spectral blowups |
+| `J-DIA` | **Strategic Failure & Competing-Hypotheses Dossier** | [Report J](#j-strategic-failure-and-diagnostic-analysis--hidden-incentives-fragility-and-system-reconstruction) | Tier 3 (Forensic Gate) | Narrative substitution, identifiability overclaiming, symptom whack-a-mole, Goodhart blindness |
+| `K-VAL` | **Reconstruction, Validation & Decision-Support Packet** | [Report K](#k-system-reconstruction-and-applied-strategic-method--modeling-workflow-validation-and-decision-support) | Tier 3 (Decision Gate) | Unverified math, pseudo-precision, single-point forecast illusions, post-launch drift |
 | `L-ECO` | **Institutional Fitness & Ecology Prognosis Card** | Report L | Tier 2–3 (Long-Run Lens) | Mistaking lock-in for health, ignoring drift/layering/counterpositioning, substrate blindness |
 
 **Anti-Bureaucracy Rule:** Never force an assistant to emit all twelve cards on a query. Hold Tier 1 backstage, activate **only the 1–3 Tier 2/3 lenses justified by live structural signals**, and write crisp, natural decision prose unless the user asks for full formal records.

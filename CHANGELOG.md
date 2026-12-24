@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.2 — 2026-12-24
+
+Open Knowledge Format (OKF) v0.3 native bundle adoption, inter-report concept graph cross-linking, and deterministic build/parity verification across all packs and manifests.
+
+- **OKF v0.3 Native Knowledge Bundle (`knowledge-packs/by-report/`):**
+  - Established `knowledge-packs/by-report/` as the self-contained OKF v0.3 bundle root (`index.md` with `okf_version: "0.3"`, `title`, `description`, `license: CC-BY-4.0`, and `x-cd-*` canon identifiers; `log.md` chronological update history without frontmatter).
+  - Kept `compiled-packs/` and `omnibus/` strictly outside the OKF bundle root so OKF-aware agents never double-ingest derived packaging tiers.
+  - Added conformant YAML 1.2 frontmatter (`type: Reference` for foundational/domain canons `A`–`I` and `type: Playbook` for diagnostic/validation/execution workflows `J`–`L`, plus `title`, `description`, `tags`, `status: stable`, `generated`, `verified`, internal canon `sources` provenance edges + Zenodo DOI + Primary Anchor Bibliography scope descriptors, and `x-cd-*` extension keys) to all 12 source reports (`A`–`L`).
+  - Converted 107 standalone inter-report prose mentions across `A`–`L` into standard relative Markdown links (`./<slug>.md`), forming a traversable OKF v0.3 concept graph (61 frontmatter provenance edges + 107 body links).
+  - Verified zero errors, zero warnings, and zero info findings under upstream `open-knowledge-format` `validate.py --strict` and clean indexing under `scan.py`.
+- **Deterministic Build & Parity Enforcement (`scripts/build_and_verify.py`):**
+  - Added `scripts/build_and_verify.py` (`--build` / `--check`) to deterministically regenerate `knowledge-packs/by-report/index.md`, all 4 `compiled-packs/*.md`, and `omnibus/knowledge-game-theory-omnibus.md` directly from the 12 canonical source reports—stripping YAML frontmatter cleanly, rewriting in-file links to GFM anchors (`#...`) and cross-volume links to `../by-report/...`, and enforcing pure LF (`\n`) line endings.
+  - Reconciled all counts, verified KB sizes (`326 KB` source reports, `305 KB` compiled packs, `308 KB` omnibus), and version metadata (`v1.2`, `2026-12-24`) across `manifest.json`, `MANIFEST.md`, `CITATION.cff`, `STATUS.md`, `README.md`, `knowledge-packs/README.md`, and `docs/*.md`.
+
 ## v1.1 — 2026-12-22
 
 Comprehensive mathematical, game-theoretic, epistemic-hygiene, citation, packaging, and architectural unification pass across all 12 source reports, 4 compiled packs, omnibus, docs, and repository metadata.

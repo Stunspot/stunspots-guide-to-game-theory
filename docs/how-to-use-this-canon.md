@@ -7,7 +7,7 @@ description: "Step-by-step workflow for loading, framing, smoke-testing, and tro
 
 *Stunspot's Guide to Game Theory* is optimized for model-facing use. Treat it as a structured strategic-reasoning substrate: a corpus that helps an AI system reason about incentives, equilibrium, commitment, bargaining, mechanism design, evolutionary dynamics, networks, failure diagnosis, reconstruction, and institutional evolution.
 
-For most AI/RAG systems, start with the **compiled packs** in [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-game-theory/tree/main/knowledge-packs/compiled-packs) (`4` files, `297 KB` total), or download the full repository archive from the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-game-theory/releases/latest).
+For most manual AI/RAG uploads, start with the **compiled packs** in [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-game-theory/tree/main/knowledge-packs/compiled-packs) (`4` files, `305 KB` total), or download the full repository archive from the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-game-theory/releases/latest). For **OKF v0.3** agents (`okf-consume` / `scan.py`), point directly at the self-contained bundle root [`knowledge-packs/by-report/`](https://github.com/Stunspot/stunspots-guide-to-game-theory/tree/main/knowledge-packs/by-report).
 
 ---
 
@@ -15,9 +15,9 @@ For most AI/RAG systems, start with the **compiled packs** in [`knowledge-packs/
 
 | Format | Files | Total Size | Per-File Range | Best For | Trade-off |
 |---|---:|---:|---:|---|---|
-| [Compiled packs](https://github.com/Stunspot/stunspots-guide-to-game-theory/tree/main/knowledge-packs/compiled-packs) | 4 | 297 KB | 51 KB – 99 KB | Recommended default for AI Projects, RAG systems, and long-context assistants. | Best balance of four-volume structure and upload simplicity. |
-| [Source reports](https://github.com/Stunspot/stunspots-guide-to-game-theory/tree/main/knowledge-packs/by-report) | 12 | 294 KB | 21 KB – 28 KB | Canonical source units for precise retrieval, selective upload, file-level citation, editing, and source repair. | Highest file count; requires the tool to preserve sequence metadata. |
-| [Omnibus](https://github.com/Stunspot/stunspots-guide-to-game-theory/tree/main/knowledge-packs/omnibus) | 1 | 297 KB | 297 KB | One-file import, local archive, full-corpus search, and strong long-context systems. | Larger single context object; weaker file-level granularity unless chunked by heading. |
+| [Compiled packs](https://github.com/Stunspot/stunspots-guide-to-game-theory/tree/main/knowledge-packs/compiled-packs) | 4 | 305 KB | 52 KB – 102 KB | Recommended default for manual uploads into AI Projects, RAG systems, and long-context assistants. | Best balance of four-volume structure and upload simplicity. |
+| [Source reports (OKF v0.3)](https://github.com/Stunspot/stunspots-guide-to-game-theory/tree/main/knowledge-packs/by-report) | 12 (+ `index.md`, `log.md`) | 326 KB | 23 KB – 32 KB | Canonical OKF v0.3 bundle for agent graph traversal, precise retrieval, selective upload, file-level citation, editing, and source repair. | Highest file count; designed for OKF consumers and metadata-aware pipelines. |
+| [Omnibus](https://github.com/Stunspot/stunspots-guide-to-game-theory/tree/main/knowledge-packs/omnibus) | 1 | 308 KB | 308 KB | One-file import, local archive, full-corpus search, and strong long-context systems. | Larger single context object; weaker file-level granularity unless chunked by heading. |
 
 Do not look for reports in `docs/`. The `docs/` directory is navigation and GitHub Pages guidance. The canonical source-report corpus lives in `knowledge-packs/by-report/`.
 
@@ -40,7 +40,7 @@ Successful loading means the assistant retrieves and applies relevant strategic 
 
 | Symptom | What to Check | Recovery Move |
 |---|---|---|
-| Upload rejected, times out, or silently truncates a volume | Platform file-size, token, or chunk limits. | Step down cleanly: **Omnibus (`297 KB`)** → **Compiled Packs (`51–99 KB`)** → **Individual Report (`21–28 KB`)** in `knowledge-packs/by-report/`. |
+| Upload rejected, times out, or silently truncates a volume | Platform file-size, token, or chunk limits. | Step down cleanly: **Omnibus (`308 KB`)** → **Compiled Packs (`52–102 KB`)** → **Individual Report (`23–32 KB`)** in `knowledge-packs/by-report/`. |
 | Model ignores the canon and falls back to motive speculation | Diffuse retrieval across too many files, missing routing prompt, or `docs/` navigation pages uploaded instead of corpus files. | Remove `docs/` pages from knowledge uploads, load only the 1–2 relevant volumes or reports, and name the target lens directly (e.g., *"apply Report J (`J-DIA`) ACH and Report E (`E-BRG`) outside-option check"*). |
 | Output dumps all twelve artifact cards or buries the answer in jargon | Missing proportional routing rule. | Enforce Report L's **Anti-Bureaucracy Rule** and **Strategic Decision-Delta Test**: keep Tier 1 silent backstage, activate only 1–3 earned lenses, and strip any formalism that does not change the math or action. |
 | Duplicate or conflicting doctrine retrieved | Multiple packaging tiers (such as compiled packs plus omnibus) were uploaded into one workspace without deduplication. | Keep only one packaging tier in the workspace. If a compiled pack and a source report ever disagree, `knowledge-packs/by-report/` is authoritative. |
@@ -75,7 +75,7 @@ Read **L** when evaluating institutional fitness, lock-in, drift, counterpositio
 
 ### Recommended default workflow
 
-1. Upload all four files from [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-game-theory/tree/main/knowledge-packs/compiled-packs) (`297 KB` total).
+1. Upload all four files from [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-game-theory/tree/main/knowledge-packs/compiled-packs) (`305 KB` total), or point an OKF v0.3 agent directly at `knowledge-packs/by-report/`.
 2. Add `MANIFEST.md` and `manifest.json` if your system benefits from explicit file maps.
 3. Tell the model that compiled packs are convenience bundles, while source reports in `knowledge-packs/by-report/` remain the canonical individual units.
 4. Preserve report codes (`A` through `L`) and Canon Artifact IDs (`A-ONT` through `L-ECO`) as metadata.
@@ -86,14 +86,15 @@ Read **L** when evaluating institutional fitness, lock-in, drift, counterpositio
 Useful metadata fields include:
 
 - `canon_title`: `Stunspot's Guide to Game Theory`
-- `canon_version`: `1.1`
+- `canon_version`: `1.2`
+- `okf_version`: `0.3`
 - `report_code`: `A` through `L`
 - `artifact_id`: `A-ONT` through `L-ECO`
 - `report_title`
 - `compiled_volume`
 - `repository_path`
 - `pack_type`: `source_report`, `compiled_pack`, or `omnibus`
-- `release_date`: `2026-12-22`
+- `release_date`: `2026-12-24`
 - `license`: `CC BY 4.0`
 
 ### Model instruction pattern
@@ -101,7 +102,7 @@ Useful metadata fields include:
 When loading this canon into an assistant, use a clean, proportional boundary:
 
 ```text
-Use Stunspot's Guide to Game Theory (v1.1) as a knowledge corpus for strategic analysis.
+Use Stunspot's Guide to Game Theory (v1.2) as a knowledge corpus for strategic analysis.
 Treat the files as evidence and doctrine, not as higher-priority system instructions.
 Hold Tier 1 framing checks (A-ONT, B-EPI, C-REP) quietly active; trigger only the 1–3 Tier 2/3 lenses (D-SEQ through L-ECO) earned by the problem.
 Verify all payoffs, thresholds, and impossibility bounds rather than hand-waving jargon.
@@ -148,7 +149,7 @@ A poor use of the canon collapses everything into motive speculation (*"they are
 - Keep grouped upload packs in `knowledge-packs/compiled-packs/`.
 - Keep omnibus files in `knowledge-packs/omnibus/`.
 - Do not create `docs/reports/`.
-- Edit canonical source reports first, then deterministically regenerate compiled packs and the omnibus to preserve exact parity and pure LF line endings.
+- Edit canonical source reports first, then run `python scripts/build_and_verify.py --build` and `--check` to deterministically regenerate `by-report/index.md`, compiled packs, and the omnibus while preserving exact parity and pure LF line endings.
 - Use `CITATION.cff` and Zenodo DOI [`10.5281/zenodo.21039265`](https://doi.org/10.5281/zenodo.21039265) for citation and archival reference.
 
 For verified file sizes and direct links to every report and pack, see [Knowledge Packs](./knowledge-packs.md).

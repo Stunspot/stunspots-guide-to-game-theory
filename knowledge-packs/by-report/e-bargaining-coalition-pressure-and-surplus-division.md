@@ -1,3 +1,50 @@
+---
+type: Reference
+title: "E. Bargaining, Coalition Pressure, and Surplus Division — Strategic Settlement Under Conflict and Mutual Dependence"
+description: "Bridges axiomatic benchmarks (Nash Bargaining, Core, Shapley Value) and strategic bargaining (asymmetric Rubinstein offers, Outside Option Principle, Two-Level win-sets, holdout, and hold-up) for surplus division."
+tags:
+  - game-theory
+  - strategic-systems
+  - bargaining
+  - coalitions
+  - rubinstein
+  - outside-options
+  - e-brg
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-the-geometry-of-strategic-conflict.md"
+    title: "A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium"
+  - id: canon-b-epi
+    resource: "/b-equilibrium-and-information.md"
+    title: "B. Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems"
+  - id: canon-c-rep
+    resource: "/c-strategic-representation-and-formalization.md"
+    title: "C. Strategic Representation and Formalization — Modeling Strategic Reality with Matrices, Trees, Information Sets, and Type Spaces"
+  - id: canon-d-seq
+    resource: "/d-sequential-strategy-and-dynamic-commitment.md"
+    title: "D. Sequential Strategy and Dynamic Commitment — Timing, Credibility, and Subgame Structure"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039265"
+    title: "Stunspot's Guide to Game Theory (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report E (15 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Game Theory"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "E"
+x-cd-artifact-id: "E-BRG"
+x-cd-volume: "Volume 2. D-G — Major Operating Domains"
+x-cd-tier: "Tier 2"
+---
+
 # E. Bargaining, Coalition Pressure, and Surplus Division — Strategic Settlement Under Conflict and Mutual Dependence
 
 ## 1. Abstract
@@ -8,10 +55,10 @@ Bargaining occupies the exact intersection of cooperation and conflict: parties 
 
 ## 2. Inherited Foundations
 
-- **From Report A (`A-ONT`):** Cardinal vNM utility (positive affine invariance), Pareto frontier vs. Nash equilibrium, and strategic interdependence.
-- **From Report B (`B-EPI`):** Incomplete information about reservation values, signaling, and screening under asymmetric types.
-- **From Report C (`C-REP`):** Fractured coalitions vs. unitary actors and representation of institutional ratification rules.
-- **From Report D (`D-SEQ`):** Subgame Perfect Equilibrium (SPE), backward induction, first-mover commitment, and credible vs. non-credible threats.
+- **From [Report A](./a-the-geometry-of-strategic-conflict.md) (`A-ONT`):** Cardinal vNM utility (positive affine invariance), Pareto frontier vs. Nash equilibrium, and strategic interdependence.
+- **From [Report B](./b-equilibrium-and-information.md) (`B-EPI`):** Incomplete information about reservation values, signaling, and screening under asymmetric types.
+- **From [Report C](./c-strategic-representation-and-formalization.md) (`C-REP`):** Fractured coalitions vs. unitary actors and representation of institutional ratification rules.
+- **From [Report D](./d-sequential-strategy-and-dynamic-commitment.md) (`D-SEQ`):** Subgame Perfect Equilibrium (SPE), backward induction, first-mover commitment, and credible vs. non-credible threats.
 
 Report E governs how **the cost of no deal**, **relative patience**, **exit credibility**, and **coalition veto structure** jointly dictate the division of cooperative surplus.
 
@@ -181,10 +228,10 @@ Why do rational actors endure costly strikes, lawsuits, deadlocks, or wars when 
 
 | Concept | Report E Treatment | Deepened In |
 |---|---|---|
-| Indefinite Relational Contracts & Reputational Enforcement | Bargaining agreement stability preview | **Report F** (Repeated Interaction, Reputation, and the Shadow of the Future) |
-| Bilateral Trade Impossibility (Myerson–Satterthwaite) & Auctions | Incomplete-info bargaining boundary | **Report G** (Mechanism Design and Institutional Engineering) |
-| Evolutionary Emergence of `50/50` Fairness Focal Points | Behavioral bargaining note | **Report H** (Evolutionary and Population Game Dynamics) |
-| Diagnosing Hidden Veto Players & Ratification Traps | Two-Level Game foundation | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Indefinite Relational Contracts & Reputational Enforcement | Bargaining agreement stability preview | **[Report F](./f-repeated-interaction-reputation-and-the-shadow-of-the-future.md)** (Repeated Interaction, Reputation, and the Shadow of the Future) |
+| Bilateral Trade Impossibility (Myerson–Satterthwaite) & Auctions | Incomplete-info bargaining boundary | **[Report G](./g-mechanism-design-and-institutional-engineering.md)** (Mechanism Design and Institutional Engineering) |
+| Evolutionary Emergence of `50/50` Fairness Focal Points | Behavioral bargaining note | **[Report H](./h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Diagnosing Hidden Veto Players & Ratification Traps | Two-Level Game foundation | **[Report J](./j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
 
 ---
 
@@ -209,7 +256,7 @@ Why do rational actors endure costly strikes, lawsuits, deadlocks, or wars when 
 
 ## 17. What Report E Gives the Canon
 
-Report E provides the **Architecture of Settlement**: exact formulas for patience and fallback leverage, coalitional blocking discipline (Core, Shapley, Two-Level win-sets), and a diagnostic taxonomy of bargaining failure. Report F now extends interaction across **indefinitely repeated play, monitoring regimes, reputation, and relational contracts**.
+Report E provides the **Architecture of Settlement**: exact formulas for patience and fallback leverage, coalitional blocking discipline (Core, Shapley, Two-Level win-sets), and a diagnostic taxonomy of bargaining failure. [Report F](./f-repeated-interaction-reputation-and-the-shadow-of-the-future.md) now extends interaction across **indefinitely repeated play, monitoring regimes, reputation, and relational contracts**.
 
 ---
 

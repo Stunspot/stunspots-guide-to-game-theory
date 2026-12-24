@@ -1,14 +1,52 @@
+---
+type: Reference
+title: "B. Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems"
+description: "Couples equilibrium and information across belief hierarchies, common knowledge fragility, Aumann's Agreement Theorem, CKR vs. Nash, Bayesian games, signaling, screening, off-path refinements, and Global Games."
+tags:
+  - game-theory
+  - strategic-systems
+  - epistemology
+  - information-asymmetry
+  - signaling
+  - bayesian-games
+  - b-epi
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-the-geometry-of-strategic-conflict.md"
+    title: "A. The Geometry of Strategic Conflict — An Ontology of Incentives, Interdependence, and Equilibrium"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039265"
+    title: "Stunspot's Guide to Game Theory (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report B (18 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Game Theory"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "B"
+x-cd-artifact-id: "B-EPI"
+x-cd-volume: "Volume 1. A-C — Foundations of Strategic Reality"
+x-cd-tier: "Tier 1"
+---
+
 # B. Equilibrium and Information — Stability, Beliefs, and Strategic Knowledge Systems
 
 ## 1. Abstract
 
-Report B deepens the foundational ontology of Report A by treating **equilibrium and information as one coupled system**. In transparent, complete-information environments, equilibrium is a clean fixed point; in real strategic life, stability depends on what players observe, what they infer about hidden types, how deeply their belief hierarchies synchronize, and how off-path surprises are interpreted. Covering information partitions, higher-order beliefs, Aumann's Agreement Theorem, the Electronic Mail Game, Harsanyi's Bayesian transformation, Perfect Bayesian and Sequential Equilibria, signaling, screening, the Intuitive Criterion, Global Games, and epistemic foundations, Report B equips models with the `B-EPI` Information & Belief Regime Tag.
+Report B deepens the foundational ontology of [Report A](./a-the-geometry-of-strategic-conflict.md) by treating **equilibrium and information as one coupled system**. In transparent, complete-information environments, equilibrium is a clean fixed point; in real strategic life, stability depends on what players observe, what they infer about hidden types, how deeply their belief hierarchies synchronize, and how off-path surprises are interpreted. Covering information partitions, higher-order beliefs, Aumann's Agreement Theorem, the Electronic Mail Game, Harsanyi's Bayesian transformation, Perfect Bayesian and Sequential Equilibria, signaling, screening, the Intuitive Criterion, Global Games, and epistemic foundations, Report B equips models with the `B-EPI` Information & Belief Regime Tag.
 
 ---
 
 ## 2. Inherited Foundations
 
-From **Report A (`A-ONT`)**, this report inherits players, actions vs. complete contingent strategies, cardinal vNM utility, best-response correspondences, and Nash equilibrium as a candidate rest-state of mutual strategic fit.
+From **[Report A](./a-the-geometry-of-strategic-conflict.md) (`A-ONT`)**, this report inherits players, actions vs. complete contingent strategies, cardinal vNM utility, best-response correspondences, and Nash equilibrium as a candidate rest-state of mutual strategic fit.
 
 Report B adds the epistemic layer: **equilibrium without information is sterile** (ignoring the inferential labor required to compute best responses), while **information without equilibrium is unanchored** (data means nothing until you know how strategic agents generate, conceal, and interpret signals).
 
@@ -190,17 +228,17 @@ In `2 × 2` coordination games with binary actions, as private noise vanishes (`
 
 | Concept | Report B Treatment | Deepened In |
 |---|---|---|
-| Drawing Trees, Information Sets & Type Spaces | Conceptual definitions | **Report C** (Strategic Representation and Formalization) |
-| Subgame Perfection, Credibility & Reputation Loops | Solution-concept hierarchy | **Report D** (Sequential Strategy) & **Report F** (Repeated Interaction) |
-| Auction Design, Screening Menus & Wilson Doctrine | IPV First-Price & Rothschild–Stiglitz anchors | **Report G** (Mechanism Design and Institutional Engineering) |
-| Learning Dynamics Replacing Hyper-Rational Epistemics | Computational complexity critique | **Report H** (Evolutionary and Population Game Dynamics) |
-| Contaminated Telemetry & Diagnostic Inversion | Signal noise vs. equilibrium inference | **Report J** (Strategic Failure and Diagnostic Analysis) |
+| Drawing Trees, Information Sets & Type Spaces | Conceptual definitions | **[Report C](./c-strategic-representation-and-formalization.md)** (Strategic Representation and Formalization) |
+| Subgame Perfection, Credibility & Reputation Loops | Solution-concept hierarchy | **[Report D](./d-sequential-strategy-and-dynamic-commitment.md)** (Sequential Strategy) & **[Report F](./f-repeated-interaction-reputation-and-the-shadow-of-the-future.md)** (Repeated Interaction) |
+| Auction Design, Screening Menus & Wilson Doctrine | IPV First-Price & Rothschild–Stiglitz anchors | **[Report G](./g-mechanism-design-and-institutional-engineering.md)** (Mechanism Design and Institutional Engineering) |
+| Learning Dynamics Replacing Hyper-Rational Epistemics | Computational complexity critique | **[Report H](./h-evolutionary-and-population-game-dynamics.md)** (Evolutionary and Population Game Dynamics) |
+| Contaminated Telemetry & Diagnostic Inversion | Signal noise vs. equilibrium inference | **[Report J](./j-strategic-failure-and-diagnostic-analysis.md)** (Strategic Failure and Diagnostic Analysis) |
 
 ---
 
 ## 14. Source Conflict Map
 
-- **Equilibrium Refinement Program vs. Empirical Belief Measurement:** Classical theorists refined PBE through Sequential, Intuitive, D1, and Divinity criteria to prune multiplicity; critics note that refinements can yield conflicting predictions across slight game perturbations. **Canon Integration:** Use Sequential Equilibrium and the Intuitive Criterion to kill obviously absurd off-path threats, then resolve remaining multiplicity via empirical belief data, focal points, or institutional rules (Report K).
+- **Equilibrium Refinement Program vs. Empirical Belief Measurement:** Classical theorists refined PBE through Sequential, Intuitive, D1, and Divinity criteria to prune multiplicity; critics note that refinements can yield conflicting predictions across slight game perturbations. **Canon Integration:** Use Sequential Equilibrium and the Intuitive Criterion to kill obviously absurd off-path threats, then resolve remaining multiplicity via empirical belief data, focal points, or institutional rules ([Report K](./k-system-reconstruction-and-applied-strategic-method.md)).
 - **Common Prior Assumption (CPA) vs. Heterogeneous Priors:** Harsanyi's doctrine argues that rational agents with identical initial information should share priors; behavioral and epistemic critics (Gul, Morris) argue that genuinely differing world models produce real disagreement and speculative trade. **Canon Integration:** Treat CPA as a sharp diagnostic lens (asking *what private data could justify this disagreement?*) while explicitly relaxing CPA when ideological, cultural, or model-specification divergence drives real conflict.
 
 ---
@@ -220,7 +258,7 @@ In `2 × 2` coordination games with binary actions, as private noise vanishes (`
 
 ## 16. What Report B Gives the Canon
 
-Report B builds the **Epistemic Engine** of the canon: distinguishing complete from incomplete information, common knowledge from finite mutual knowledge, signaling from screening, and credible off-path beliefs from arbitrary bluffs. Report C now turns these primitives into disciplined formal modeling craft.
+Report B builds the **Epistemic Engine** of the canon: distinguishing complete from incomplete information, common knowledge from finite mutual knowledge, signaling from screening, and credible off-path beliefs from arbitrary bluffs. [Report C](./c-strategic-representation-and-formalization.md) now turns these primitives into disciplined formal modeling craft.
 
 ---
 
