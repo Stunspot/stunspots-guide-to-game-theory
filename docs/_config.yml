@@ -8,3 +8,6 @@ defaults:
       layout: default
 url: "https://stunspot.github.io"
 baseurl: "/stunspots-guide-to-game-theory"
+
+plugins:
+  - jekyll-sitemap

@@ -1,0 +1,37 @@
+{
+  "title": "Stunspot's Guide to Game Theory: The Strategic Systems Canon",
+  "description": "A model-facing strategic-systems knowledge canon for incentives, interdependence, equilibrium, institutional design, strategic failure, and long-run governance.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Walker, Sam",
+      "affiliation": "Collaborative Dynamics"
+    }
+  ],
+  "keywords": [
+    "game-theory",
+    "strategic-systems",
+    "mechanism-design",
+    "institutional-engineering",
+    "strategic-analysis",
+    "rag",
+    "knowledge-systems",
+    "open-knowledge-format",
+    "okf",
+    "llms-txt"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://stunspot.github.io/stunspots-guide-to-game-theory/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Stunspot/stunspots-guides",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}
