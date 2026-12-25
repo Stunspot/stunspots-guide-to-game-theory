@@ -13,6 +13,9 @@ Open Knowledge Format (OKF) v0.3 native bundle adoption, inter-report concept gr
 - **Deterministic Build & Parity Enforcement (`scripts/build_and_verify.py`):**
   - Added `scripts/build_and_verify.py` (`--build` / `--check`) to deterministically regenerate `knowledge-packs/by-report/index.md`, all 4 `compiled-packs/*.md`, and `omnibus/knowledge-game-theory-omnibus.md` directly from the 12 canonical source reports—stripping YAML frontmatter cleanly, rewriting in-file links to GFM anchors (`#...`) and cross-volume links to `../by-report/...`, and enforcing pure LF (`\n`) line endings.
   - Reconciled all counts, verified KB sizes (`326 KB` source reports, `305 KB` compiled packs, `308 KB` omnibus), and version metadata (`v1.2`, `2026-12-24`) across `manifest.json`, `MANIFEST.md`, `CITATION.cff`, `STATUS.md`, `README.md`, `knowledge-packs/README.md`, and `docs/*.md`.
+- **AI/Web Discovery & CI Automation Standards:**
+  - Added `docs/llms.txt` (`llmstxt.org` index), root `AGENTS.md` (cross-harness agent contract), `context7.json` (deduplicated indexing rules), and `.zenodo.json` (`cc-by-4.0` archival metadata).
+  - Added Schema.org `Dataset` JSON-LD, `rel="canonical"`, `rel="alternate"` (`llms.txt`), `jekyll-sitemap`, `docs/robots.txt`, and `.github/workflows/verify-canon.yml` CI verification gate.
 
 ## v1.1 — 2026-12-22
 
